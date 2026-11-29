@@ -1,11 +1,12 @@
 import { expect, test } from "@playwright/test";
+import { expectedCategoryCounts } from "./template-category-counts";
 
 const slug = "activation-milestone-product-roadmap";
 const name = "Free Activation Milestone Product Roadmap PowerPoint Template";
 
 test("activation roadmap opens from its category with editable download and SEO data", async ({ page, request }) => {
   await page.goto("/templates/product-roadmap");
-  await expect(page.locator(".template-card")).toHaveCount(12);
+  await expect(page.locator(".template-card")).toHaveCount(expectedCategoryCounts["product-roadmap"]);
   await page.getByRole("heading", { level: 3, name, exact: true }).getByRole("link").click();
   await expect(page).toHaveURL(new RegExp(`/templates/${slug}/?$`));
   await expect(page.getByRole("heading", { level: 1, name, exact: true })).toBeVisible();

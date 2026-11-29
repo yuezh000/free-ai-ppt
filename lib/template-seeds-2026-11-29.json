@@ -1,0 +1,2162 @@
+[
+  {
+    "slug": "pet-grooming-capacity-business-plan",
+    "name": "Free Pet Grooming Capacity Business Plan PowerPoint Template",
+    "shortName": "Pet Grooming Capacity Business Plan",
+    "category": "Business Plan",
+    "categorySlug": "business-plan",
+    "description": "Plan a pet grooming studio around appointment lengths, station capacity, and service margins.",
+    "longDescription": "Plan a pet grooming studio around appointment lengths, station capacity, and service margins. The free eight-slide PowerPoint deck includes demand, offer, economics, operations, launch plan, constraints, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "932749",
+    "dark": "392637",
+    "soft": "F7CFD9",
+    "tags": [
+      "Pet grooming",
+      "Appointment capacity",
+      "Service margins"
+    ],
+    "included": [
+      "Cover",
+      "Demand",
+      "Offer",
+      "Economics",
+      "Operations",
+      "Launch plan",
+      "Constraints",
+      "Decision"
+    ],
+    "bestFor": [
+      "Studio owners",
+      "Small business financing",
+      "Appointment planning"
+    ],
+    "paper": "FFF6F8",
+    "style": "booking",
+    "cover": [
+      "STUDIO BUSINESS PLAN",
+      "Build a grooming business around the booking book",
+      "A fictional operating plan for an appointment-led grooming studio."
+    ],
+    "coverLabels": [
+      "Book the slot",
+      "Run the station",
+      "Review the margin"
+    ],
+    "story": [
+      {
+        "eyebrow": "Demand",
+        "title": "Find the services clients rebook",
+        "body": "Estimate repeat demand by service length and preferred booking window.",
+        "points": [
+          [
+            "Regular clients",
+            "Ask how often customers book a follow-up."
+          ],
+          [
+            "New clients",
+            "Track which first visits turn into a rebooking."
+          ],
+          [
+            "Peak demand",
+            "Identify the windows that fill first."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Offer",
+        "title": "Sell by service and time slot",
+        "body": "Define the slot required by each service and protect time between bookings.",
+        "points": [
+          [
+            "Maintenance",
+            "Offer a clear scope for routine appointments."
+          ],
+          [
+            "Extended service",
+            "Reserve longer blocks for complex bookings."
+          ],
+          [
+            "Turnaround",
+            "Keep station cleanup visible in the calendar."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Economics",
+        "title": "Tie margin to the working day",
+        "body": "Use a sample shift to reconcile capacity, paid visits, and contribution.",
+        "points": [
+          [
+            "6 slots*",
+            "Sample bookable appointments per station."
+          ],
+          [
+            "5 visits*",
+            "Illustrative completed appointments."
+          ],
+          [
+            "$32 per visit*",
+            "Sample contribution after variable costs."
+          ]
+        ],
+        "stat": "6 slots*"
+      },
+      {
+        "eyebrow": "Operations",
+        "title": "Hand off each appointment",
+        "body": "Capture the client request and the service scope before the visit.",
+        "points": [
+          [
+            "Intake",
+            "Record owner preferences and handling notes."
+          ],
+          [
+            "Station",
+            "Confirm the service and document any change."
+          ],
+          [
+            "Checkout",
+            "Ask about a follow-up and log actual time."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Launch plan",
+        "title": "Open the calendar in stages",
+        "body": "Use early operating data to decide when to add appointments.",
+        "points": [
+          [
+            "Trial week",
+            "Schedule a limited set of repeat clients."
+          ],
+          [
+            "Booking launch",
+            "Open the most reliable service windows first."
+          ],
+          [
+            "Capacity review",
+            "Compare planned slot length with actual visits."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Constraints",
+        "title": "Allow for a day that runs late",
+        "body": "Name operating risks and agree who updates the schedule.",
+        "points": [
+          [
+            "Late handoff",
+            "Reserve calendar space for overruns."
+          ],
+          [
+            "Cancellations",
+            "Maintain an opt-in list for open slots."
+          ],
+          [
+            "Supply gaps",
+            "Review consumables before opening bookings."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Approve the trial booking calendar",
+        "body": "Assign a lead and set a review date before expanding capacity.",
+        "points": [
+          [
+            "Authorize",
+            "Confirm the shift and station available for trial."
+          ],
+          [
+            "Measure",
+            "Track paid visits, service duration, and contribution."
+          ],
+          [
+            "Decide",
+            "Review the first trial and revise the offer."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "warehouse-counting-robotics-pitch-deck",
+    "name": "Free Warehouse Counting Robotics Pitch Deck PowerPoint Template",
+    "shortName": "Warehouse Counting Robotics Pitch Deck",
+    "category": "Startup Pitch Deck",
+    "categorySlug": "pitch-deck",
+    "description": "Pitch an assisted warehouse cycle-counting product with reconciliation, pilot economics, and a focused investor ask.",
+    "longDescription": "Pitch an assisted warehouse cycle-counting product with reconciliation, pilot economics, and a focused investor ask. The free eight-slide PowerPoint deck includes customer problem, product, pilot evidence, business model, milestones, risk, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "FFC04C",
+    "dark": "172129",
+    "soft": "2A3C47",
+    "tags": [
+      "Warehouse robotics",
+      "Inventory counting",
+      "Investor pitch"
+    ],
+    "included": [
+      "Cover",
+      "Customer problem",
+      "Product",
+      "Pilot evidence",
+      "Business model",
+      "Milestones",
+      "Risk",
+      "Investor ask"
+    ],
+    "bestFor": [
+      "Hardware founders",
+      "Warehouse pilot teams",
+      "Seed-stage investors"
+    ],
+    "paper": "F4F7F7",
+    "style": "aisle",
+    "cover": [
+      "WAREHOUSE ROBOTICS PITCH",
+      "Count warehouse stock while the shift runs",
+      "A fictional investor pitch for an assisted cycle-counting product."
+    ],
+    "coverLabels": [
+      "Scan the aisle",
+      "Review exceptions",
+      "Close the count"
+    ],
+    "story": [
+      {
+        "eyebrow": "Customer problem",
+        "title": "Manual counts compete with shift work",
+        "body": "Inventory teams need a repeatable count without losing the context behind discrepancies.",
+        "points": [
+          [
+            "Busy aisles",
+            "Workers plan counts around waves of activity."
+          ],
+          [
+            "Missing context",
+            "Flat exports hide why a count is uncertain."
+          ],
+          [
+            "Recounts",
+            "A repeat visit delays reconciliation."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Product",
+        "title": "Send exceptions to the count lead",
+        "body": "A scan becomes useful when a person can confirm or correct what it saw.",
+        "points": [
+          [
+            "Scan",
+            "Capture a location and visible inventory label."
+          ],
+          [
+            "Review",
+            "Group records that need a human check."
+          ],
+          [
+            "Reconcile",
+            "Export confirmed counts with notes."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pilot evidence",
+        "title": "Measure completed counts per shift",
+        "body": "Compare sample results against a matched manual count.",
+        "points": [
+          [
+            "40 locations*",
+            "Illustrative locations in the pilot lane."
+          ],
+          [
+            "8 reviews*",
+            "Sample exceptions needing a human check."
+          ],
+          [
+            "30 min*",
+            "Example reconciliation time."
+          ]
+        ],
+        "stat": "40 locations*"
+      },
+      {
+        "eyebrow": "Business model",
+        "title": "Start with one repeatable site",
+        "body": "Sell a bounded pilot and price continuing coverage by site.",
+        "points": [
+          [
+            "Buyer",
+            "Identify the inventory accuracy owner."
+          ],
+          [
+            "Pilot",
+            "Agree the lane, shift, and review workflow."
+          ],
+          [
+            "Expansion",
+            "Quote only after repeat counts hold up."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Milestones",
+        "title": "Follow the pilot from lane to site",
+        "body": "Define which evidence advances the product to the next stage.",
+        "points": [
+          [
+            "Baseline",
+            "Observe how the site counts today."
+          ],
+          [
+            "Paired runs",
+            "Compare assigned locations on matched shifts."
+          ],
+          [
+            "Renewal",
+            "Ask for a paid rollout after repeat use."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Show where the count can fail",
+        "body": "Name site conditions that may make a scan unreliable.",
+        "points": [
+          [
+            "Readability",
+            "Test mixed labels and poor sight lines."
+          ],
+          [
+            "Shift variation",
+            "Repeat runs in representative conditions."
+          ],
+          [
+            "Integration",
+            "Keep a reviewed export available during rollout."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Investor ask",
+        "title": "Fund the path to paid repeat usage",
+        "body": "Set the next financing milestone around pilot renewal.",
+        "points": [
+          [
+            "Pilot lead",
+            "Own the site and operations agreement."
+          ],
+          [
+            "Engineering",
+            "Deliver the scan and reconciliation workflow."
+          ],
+          [
+            "Review",
+            "Present repeat usage and unresolved constraints."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "commercial-cleaning-company-profile",
+    "name": "Free Commercial Cleaning Company Profile PowerPoint Template",
+    "shortName": "Commercial Cleaning Company Profile",
+    "category": "Company Profile",
+    "categorySlug": "company-profile",
+    "description": "Introduce a commercial cleaning company with scope boundaries, inspection records, and client handoffs.",
+    "longDescription": "Introduce a commercial cleaning company with scope boundaries, inspection records, and client handoffs. The free eight-slide PowerPoint deck includes client needs, capabilities, evidence, service process, onboarding, boundaries, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "146A72",
+    "dark": "092E37",
+    "soft": "D4EDEB",
+    "tags": [
+      "Commercial cleaning",
+      "Service capabilities",
+      "Client onboarding"
+    ],
+    "included": [
+      "Cover",
+      "Client needs",
+      "Capabilities",
+      "Evidence",
+      "Service process",
+      "Onboarding",
+      "Boundaries",
+      "Next step"
+    ],
+    "bestFor": [
+      "Facilities managers",
+      "Cleaning providers",
+      "Sales enablement"
+    ],
+    "paper": "F2FAF8",
+    "style": "inspection",
+    "cover": [
+      "FACILITIES SERVICES PROFILE",
+      "Show how you care for each site",
+      "A fictional company introduction for facilities teams evaluating a cleaning partner."
+    ],
+    "coverLabels": [
+      "Agree scope",
+      "Record the work",
+      "Resolve exceptions"
+    ],
+    "story": [
+      {
+        "eyebrow": "Client needs",
+        "title": "Start with how the site is used",
+        "body": "Describe the service requirements that change by zone and workday.",
+        "points": [
+          [
+            "Shared areas",
+            "Note public access and high-traffic periods."
+          ],
+          [
+            "Work areas",
+            "Confirm when staff can enter each space."
+          ],
+          [
+            "Special requests",
+            "Record exclusions and approval contacts."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Capabilities",
+        "title": "Make routine scope easy to inspect",
+        "body": "Describe the work in practical, verifiable categories.",
+        "points": [
+          [
+            "Scheduled care",
+            "List tasks assigned to each service window."
+          ],
+          [
+            "Periodic care",
+            "Agree dates for deeper maintenance."
+          ],
+          [
+            "Requests",
+            "Explain how the client raises an extra task."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Use a completed inspection record",
+        "body": "Replace the fictional review numbers with a recent site example.",
+        "points": [
+          [
+            "18 zones*",
+            "Sample areas on the inspection route."
+          ],
+          [
+            "2 follow-ups*",
+            "Example actions assigned for review."
+          ],
+          [
+            "1 client sign-off*",
+            "Sample approval in the visit log."
+          ]
+        ],
+        "stat": "18 zones*"
+      },
+      {
+        "eyebrow": "Service process",
+        "title": "Close the loop on every exception",
+        "body": "Show how staff turn a site issue into an owned action.",
+        "points": [
+          [
+            "Record",
+            "Capture where the issue occurred."
+          ],
+          [
+            "Assign",
+            "Name the staff lead and agree a response window."
+          ],
+          [
+            "Confirm",
+            "Ask the site contact to close the item."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Onboarding",
+        "title": "Prepare a site before the first shift",
+        "body": "Set up access, scope, and the first joint review.",
+        "points": [
+          [
+            "Walkthrough",
+            "Review access, zones, and operating hours."
+          ],
+          [
+            "Setup",
+            "Publish the service plan and contact list."
+          ],
+          [
+            "Check-in",
+            "Review the first shift with the site contact."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Boundaries",
+        "title": "Make responsibility visible",
+        "body": "Avoid unclear commitments by recording coverage and escalation paths.",
+        "points": [
+          [
+            "Access changes",
+            "Name who can update the access plan."
+          ],
+          [
+            "Extra tasks",
+            "Agree work outside the schedule in writing."
+          ],
+          [
+            "Site incidents",
+            "Use the client reporting channel."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Next step",
+        "title": "Book an onsite walkthrough",
+        "body": "Gather the inputs needed for a scoped service proposal.",
+        "points": [
+          [
+            "Bring",
+            "Share a floor plan or list of key spaces."
+          ],
+          [
+            "Discuss",
+            "Confirm priority areas and service hours."
+          ],
+          [
+            "Review",
+            "Return a scoped schedule for approval."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "independent-book-launch-marketing-plan",
+    "name": "Free Independent Book Launch Marketing Plan PowerPoint Template",
+    "shortName": "Independent Book Launch Marketing Plan",
+    "category": "Marketing Plan",
+    "categorySlug": "marketing",
+    "description": "Plan a small-press book launch across advance copies, bookseller outreach, events, and follow-up.",
+    "longDescription": "Plan a small-press book launch across advance copies, bookseller outreach, events, and follow-up. The free eight-slide PowerPoint deck includes audience, campaign, signals, channel plan, timeline, risks, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "7F3552",
+    "dark": "331C2C",
+    "soft": "F2DADC",
+    "tags": [
+      "Book launch",
+      "Publishing campaign",
+      "Bookseller outreach"
+    ],
+    "included": [
+      "Cover",
+      "Audience",
+      "Campaign",
+      "Signals",
+      "Channel plan",
+      "Timeline",
+      "Risks",
+      "Launch decision"
+    ],
+    "bestFor": [
+      "Independent publishers",
+      "Authors",
+      "Publicists"
+    ],
+    "paper": "FFF6ED",
+    "style": "book",
+    "cover": [
+      "INDEPENDENT PUBLISHING CAMPAIGN",
+      "Give readers a way to discover the book",
+      "A fictional launch plan for a small press working with bookstores and community partners."
+    ],
+    "coverLabels": [
+      "Preview",
+      "Launch",
+      "Follow through"
+    ],
+    "story": [
+      {
+        "eyebrow": "Audience",
+        "title": "Start with a specific reading community",
+        "body": "Identify where readers already hear about books like this one.",
+        "points": [
+          [
+            "Core readers",
+            "Describe the theme that connects the audience."
+          ],
+          [
+            "Partners",
+            "List relevant bookstores and reading groups."
+          ],
+          [
+            "Discovery",
+            "Ask where readers usually find a new title."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Campaign",
+        "title": "Give each partner a clear offer",
+        "body": "Build a launch around invitations people can act on.",
+        "points": [
+          [
+            "Booksellers",
+            "Offer a staff reading copy and event brief."
+          ],
+          [
+            "Reading groups",
+            "Share a short discussion guide."
+          ],
+          [
+            "Subscribers",
+            "Send a preview and a direct purchase link."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Signals",
+        "title": "Track interest through to attendance",
+        "body": "Use sample targets to keep attention on actions the team can measure.",
+        "points": [
+          [
+            "35 copies*",
+            "Illustrative advance copies sent."
+          ],
+          [
+            "12 replies*",
+            "Sample partner responses."
+          ],
+          [
+            "60 sign-ups*",
+            "Example goal for event registration."
+          ]
+        ],
+        "stat": "35 copies*"
+      },
+      {
+        "eyebrow": "Channel plan",
+        "title": "Adapt the message for the setting",
+        "body": "Use the same positioning while making each channel useful on its own.",
+        "points": [
+          [
+            "Store display",
+            "Provide a brief recommendation line."
+          ],
+          [
+            "Email",
+            "Link to the event and purchase details."
+          ],
+          [
+            "Event",
+            "Prepare an excerpt and conversation prompts."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Timeline",
+        "title": "Give partners lead time",
+        "body": "Keep copy, inventory, and schedule decisions visible.",
+        "points": [
+          [
+            "Advance",
+            "Confirm materials and invite booksellers."
+          ],
+          [
+            "Launch week",
+            "Check availability and run the event."
+          ],
+          [
+            "After launch",
+            "Share a recap and follow up with partners."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risks",
+        "title": "Prepare a fallback for each dependency",
+        "body": "Keep the plan workable if venue, stock, or coverage changes.",
+        "points": [
+          [
+            "Delivery slip",
+            "Confirm arrival before promoting pickup."
+          ],
+          [
+            "Venue change",
+            "Maintain an online event option."
+          ],
+          [
+            "Few replies",
+            "Follow up with the most relevant partners."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Launch decision",
+        "title": "Approve the release calendar",
+        "body": "Confirm the responsibilities that need an owner before launch.",
+        "points": [
+          [
+            "Materials",
+            "Approve the excerpt, artwork, and copy."
+          ],
+          [
+            "Stock",
+            "Confirm when purchase links will work."
+          ],
+          [
+            "Owners",
+            "Assign outreach, events, and follow-up."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "rain-garden-pilot-project-proposal",
+    "name": "Free Rain Garden Pilot Project Proposal PowerPoint Template",
+    "shortName": "Rain Garden Pilot Project Proposal",
+    "category": "Project Proposal",
+    "categorySlug": "project-proposal",
+    "description": "Propose a small rain garden pilot with site screening, observation records, maintenance roles, and funding gates.",
+    "longDescription": "Propose a small rain garden pilot with site screening, observation records, maintenance roles, and funding gates. The free eight-slide PowerPoint deck includes background, scope, evidence, method, plan, limitations, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "405B3B",
+    "dark": "243525",
+    "soft": "DCE7CC",
+    "tags": [
+      "Rain garden",
+      "Stormwater pilot",
+      "Project proposal"
+    ],
+    "included": [
+      "Cover",
+      "Background",
+      "Scope",
+      "Evidence",
+      "Method",
+      "Plan",
+      "Limitations",
+      "Funding request"
+    ],
+    "bestFor": [
+      "Community project teams",
+      "Facilities stewards",
+      "Local funding applicants"
+    ],
+    "paper": "F7F7E9",
+    "style": "catchment",
+    "cover": [
+      "SITE PILOT PROPOSAL",
+      "Test a rain garden before expanding it",
+      "A fictional proposal for choosing and observing a small stormwater pilot site."
+    ],
+    "coverLabels": [
+      "Screen the site",
+      "Observe the flow",
+      "Plan upkeep"
+    ],
+    "story": [
+      {
+        "eyebrow": "Background",
+        "title": "Start where runoff is visible",
+        "body": "Document the site constraints before proposing a change.",
+        "points": [
+          [
+            "Catchment",
+            "Identify where runoff enters the site."
+          ],
+          [
+            "Users",
+            "Record paths and access needs nearby."
+          ],
+          [
+            "Ownership",
+            "Confirm who can approve and maintain the work."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Scope",
+        "title": "Make the pilot small enough to evaluate",
+        "body": "Define the pilot boundary and what must be reviewed first.",
+        "points": [
+          [
+            "Site screen",
+            "Ask a qualified reviewer to assess conditions."
+          ],
+          [
+            "Pilot area",
+            "Mark the proposed boundary for review."
+          ],
+          [
+            "Maintenance",
+            "Name the team responsible for routine checks."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Agree what the pilot will document",
+        "body": "Replace these illustrative targets with a monitoring plan for your site.",
+        "points": [
+          [
+            "2 sites*",
+            "Sample candidates to screen."
+          ],
+          [
+            "6 visits*",
+            "Illustrative observation rounds."
+          ],
+          [
+            "1 season*",
+            "Example period before a decision."
+          ]
+        ],
+        "stat": "2 sites*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Keep comparable site records",
+        "body": "Use the same observation questions each time the team visits.",
+        "points": [
+          [
+            "Before",
+            "Record current conditions with location references."
+          ],
+          [
+            "After",
+            "Log observation dates and notable changes."
+          ],
+          [
+            "Compare",
+            "Review outcomes alongside maintenance effort."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Stage the work around approvals",
+        "body": "Allow time for review, site preparation, and stewardship.",
+        "points": [
+          [
+            "Screen",
+            "Review the candidate areas with the site owner."
+          ],
+          [
+            "Prepare",
+            "Approve the design, budget, and work schedule."
+          ],
+          [
+            "Observe",
+            "Assign a lead for visits and issue reporting."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Name what the pilot can establish",
+        "body": "Document uncertainty around weather and site conditions.",
+        "points": [
+          [
+            "Variable rain",
+            "Keep dates and conditions with each reading."
+          ],
+          [
+            "Access",
+            "Check that the pilot leaves routes usable."
+          ],
+          [
+            "Upkeep",
+            "Record missing inspections and unresolved issues."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Funding request",
+        "title": "Approve screening and name a steward",
+        "body": "Authorize a scoped review before deciding whether to install.",
+        "points": [
+          [
+            "Sponsor",
+            "Confirm the funds available for assessment."
+          ],
+          [
+            "Steward",
+            "Assign the person who will own inspection records."
+          ],
+          [
+            "Gate",
+            "Review findings before authorizing installation."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sales-returns-impact-report",
+    "name": "Free Sales Returns Impact Report PowerPoint Template",
+    "shortName": "Sales Returns Impact Report",
+    "category": "Sales Report",
+    "categorySlug": "sales-report",
+    "description": "Reconcile gross sales, return credits, and net sales while giving account owners a clear follow-up process.",
+    "longDescription": "Reconcile gross sales, return credits, and net sales while giving account owners a clear follow-up process. The free eight-slide PowerPoint deck includes reporting scope, analysis, example bridge, return drivers, action plan, limits, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "1B6872",
+    "dark": "15353B",
+    "soft": "D4E8E5",
+    "tags": [
+      "Sales returns",
+      "Net sales",
+      "Revenue reconciliation"
+    ],
+    "included": [
+      "Cover",
+      "Reporting scope",
+      "Analysis",
+      "Example bridge",
+      "Return drivers",
+      "Action plan",
+      "Limits",
+      "Review decision"
+    ],
+    "bestFor": [
+      "Sales operations",
+      "Finance business partners",
+      "Retail account managers"
+    ],
+    "paper": "F1F8F6",
+    "style": "bridge",
+    "cover": [
+      "SALES OPERATIONS REPORT",
+      "Show what returns take out of sales",
+      "A fictional reporting deck for reconciling sales credits and reviewing their causes."
+    ],
+    "coverLabels": [
+      "Gross sales",
+      "Return credits",
+      "Net sales"
+    ],
+    "story": [
+      {
+        "eyebrow": "Reporting scope",
+        "title": "Tie credits to the right reporting window",
+        "body": "Explain what the report counts so period comparisons are interpretable.",
+        "points": [
+          [
+            "Sales set",
+            "Name the products and channels included."
+          ],
+          [
+            "Credit date",
+            "Document when returns are recognized."
+          ],
+          [
+            "Cross-period items",
+            "Flag credits tied to earlier sales."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Analysis",
+        "title": "Read the bridge from gross to net",
+        "body": "Show the main components before discussing causes.",
+        "points": [
+          [
+            "Gross",
+            "Start from recognized sales in the reporting period."
+          ],
+          [
+            "Adjustments",
+            "Identify return credits and other adjustments."
+          ],
+          [
+            "Net",
+            "Show the value after the included deductions."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Example bridge",
+        "title": "Make the example reconcile",
+        "body": "Replace the fictional figures with values from the same accounting period.",
+        "points": [
+          [
+            "$125k gross*",
+            "Illustrative starting sales."
+          ],
+          [
+            "−$9k credits*",
+            "Sample credits for returns."
+          ],
+          [
+            "$116k net*",
+            "Sample result after included deductions."
+          ]
+        ],
+        "stat": "$125k gross*"
+      },
+      {
+        "eyebrow": "Return drivers",
+        "title": "Review the highest-impact reasons",
+        "body": "Compare reason codes and spend review time on the largest recoverable issues.",
+        "points": [
+          [
+            "Condition",
+            "Check samples of damage-related credits."
+          ],
+          [
+            "Fit",
+            "Review mismatches between product details and orders."
+          ],
+          [
+            "Miscoding",
+            "Audit records whose reason field is blank."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Action plan",
+        "title": "Put each driver with an accountable owner",
+        "body": "Record the corrective action and next review point.",
+        "points": [
+          [
+            "Operations",
+            "Review how damaged orders are packaged."
+          ],
+          [
+            "Merchandising",
+            "Update descriptions where fit is unclear."
+          ],
+          [
+            "Sales support",
+            "Standardize the credit reason options."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limits",
+        "title": "Explain what remains provisional",
+        "body": "Show where data quality can change the story next cycle.",
+        "points": [
+          [
+            "Late credits",
+            "Identify records pending approval."
+          ],
+          [
+            "Missing codes",
+            "Report blank reasons separately."
+          ],
+          [
+            "Comparisons",
+            "Update the baseline when scope changes."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Review decision",
+        "title": "Agree which driver to investigate next",
+        "body": "Pick an issue, name an owner, and set the next reconciliation date.",
+        "points": [
+          [
+            "Priority",
+            "Choose the driver backed by the strongest evidence."
+          ],
+          [
+            "Owner",
+            "Confirm who will investigate and report back."
+          ],
+          [
+            "Next review",
+            "Track credit value and record completeness."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "equivalent-fractions-number-line-lesson",
+    "name": "Free Equivalent Fractions Number Line Lesson PowerPoint Template",
+    "shortName": "Equivalent Fractions Number Line Lesson",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "description": "Teach equivalent fractions by aligning equal intervals and explaining how different names mark the same position.",
+    "longDescription": "Teach equivalent fractions by aligning equal intervals and explaining how different names mark the same position. The free eight-slide PowerPoint deck includes warm-up, core concept, worked example, guided practice, lesson sequence, misconceptions, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "5641A1",
+    "dark": "2D244A",
+    "soft": "E8DEFB",
+    "tags": [
+      "Equivalent fractions",
+      "Number line",
+      "Elementary mathematics"
+    ],
+    "included": [
+      "Cover",
+      "Warm-up",
+      "Core concept",
+      "Worked example",
+      "Guided practice",
+      "Lesson sequence",
+      "Misconceptions",
+      "Exit check"
+    ],
+    "bestFor": [
+      "Elementary teachers",
+      "Tutors",
+      "Math intervention teams"
+    ],
+    "paper": "FCF7FF",
+    "style": "fractions",
+    "cover": [
+      "ELEMENTARY MATH LESSON",
+      "Find equal fractions on a number line",
+      "An editable lesson with worked examples, guided practice, and an exit check."
+    ],
+    "coverLabels": [
+      "Keep the whole fixed",
+      "Align the marks",
+      "Explain what matches"
+    ],
+    "story": [
+      {
+        "eyebrow": "Warm-up",
+        "title": "Ask what stays the same",
+        "body": "Invite learners to compare two equal-length lines split into different parts.",
+        "points": [
+          [
+            "Notice",
+            "Describe how the tick marks change."
+          ],
+          [
+            "Predict",
+            "Point to a place that might match."
+          ],
+          [
+            "Explain",
+            "Discuss why both lines need the same length."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Core concept",
+        "title": "Match distance from the start",
+        "body": "Fractions are equivalent when they name the same place on the same whole.",
+        "points": [
+          [
+            "Same endpoints",
+            "Align the first and last tick marks."
+          ],
+          [
+            "Equal intervals",
+            "Space the tick marks evenly on each line."
+          ],
+          [
+            "Same position",
+            "Trace the alignment across the lines."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Worked example",
+        "title": "Name the midpoint in several ways",
+        "body": "Use the sample labels to show what happens when the intervals are refined.",
+        "points": [
+          [
+            "1/2*",
+            "One of two equal intervals."
+          ],
+          [
+            "2/4*",
+            "Two of four equal intervals."
+          ],
+          [
+            "3/6*",
+            "Three of six equal intervals."
+          ]
+        ],
+        "stat": "1/2*"
+      },
+      {
+        "eyebrow": "Guided practice",
+        "title": "Have pairs build and compare lines",
+        "body": "Give learners a shared strip length and ask them to mark equal intervals.",
+        "points": [
+          [
+            "Draw",
+            "Make the strips start and end at the same points."
+          ],
+          [
+            "Mark",
+            "Partition one line and then refine the second."
+          ],
+          [
+            "Explain",
+            "Find a shared position and explain the match."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Lesson sequence",
+        "title": "Move from modeling to independent work",
+        "body": "Make the reasoning visible at each stage of the lesson.",
+        "points": [
+          [
+            "Model",
+            "Draw aligned lines and think aloud."
+          ],
+          [
+            "Practice",
+            "Compare a pair of lines with a partner."
+          ],
+          [
+            "Check",
+            "Draw a new example individually."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Misconceptions",
+        "title": "Look for uneven spacing or moving endpoints",
+        "body": "Prompt learners to repair the drawing and explain why the fix matters.",
+        "points": [
+          [
+            "Uneven ticks",
+            "Compare intervals against a straightedge."
+          ],
+          [
+            "Different wholes",
+            "Align the full lengths before comparing."
+          ],
+          [
+            "Counting marks",
+            "Count intervals between marks."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Exit check",
+        "title": "Explain an equivalent pair in your own words",
+        "body": "Invite each learner to draw aligned positions and explain the comparison.",
+        "points": [
+          [
+            "Draw",
+            "Start with two aligned lines."
+          ],
+          [
+            "Label",
+            "Name the same point two ways."
+          ],
+          [
+            "Reflect",
+            "Say what remained unchanged."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "acoustic-panel-materials-thesis-defense",
+    "name": "Free Acoustic Panel Materials Thesis Defense PowerPoint Template",
+    "shortName": "Acoustic Panel Materials Thesis Defense",
+    "category": "Thesis Defense",
+    "categorySlug": "thesis-defense",
+    "description": "Defend an acoustic panel materials study with a specimen matrix, test conditions, comparison plots, and limits.",
+    "longDescription": "Defend an acoustic panel materials study with a specimen matrix, test conditions, comparison plots, and limits. The free eight-slide PowerPoint deck includes research question, study design, example results, method, defense sequence, limitations, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "844039",
+    "dark": "351F26",
+    "soft": "EBD8CC",
+    "tags": [
+      "Materials research",
+      "Thesis defense",
+      "Acoustic test data"
+    ],
+    "included": [
+      "Cover",
+      "Research question",
+      "Study design",
+      "Example results",
+      "Method",
+      "Defense sequence",
+      "Limitations",
+      "Contribution"
+    ],
+    "bestFor": [
+      "Materials engineering students",
+      "Research seminars",
+      "Graduate defense candidates"
+    ],
+    "paper": "FFF7EC",
+    "style": "specimens",
+    "cover": [
+      "MATERIALS ENGINEERING DEFENSE",
+      "Compare panels under the same test conditions",
+      "A fictional research defense about evaluating candidate acoustic panel materials."
+    ],
+    "coverLabels": [
+      "Define the specimens",
+      "Hold conditions fixed",
+      "Bound the conclusion"
+    ],
+    "story": [
+      {
+        "eyebrow": "Research question",
+        "title": "Which comparisons isolate the material effect?",
+        "body": "Set a question that distinguishes material properties from specimen construction.",
+        "points": [
+          [
+            "Material",
+            "Name the candidate compositions being compared."
+          ],
+          [
+            "Geometry",
+            "Record panel dimensions and backing."
+          ],
+          [
+            "Response",
+            "Define the measured outcome and frequency range."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Study design",
+        "title": "Keep the specimen matrix explicit",
+        "body": "Make the comparison plan easy for a committee to audit.",
+        "points": [
+          [
+            "Baseline",
+            "Describe the reference panel and its role."
+          ],
+          [
+            "Variants",
+            "Mark what changes for each candidate."
+          ],
+          [
+            "Repeats",
+            "Document how specimens were selected and measured."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Example results",
+        "title": "Display variation alongside each reading",
+        "body": "These fictional results illustrate how to label averages and uncertainty.",
+        "points": [
+          [
+            "0.42 coefficient*",
+            "Sample baseline mean at a test band."
+          ],
+          [
+            "0.56 coefficient*",
+            "Sample candidate mean in the same band."
+          ],
+          [
+            "±0.05*",
+            "Example uncertainty interval to replace."
+          ]
+        ],
+        "stat": "0.42 coefficient*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Hold the test conditions fixed",
+        "body": "Report enough context for a reader to interpret the comparison.",
+        "points": [
+          [
+            "Setup",
+            "Describe the measurement apparatus and calibration."
+          ],
+          [
+            "Run order",
+            "Record which specimen was tested when."
+          ],
+          [
+            "Analysis",
+            "Explain how repeated readings were summarized."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Defense sequence",
+        "title": "Link each claim to a recorded comparison",
+        "body": "Arrange the discussion around evidence and its limits.",
+        "points": [
+          [
+            "Question",
+            "Identify the comparison each result addresses."
+          ],
+          [
+            "Evidence",
+            "Show the result and its uncertainty together."
+          ],
+          [
+            "Interpretation",
+            "State what the measurement supports."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Separate bench comparisons from room use",
+        "body": "Explain which geometry and installation conditions still need evidence.",
+        "points": [
+          [
+            "Fit",
+            "Record tolerances and how specimens were sealed."
+          ],
+          [
+            "Range",
+            "Bound the claim to the measured test conditions."
+          ],
+          [
+            "Transfer",
+            "Describe what a room-scale study would need."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Contribution",
+        "title": "Close with the next discriminating test",
+        "body": "Summarize the experimental contribution and propose a test of the uncertain result.",
+        "points": [
+          [
+            "Contribution",
+            "Name the comparison the study makes possible."
+          ],
+          [
+            "Next test",
+            "Choose which condition to vary deliberately."
+          ],
+          [
+            "Discussion",
+            "Invite questions about measurement and uncertainty."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "voice-clinic-case-conference",
+    "name": "Free Voice Clinic Case Conference PowerPoint Template",
+    "shortName": "Voice Clinic Case Conference",
+    "category": "Clinical Case",
+    "categorySlug": "medical",
+    "description": "Present a fictional voice-clinic case conference around the referral, observation record, outstanding questions, and handoff.",
+    "longDescription": "Present a fictional voice-clinic case conference around the referral, observation record, outstanding questions, and handoff. The free eight-slide PowerPoint deck includes referral context, case record, evidence log, review method, handoff, limits, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "2B5E87",
+    "dark": "183246",
+    "soft": "DBEAF5",
+    "tags": [
+      "Voice clinic",
+      "Case conference",
+      "Clinical documentation"
+    ],
+    "included": [
+      "Cover",
+      "Referral context",
+      "Case record",
+      "Evidence log",
+      "Review method",
+      "Handoff",
+      "Limits",
+      "Conference close"
+    ],
+    "bestFor": [
+      "Clinical educators",
+      "Voice-care teams",
+      "Interdisciplinary case reviews"
+    ],
+    "paper": "F4FAFE",
+    "style": "voice",
+    "cover": [
+      "SIMULATED CASE CONFERENCE",
+      "Give the voice team a shared case record",
+      "A fictional teaching case for organizing observations and follow-up questions."
+    ],
+    "coverLabels": [
+      "Referral concern",
+      "Observation record",
+      "Team handoff"
+    ],
+    "story": [
+      {
+        "eyebrow": "Referral context",
+        "title": "Capture when the person notices a change",
+        "body": "Summarize the concern in the person's own words and note the work context.",
+        "points": [
+          [
+            "Concern",
+            "Record how the person describes voice effort."
+          ],
+          [
+            "Setting",
+            "Note tasks where the concern interrupts work."
+          ],
+          [
+            "Goal",
+            "Ask which activity matters most to the person."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Case record",
+        "title": "Distinguish reports from observations",
+        "body": "Give the team a place to record when and how each detail was collected.",
+        "points": [
+          [
+            "Self-report",
+            "Summarize the experience described at intake."
+          ],
+          [
+            "Observation",
+            "Log what the team recorded in the session."
+          ],
+          [
+            "Records",
+            "List prior materials available for review."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence log",
+        "title": "Show how the case notes fit together",
+        "body": "These fictional counts illustrate documentation volume only.",
+        "points": [
+          [
+            "3 activities*",
+            "Example activities described in the intake."
+          ],
+          [
+            "2 sessions*",
+            "Illustrative visits with observation notes."
+          ],
+          [
+            "1 open item*",
+            "Sample document still to retrieve."
+          ]
+        ],
+        "stat": "3 activities*"
+      },
+      {
+        "eyebrow": "Review method",
+        "title": "Align the notes before drawing conclusions",
+        "body": "Match each point to a source and mark questions for the appropriate team member.",
+        "points": [
+          [
+            "Timeline",
+            "Place notes in order by contact or visit."
+          ],
+          [
+            "Source",
+            "Label entries with their origin and recording date."
+          ],
+          [
+            "Question",
+            "Flag details that need clarification."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Handoff",
+        "title": "Assign the owner of each open item",
+        "body": "Prepare a concise case summary for the next conference.",
+        "points": [
+          [
+            "Coordinator",
+            "Confirm missing records and meeting timing."
+          ],
+          [
+            "Team member",
+            "Review the notes relevant to their role."
+          ],
+          [
+            "Case presenter",
+            "Update the shared case summary."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limits",
+        "title": "Keep uncertainty visible in the summary",
+        "body": "Preserve gaps and inconsistencies so the team can discuss them openly.",
+        "points": [
+          [
+            "Context",
+            "Record which situations were outside the observation."
+          ],
+          [
+            "Variation",
+            "Note if accounts differed across visits."
+          ],
+          [
+            "Coverage",
+            "Name which information remains incomplete."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Conference close",
+        "title": "Read back the next actions",
+        "body": "Confirm the tasks the team agreed to and what should be ready next time.",
+        "points": [
+          [
+            "Document",
+            "Save the agreed case summary."
+          ],
+          [
+            "Assign",
+            "Give every open question an owner."
+          ],
+          [
+            "Review",
+            "Set the next check-in and invite corrections."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "building-leak-sensor-iot-brief",
+    "name": "Free Building Leak Sensor IoT Brief PowerPoint Template",
+    "shortName": "Building Leak Sensor IoT Brief",
+    "category": "AI & Technology",
+    "categorySlug": "artificial-intelligence",
+    "description": "Explain a building leak sensor pilot using event capture, coverage checks, alert triage, and labeled simulation metrics.",
+    "longDescription": "Explain a building leak sensor pilot using event capture, coverage checks, alert triage, and labeled simulation metrics. The free eight-slide PowerPoint deck includes problem, architecture, pilot evidence, triage method, rollout plan, limits, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "C45CBB",
+    "dark": "271D39",
+    "soft": "EBD9F0",
+    "tags": [
+      "Internet of Things",
+      "Building sensors",
+      "Alert workflows"
+    ],
+    "included": [
+      "Cover",
+      "Problem",
+      "Architecture",
+      "Pilot evidence",
+      "Triage method",
+      "Rollout plan",
+      "Limits",
+      "Pilot decision"
+    ],
+    "bestFor": [
+      "Facilities engineers",
+      "IoT pilot leads",
+      "Technology review teams"
+    ],
+    "paper": "FAF4FD",
+    "style": "telemetry",
+    "cover": [
+      "FACILITIES TECHNOLOGY BRIEF",
+      "Trace a leak alert from sensor to action",
+      "A fictional Internet of Things pilot for reviewing event coverage and response ownership."
+    ],
+    "coverLabels": [
+      "Sensing",
+      "Delivery",
+      "Acknowledgment"
+    ],
+    "story": [
+      {
+        "eyebrow": "Problem",
+        "title": "Separate unseen events from missed alerts",
+        "body": "A useful pilot shows where detection, delivery, or acknowledgment falls short.",
+        "points": [
+          [
+            "Coverage",
+            "Identify areas included in the pilot."
+          ],
+          [
+            "Delivery",
+            "Document where events may fail to arrive."
+          ],
+          [
+            "Ownership",
+            "Choose who will acknowledge and follow up."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Architecture",
+        "title": "Follow the event through the system",
+        "body": "Give the receiving team a way to tell a sensor event from system health.",
+        "points": [
+          [
+            "Sensor",
+            "Capture position, event state, and timestamp."
+          ],
+          [
+            "Gateway",
+            "Record delivery and connection state."
+          ],
+          [
+            "Console",
+            "Show open alerts and named owners."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pilot evidence",
+        "title": "Measure each stage of the event path",
+        "body": "Use simulated totals to verify the alert workflow independently of actual incidents.",
+        "points": [
+          [
+            "20 tests*",
+            "Sample controlled alert events."
+          ],
+          [
+            "19 received*",
+            "Example delivery count at the console."
+          ],
+          [
+            "16 confirmed*",
+            "Example alerts acknowledged within the window."
+          ]
+        ],
+        "stat": "20 tests*"
+      },
+      {
+        "eyebrow": "Triage method",
+        "title": "Give each event a review state",
+        "body": "Record how alert groups move from initial event to confirmed resolution.",
+        "points": [
+          [
+            "Acknowledge",
+            "Name the owner and time the alert was seen."
+          ],
+          [
+            "Review",
+            "Document findings and call out duplicates."
+          ],
+          [
+            "Close",
+            "Record the outcome and any follow-up."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Rollout plan",
+        "title": "Expand coverage only after a repeatable pilot",
+        "body": "Use measured delivery, acknowledgment, and maintenance effort to decide scope.",
+        "points": [
+          [
+            "Audit",
+            "Confirm coverage and the sensor register."
+          ],
+          [
+            "Pilot",
+            "Run controlled tests on representative shifts."
+          ],
+          [
+            "Review",
+            "Check response records and repeat weak scenarios."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limits",
+        "title": "Plan for outages and missing signals",
+        "body": "Keep device health and unresolved alerts visible during the pilot.",
+        "points": [
+          [
+            "Power",
+            "Record maintenance ownership for every sensor."
+          ],
+          [
+            "Connectivity",
+            "Track lost contact separately from normal state."
+          ],
+          [
+            "Noise",
+            "Log duplicate or unconfirmed alerts for review."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pilot decision",
+        "title": "Approve the controlled alert exercise",
+        "body": "Choose the areas, shifts, and named owners for the next round.",
+        "points": [
+          [
+            "Lead",
+            "Verify the location register and coverage scope."
+          ],
+          [
+            "Reviewers",
+            "Assign alert acknowledgement and documentation."
+          ],
+          [
+            "Gate",
+            "Reconvene with delivery and response evidence."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "type-specimen-design-portfolio",
+    "name": "Free Type Specimen Design Portfolio PowerPoint Template",
+    "shortName": "Type Specimen Design Portfolio",
+    "category": "Creative Portfolio",
+    "categorySlug": "portfolio",
+    "description": "Present a type design portfolio around letterform decisions, specimen comparisons, spacing tests, and proofing.",
+    "longDescription": "Present a type design portfolio around letterform decisions, specimen comparisons, spacing tests, and proofing. The free eight-slide PowerPoint deck includes brief, form, proof evidence, process, portfolio order, limits, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "A44429",
+    "dark": "35201B",
+    "soft": "F3D6BC",
+    "tags": [
+      "Type design",
+      "Specimen portfolio",
+      "Letterform design"
+    ],
+    "included": [
+      "Cover",
+      "Brief",
+      "Form",
+      "Proof evidence",
+      "Process",
+      "Portfolio order",
+      "Limits",
+      "Contact"
+    ],
+    "bestFor": [
+      "Type designers",
+      "Design students",
+      "Creative studio applicants"
+    ],
+    "paper": "FFFAED",
+    "style": "type",
+    "cover": [
+      "LETTERFORM DESIGN PORTFOLIO",
+      "Show how the typeface earns its shape",
+      "An editable portfolio case study using system-font placeholders and native guide marks."
+    ],
+    "coverLabels": [
+      "Draw",
+      "Space",
+      "Proof"
+    ],
+    "story": [
+      {
+        "eyebrow": "Brief",
+        "title": "Define the reading situation first",
+        "body": "Show where the letterforms need to work and what problem guided your choices.",
+        "points": [
+          [
+            "Use case",
+            "Name the setting and expected reading distance."
+          ],
+          [
+            "Tone",
+            "Explain the voice the typeface should carry."
+          ],
+          [
+            "Constraints",
+            "Record reproduction and support needs."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Form",
+        "title": "Show the letters that carried the idea",
+        "body": "Choose characters whose shape changes explain the design direction.",
+        "points": [
+          [
+            "Structure",
+            "Compare proportions and stroke emphasis."
+          ],
+          [
+            "Details",
+            "Point to terminals and transitions worth discussing."
+          ],
+          [
+            "Rhythm",
+            "Show how the shapes relate in a word."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Proof evidence",
+        "title": "Compare the design at sample sizes",
+        "body": "Replace the placeholders with evidence from your own proofing sessions.",
+        "points": [
+          [
+            "12 pt*",
+            "Sample reading-size proof."
+          ],
+          [
+            "24 pt*",
+            "Example heading-size proof."
+          ],
+          [
+            "48 pt*",
+            "Illustrative display-size proof."
+          ]
+        ],
+        "stat": "12 pt*"
+      },
+      {
+        "eyebrow": "Process",
+        "title": "Tune the space around the letters",
+        "body": "Use the specimen to explain where spacing decisions changed the reading experience.",
+        "points": [
+          [
+            "Set",
+            "Start from representative letter combinations."
+          ],
+          [
+            "Compare",
+            "Read the same wording across sizes."
+          ],
+          [
+            "Refine",
+            "Mark the adjustment and prepare another proof."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Portfolio order",
+        "title": "Present the work from specimen to application",
+        "body": "Show a focused progression from controlled samples to use in context.",
+        "points": [
+          [
+            "Specimen",
+            "Introduce the family and comparison lines."
+          ],
+          [
+            "Composition",
+            "Show how the type behaves in a layout."
+          ],
+          [
+            "Application",
+            "Demonstrate the intended reading situation."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limits",
+        "title": "Show where the family still needs work",
+        "body": "Name the uses, languages, or conditions that remain untested.",
+        "points": [
+          [
+            "Language",
+            "Record which characters and scripts were covered."
+          ],
+          [
+            "Production",
+            "Name the untested reproduction conditions."
+          ],
+          [
+            "Further proof",
+            "Identify what to validate next."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Contact",
+        "title": "Invite a focused conversation about the work",
+        "body": "Close with the role you played and the kinds of projects you want to discuss.",
+        "points": [
+          [
+            "Role",
+            "Summarize your responsibilities on the project."
+          ],
+          [
+            "Availability",
+            "State the type of collaboration you can take on."
+          ],
+          [
+            "Contact",
+            "Add your preferred way to reach you."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "product-localization-rollout-roadmap",
+    "name": "Free Product Localization Rollout Roadmap PowerPoint Template",
+    "shortName": "Product Localization Rollout Roadmap",
+    "category": "Product Roadmap",
+    "categorySlug": "product-roadmap",
+    "description": "Plan a product localization rollout around market readiness, translation QA, supported cohorts, and release gates.",
+    "longDescription": "Plan a product localization rollout around market readiness, translation QA, supported cohorts, and release gates. The free eight-slide PowerPoint deck includes context, workstreams, readiness evidence, validation, release order, launch risks, and a closing discussion. Edit the native PowerPoint text and shapes to adapt the example to your presentation.",
+    "accent": "335495",
+    "dark": "202C4B",
+    "soft": "DCE5FB",
+    "tags": [
+      "Product localization",
+      "International rollout",
+      "Release readiness"
+    ],
+    "included": [
+      "Cover",
+      "Context",
+      "Workstreams",
+      "Readiness evidence",
+      "Validation",
+      "Release order",
+      "Launch risks",
+      "Roadmap decision"
+    ],
+    "bestFor": [
+      "Product managers",
+      "Localization leads",
+      "International launch teams"
+    ],
+    "paper": "F1F6FF",
+    "style": "locales",
+    "cover": [
+      "LOCALIZATION ROADMAP",
+      "Roll out languages as each market is ready",
+      "A fictional product roadmap for coordinating translation, QA, support, and release ownership."
+    ],
+    "coverLabels": [
+      "Prepare strings",
+      "Prove readiness",
+      "Open access"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Find what must work in each market",
+        "body": "Map where customers encounter language, formatting, and support requirements.",
+        "points": [
+          [
+            "Product surface",
+            "Identify the tasks users must finish."
+          ],
+          [
+            "Market inputs",
+            "Record formatting and content needs."
+          ],
+          [
+            "Support",
+            "Confirm who can respond in the target language."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Workstreams",
+        "title": "Show what each team needs to deliver",
+        "body": "Give owners a shared picture of readiness across product, language, and operations.",
+        "points": [
+          [
+            "Product",
+            "Prepare strings and formatting coverage."
+          ],
+          [
+            "Language",
+            "Review terminology and translated flows."
+          ],
+          [
+            "Operations",
+            "Prepare help content and support escalation."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Readiness evidence",
+        "title": "Give each market a visible gate",
+        "body": "Replace sample values with evidence for the actual launch cohort.",
+        "points": [
+          [
+            "90 strings*",
+            "Example items in the priority review set."
+          ],
+          [
+            "12 flows*",
+            "Illustrative end-to-end journeys to test."
+          ],
+          [
+            "2 cohorts*",
+            "Sample release groups in the rollout."
+          ]
+        ],
+        "stat": "90 strings*"
+      },
+      {
+        "eyebrow": "Validation",
+        "title": "Test translated journeys end to end",
+        "body": "Review both text quality and whether users can complete the intended task.",
+        "points": [
+          [
+            "Content",
+            "Check terminology and truncation in context."
+          ],
+          [
+            "Behavior",
+            "Verify locale-sensitive formatting and links."
+          ],
+          [
+            "Support",
+            "Walk through a realistic help request."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Release order",
+        "title": "Open access in deliberate steps",
+        "body": "Make preview, supported release, and expansion criteria explicit.",
+        "points": [
+          [
+            "Preview",
+            "Turn on access for internal reviewers."
+          ],
+          [
+            "Pilot",
+            "Invite a cohort with direct support coverage."
+          ],
+          [
+            "Release",
+            "Expand after the readiness owner approves."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Launch risks",
+        "title": "Plan for gaps between teams",
+        "body": "Record what should trigger a delay, scope change, or rollback decision.",
+        "points": [
+          [
+            "Missing strings",
+            "Name the fallback and assign a fix."
+          ],
+          [
+            "Capacity",
+            "Validate the regional support handoff."
+          ],
+          [
+            "Regression",
+            "Record how to pause a cohort if needed."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Roadmap decision",
+        "title": "Confirm the next market and release gate",
+        "body": "Pick the next cohort, agree the evidence, and set a review date.",
+        "points": [
+          [
+            "Priority",
+            "Confirm which market has the best readiness evidence."
+          ],
+          [
+            "Owners",
+            "Approve responsibilities across the workstreams."
+          ],
+          [
+            "Gate",
+            "Schedule the decision to open or defer access."
+          ]
+        ]
+      }
+    ]
+  }
+]

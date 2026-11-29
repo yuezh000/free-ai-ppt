@@ -1,11 +1,12 @@
 import { expect, test } from "@playwright/test";
+import { expectedCategoryCounts } from "./template-category-counts";
 
 const slug = "service-handoff-design-portfolio";
 const name = "Free Service Handoff Design Portfolio PowerPoint Template";
 
 test("service design portfolio opens from its category with editable download and SEO data", async ({ page, request }) => {
   await page.goto("/templates/portfolio");
-  await expect(page.locator(".template-card")).toHaveCount(13);
+  await expect(page.locator(".template-card")).toHaveCount(expectedCategoryCounts["portfolio"]);
   await page.getByRole("heading", { level: 3, name, exact: true }).getByRole("link").click();
   await expect(page).toHaveURL(new RegExp(`/templates/${slug}/?$`));
   await expect(page.getByRole("heading", { level: 1, name, exact: true })).toBeVisible();

@@ -50,7 +50,7 @@ test("catalog totals retain every category and a bounded homepage sample", async
     await expect(page.getByTestId(`template-category-${slug}`)).toContainText(`${expectedCategoryCounts[slug] ?? 11} free templates`);
   }
   await expect(page.getByTestId("template-category-sales-report")).toContainText(`${expectedCategoryCounts["sales-report"]} free templates`);
-  await expect(page.locator(".template-card")).toHaveCount(151);
+  await expect(page.locator(".template-card")).toHaveCount(163);
   await page.goto("/");
   await expect(page.locator(".home-template-grid article")).toHaveCount(3);
 });
