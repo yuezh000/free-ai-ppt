@@ -1,0 +1,2162 @@
+[
+  {
+    "slug": "bike-rental-fleet-business-plan",
+    "name": "Free Bike Rental Fleet Business Plan PowerPoint Template",
+    "shortName": "Bike Rental Fleet Business Plan",
+    "category": "Business Plan",
+    "categorySlug": "business-plan",
+    "description": "Plan a bike rental fleet around booking windows, bike availability, maintenance capacity and revenue per ride.",
+    "longDescription": "Use the booking, turnover and fleet economics slides to test whether a seasonal rental site can cover its operating costs. Replace the worked ride-day figures with your own booking records.",
+    "accent": "235D50",
+    "dark": "102D2A",
+    "soft": "D9E7D9",
+    "paper": "F5F5E9",
+    "tags": [
+      "Fleet planning",
+      "Bicycle rental",
+      "Rental economics"
+    ],
+    "included": [
+      "Plan a bike rental fleet",
+      "Demand follows the weather",
+      "Sell a reliable ride window",
+      "Build a sample ride-day model",
+      "Reset every bike before reuse",
+      "Pilot with a small fleet",
+      "Protect the return window",
+      "Authorize a seasonal pilot"
+    ],
+    "bestFor": [
+      "Bike rental operators",
+      "Tourism founders",
+      "Small business advisors"
+    ],
+    "cover": [
+      "Business Plan",
+      "Plan a bike rental fleet",
+      "A rental plan built around the hours each bicycle is available to ride."
+    ],
+    "coverLabels": [
+      "Coverage",
+      "Turnover",
+      "Margins"
+    ],
+    "style": "wheel",
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Demand follows the weather",
+        "body": "An illustrative bike hire desk sees different demand on weekdays, weekends and rainy days.",
+        "points": [
+          [
+            "Visitor segment",
+            "Weekend travelers want a half-day outing."
+          ],
+          [
+            "Local segment",
+            "Midweek riders seek predictable pickup times."
+          ],
+          [
+            "Capacity question",
+            "Compare demand by departure window."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Offer",
+        "title": "Sell a reliable ride window",
+        "body": "Build the offer around a return time the desk can actually support.",
+        "points": [
+          [
+            "Reservation",
+            "Hold a specific bike size for each slot."
+          ],
+          [
+            "Walk-ins",
+            "Release some inventory close to departure."
+          ],
+          [
+            "Service",
+            "Keep a spare pool for last-minute swaps."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Build a sample ride-day model",
+        "body": "Illustrative figures for one busy day. Replace each value with a measured or forecast input.",
+        "points": [
+          [
+            "18 rides*",
+            "Paid rentals completed."
+          ],
+          [
+            "$24 per ride*",
+            "Rental revenue per completed ride."
+          ],
+          [
+            "$432 gross*",
+            "Rental revenue before refunds and costs."
+          ]
+        ],
+        "stat": "18 rides*"
+      },
+      {
+        "eyebrow": "Operations",
+        "title": "Reset every bike before reuse",
+        "body": "Assign the return and preparation steps to named roles.",
+        "points": [
+          [
+            "Return intake",
+            "Record arrival and reported faults."
+          ],
+          [
+            "Turnover",
+            "Separate ready bikes from check-needed bikes."
+          ],
+          [
+            "Release",
+            "Put checked bikes back into the reservation pool."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Pilot with a small fleet",
+        "body": "Use the first operating cycle to verify the staff and maintenance plan.",
+        "points": [
+          [
+            "Before launch",
+            "Count usable bikes by size and fit."
+          ],
+          [
+            "Opening period",
+            "Track late returns and blocked bookings."
+          ],
+          [
+            "Expansion check",
+            "Add capacity after sustained denied demand."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Protect the return window",
+        "body": "Prepare for disruptions that make a booked bike unavailable.",
+        "points": [
+          [
+            "Weather shift",
+            "Publish the applicable credit and refund terms."
+          ],
+          [
+            "Late return",
+            "Hold a buffer around the busiest slots."
+          ],
+          [
+            "Workshop backlog",
+            "Pause affected sizes in the calendar."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Authorize a seasonal pilot",
+        "body": "Set an owner for the launch plan and a date for the next fleet decision.",
+        "points": [
+          [
+            "Site lead",
+            "Confirm opening hours and storage."
+          ],
+          [
+            "Finance lead",
+            "Replace sample rates and fixed costs."
+          ],
+          [
+            "Review date",
+            "Book the first operating review."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "shelter-foster-matching-startup-pitch",
+    "name": "Free Shelter Foster Matching Startup Pitch Deck PowerPoint Template",
+    "shortName": "Shelter Foster Matching Startup Pitch Deck",
+    "category": "Startup Pitch Deck",
+    "categorySlug": "pitch-deck",
+    "description": "Pitch a foster placement startup that matches shelter requests to household availability and tracks placement handoffs.",
+    "longDescription": "Present the shelter workflow, matching product, sample pilot metrics and investment ask in an editable investor presentation for animal welfare software teams.",
+    "accent": "4C326B",
+    "dark": "271B38",
+    "soft": "E7DAF3",
+    "paper": "FFF8EC",
+    "tags": [
+      "Foster matching",
+      "Shelter startup",
+      "Investor pitch"
+    ],
+    "included": [
+      "Find the right foster home",
+      "Open placements get buried",
+      "Give coordinators a shared queue",
+      "Measure time to a yes",
+      "Charge for active shelter teams",
+      "Follow a real placement cycle",
+      "Keep people in the decision",
+      "Fund the placement pilot"
+    ],
+    "bestFor": [
+      "Animal welfare startups",
+      "Shelter software founders",
+      "Pilot partners"
+    ],
+    "cover": [
+      "Startup Pitch Deck",
+      "Find the right foster home",
+      "A fictional investor pitch for a shared placement queue that shelters can run with less back-and-forth."
+    ],
+    "coverLabels": [
+      "Shelter request",
+      "Household fit",
+      "Placement"
+    ],
+    "style": "match",
+    "story": [
+      {
+        "eyebrow": "Problem",
+        "title": "Open placements get buried",
+        "body": "A coordinator needs to find the right household while daily care continues.",
+        "points": [
+          [
+            "Intake note",
+            "Care needs arrive across several inboxes."
+          ],
+          [
+            "Availability",
+            "Household replies go stale at different rates."
+          ],
+          [
+            "Handoff",
+            "An accepted placement still needs a pickup plan."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Product",
+        "title": "Give coordinators a shared queue",
+        "body": "A single queue ties each request to fit, availability and next action.",
+        "points": [
+          [
+            "Request",
+            "Capture dates and household constraints."
+          ],
+          [
+            "Shortlist",
+            "Filter for fit and a current availability window."
+          ],
+          [
+            "Confirm",
+            "Ask a coordinator to review and send the handoff."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Measure time to a yes",
+        "body": "These illustrative pilot targets define what the team would learn.",
+        "points": [
+          [
+            "4 shelters*",
+            "Fictional pilot footprint."
+          ],
+          [
+            "36 requests*",
+            "Fictional volume to review."
+          ],
+          [
+            "18 hours*",
+            "Illustrative median confirmation target."
+          ]
+        ],
+        "stat": "4 shelters*"
+      },
+      {
+        "eyebrow": "Business model",
+        "title": "Charge for active shelter teams",
+        "body": "Start with facilities that already coordinate foster placements every week.",
+        "points": [
+          [
+            "Buyer",
+            "Shelter operations lead owns the software budget."
+          ],
+          [
+            "Entry offer",
+            "Run a supported placement pilot."
+          ],
+          [
+            "Expansion",
+            "Offer reporting once core queue use is steady."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Follow a real placement cycle",
+        "body": "Grow the pilot only after the core handoff works at each location.",
+        "points": [
+          [
+            "Setup",
+            "Import household preferences with permission."
+          ],
+          [
+            "Pilot",
+            "Shadow coordinators and log stalled requests."
+          ],
+          [
+            "Review",
+            "Validate repeat use and handoff completion."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Keep people in the decision",
+        "body": "Household constraints and animal needs can change after a request is posted.",
+        "points": [
+          [
+            "Outdated profiles",
+            "Show when availability was last confirmed."
+          ],
+          [
+            "Ambiguous fit",
+            "Send the case to a coordinator."
+          ],
+          [
+            "Access",
+            "Limit sensitive notes to assigned staff."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Ask",
+        "title": "Fund the placement pilot",
+        "body": "Use the next review to decide if the product is ready for wider rollout.",
+        "points": [
+          [
+            "Capital",
+            "Replace with your funding request."
+          ],
+          [
+            "Pilot partner",
+            "Nominate an operations owner."
+          ],
+          [
+            "Milestone",
+            "Agree on the pilot evaluation date."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "motor-rewinding-company-profile",
+    "name": "Free Motor Rewinding Company Profile PowerPoint Template",
+    "shortName": "Motor Rewinding Company Profile",
+    "category": "Company Profile",
+    "categorySlug": "company-profile",
+    "description": "Introduce an industrial motor rewinding workshop through service scope, inspection records, job capacity and customer handoff.",
+    "longDescription": "Build an editable company profile for maintenance buyers that connects workshop intake, quoted work, verification records and return logistics.",
+    "accent": "934A2C",
+    "dark": "332119",
+    "soft": "EED8C6",
+    "paper": "FBF3E7",
+    "tags": [
+      "Motor rewinding",
+      "Industrial services",
+      "Supplier profile"
+    ],
+    "included": [
+      "Motor rewinding workshop",
+      "Downtime needs a clear owner",
+      "Show the workshop services",
+      "Show sample service records",
+      "Trace a job through the shop",
+      "Agree on the return date",
+      "Define service boundaries",
+      "Request a workshop assessment"
+    ],
+    "bestFor": [
+      "Industrial repair workshops",
+      "Facility maintenance buyers",
+      "Supplier onboarding teams"
+    ],
+    "cover": [
+      "Company Profile",
+      "Motor rewinding workshop",
+      "An introduction to a fictional workshop, from receiving a motor to handing over its service record."
+    ],
+    "coverLabels": [
+      "Intake",
+      "Workshop",
+      "Dispatch"
+    ],
+    "style": "stator",
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Downtime needs a clear owner",
+        "body": "Introduce your workshop by explaining how customers get an answer and a return date.",
+        "points": [
+          [
+            "Typical client",
+            "Plant maintenance teams and field contractors."
+          ],
+          [
+            "Common request",
+            "Inspection, rewinding and verification records."
+          ],
+          [
+            "Service area",
+            "Insert the actual pickup and delivery region."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Capabilities",
+        "title": "Show the workshop services",
+        "body": "Describe the work that can be quoted and the records the customer receives.",
+        "points": [
+          [
+            "Condition review",
+            "Record identifiers and visible condition."
+          ],
+          [
+            "Rewind work",
+            "Confirm the authorized job scope before work."
+          ],
+          [
+            "Verification file",
+            "Attach the workshop's completed service record."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Show sample service records",
+        "body": "All values describe an invented reporting period.",
+        "points": [
+          [
+            "28 intakes*",
+            "Example motors logged."
+          ],
+          [
+            "21 approvals*",
+            "Example estimates authorized."
+          ],
+          [
+            "19 reports*",
+            "Example service records issued."
+          ]
+        ],
+        "stat": "28 intakes*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Trace a job through the shop",
+        "body": "Give the customer a named contact and a clear status at each handoff.",
+        "points": [
+          [
+            "Receiving",
+            "Match the unit to the customer request."
+          ],
+          [
+            "Work cell",
+            "Record approved work and any findings."
+          ],
+          [
+            "Release",
+            "Attach records and confirm dispatch details."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Schedule",
+        "title": "Agree on the return date",
+        "body": "Use the schedule page to describe the workshop's actual lead-time process.",
+        "points": [
+          [
+            "Quote review",
+            "Confirm scope and priority."
+          ],
+          [
+            "Bench window",
+            "Assign work after authorization."
+          ],
+          [
+            "Dispatch notice",
+            "Send timing and receiving instructions."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Controls",
+        "title": "Define service boundaries",
+        "body": "Publish only capabilities the workshop can document and deliver.",
+        "points": [
+          [
+            "Out-of-scope work",
+            "Escalate to the buyer before proceeding."
+          ],
+          [
+            "Parts delay",
+            "Update the return window once known."
+          ],
+          [
+            "Customer acceptance",
+            "Agree on the required records."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Contact",
+        "title": "Request a workshop assessment",
+        "body": "Make it easy to route a first request to the person who can quote it.",
+        "points": [
+          [
+            "Send unit details",
+            "Provide the asset identifier and service concern."
+          ],
+          [
+            "Set the deadline",
+            "Share the required return date."
+          ],
+          [
+            "Book intake",
+            "Insert the workshop contact and hours."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "night-market-vendor-marketing-plan",
+    "name": "Free Night Market Vendor Marketing Plan PowerPoint Template",
+    "shortName": "Night Market Vendor Marketing Plan",
+    "category": "Marketing Plan",
+    "categorySlug": "marketing",
+    "description": "Promote a night market through vendor previews, neighborhood channels, event reminders and attendance measurement.",
+    "longDescription": "Plan an independent night market campaign from stall reveals through the event recap, with sample RSVP and arrival figures and contingency messaging.",
+    "accent": "FFB969",
+    "dark": "26152E",
+    "soft": "593955",
+    "paper": "FFF1DA",
+    "tags": [
+      "Night market",
+      "Event promotion",
+      "Vendor marketing"
+    ],
+    "included": [
+      "Bring the block out after dark",
+      "Build a reason to visit",
+      "Lead with vendor stories",
+      "Connect interest to arrivals",
+      "Divide the work by channel",
+      "Roll out in waves",
+      "Keep the event details current",
+      "Approve the launch calendar"
+    ],
+    "bestFor": [
+      "Event producers",
+      "Market operators",
+      "Local marketing teams"
+    ],
+    "cover": [
+      "Marketing Plan",
+      "Bring the block out after dark",
+      "A campaign planning deck for a fictional night market and its independent vendors."
+    ],
+    "coverLabels": [
+      "Meet the makers",
+      "Plan a visit",
+      "Share the night"
+    ],
+    "style": "lantern",
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Build a reason to visit",
+        "body": "Position the market as an evening worth planning with a neighbor.",
+        "points": [
+          [
+            "Local regulars",
+            "Want a predictable place to meet."
+          ],
+          [
+            "First visitors",
+            "Need clear travel and access information."
+          ],
+          [
+            "Vendors",
+            "Need dates and assets they can share."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Creative",
+        "title": "Lead with vendor stories",
+        "body": "Give each vendor an easy way to show what will be on the table.",
+        "points": [
+          [
+            "Vendor spotlight",
+            "Share a maker and the stall offering."
+          ],
+          [
+            "Visit guide",
+            "Put opening hours and entry details together."
+          ],
+          [
+            "Reminder",
+            "Tell people when to leave and how to arrive."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Connect interest to arrivals",
+        "body": "Illustrative campaign figures for a single market night.",
+        "points": [
+          [
+            "600 visits*",
+            "Example visits to the event guide."
+          ],
+          [
+            "180 RSVPs*",
+            "Example intent recorded before the night."
+          ],
+          [
+            "120 scans*",
+            "Example check-ins captured at the entry."
+          ]
+        ],
+        "stat": "600 visits*"
+      },
+      {
+        "eyebrow": "Channels",
+        "title": "Divide the work by channel",
+        "body": "Give partner and organizer channels distinct responsibilities.",
+        "points": [
+          [
+            "Vendor posts",
+            "Publish product previews and personal notes."
+          ],
+          [
+            "Neighborhood list",
+            "Explain travel, access and start time."
+          ],
+          [
+            "Event page",
+            "Maintain the live details and weather notice."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Roll out in waves",
+        "body": "Schedule creative, reminders and post-event reporting.",
+        "points": [
+          [
+            "Reveal",
+            "Introduce the stalls and publish the date."
+          ],
+          [
+            "Reminder",
+            "Send the visit guide with a clear arrival plan."
+          ],
+          [
+            "Recap",
+            "Thank vendors and review campaign evidence."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Keep the event details current",
+        "body": "Establish a shared place to confirm changes before partners repost them.",
+        "points": [
+          [
+            "Weather",
+            "Prepare an update and an alternate date field."
+          ],
+          [
+            "Access",
+            "Verify entry details with the operations lead."
+          ],
+          [
+            "Attribution",
+            "Record coverage gaps in the scan count."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Approve the launch calendar",
+        "body": "Confirm the budget, vendor assets and the owner for event updates.",
+        "points": [
+          [
+            "Budget owner",
+            "Sign off on the paid promotion amount."
+          ],
+          [
+            "Vendor lead",
+            "Confirm assets and deadline."
+          ],
+          [
+            "Comms lead",
+            "Own updates and the recap."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bus-stop-wayfinding-pilot-proposal",
+    "name": "Free Bus Stop Wayfinding Pilot Proposal PowerPoint Template",
+    "shortName": "Bus Stop Wayfinding Pilot Proposal",
+    "category": "Project Proposal",
+    "categorySlug": "project-proposal",
+    "description": "Propose a bus stop wayfinding pilot with site selection, rider observation, sign testing and a clear approval request.",
+    "longDescription": "Use this editable proposal to evaluate departure boards and on-foot directions for a small stop group before funding a wider wayfinding rollout.",
+    "accent": "244B91",
+    "dark": "162842",
+    "soft": "DAE8FD",
+    "paper": "F7FAFF",
+    "tags": [
+      "Transit signage",
+      "Wayfinding pilot",
+      "Project approval"
+    ],
+    "included": [
+      "Can riders find the right stop?",
+      "The decision starts off-platform",
+      "Test a small stop group",
+      "Record the wrong turns",
+      "Compare the same walking tasks",
+      "Sequence the field work",
+      "Keep the route usable",
+      "Fund the sign trial"
+    ],
+    "bestFor": [
+      "Transit project teams",
+      "Civic design studios",
+      "Municipal reviewers"
+    ],
+    "cover": [
+      "Project Proposal",
+      "Can riders find the right stop?",
+      "A pilot proposal for clearer directions from the street to the correct bus stop."
+    ],
+    "coverLabels": [
+      "Street entry",
+      "Decision point",
+      "Boarding"
+    ],
+    "style": "route",
+    "story": [
+      {
+        "eyebrow": "Problem",
+        "title": "The decision starts off-platform",
+        "body": "A rider entering the block must connect the street name with the right boarding point.",
+        "points": [
+          [
+            "Street entry",
+            "Riders recognize different landmarks."
+          ],
+          [
+            "Crossing",
+            "Opposite-direction poles can look similar."
+          ],
+          [
+            "Stop pole",
+            "Route details compete with other information."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Scope",
+        "title": "Test a small stop group",
+        "body": "Limit the pilot to signs, directions and rider observation in a shared service area.",
+        "points": [
+          [
+            "Site selection",
+            "Choose stops with documented navigation questions."
+          ],
+          [
+            "Prototype",
+            "Use temporary, approved sign mockups."
+          ],
+          [
+            "Observation",
+            "Record where people hesitate or ask for help."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Record the wrong turns",
+        "body": "Illustrative baseline observations show how to frame the pilot measures.",
+        "points": [
+          [
+            "30 walks*",
+            "Sample rider navigation attempts."
+          ],
+          [
+            "9 detours*",
+            "Sample walks involving a wrong turn."
+          ],
+          [
+            "3 questions*",
+            "Sample requests for directions during walks."
+          ]
+        ],
+        "stat": "30 walks*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Compare the same walking tasks",
+        "body": "Observe a baseline and prototype pass using the same start points.",
+        "points": [
+          [
+            "Baseline",
+            "Ask participants to locate a named stop."
+          ],
+          [
+            "Test pass",
+            "Run comparable routes after sign installation."
+          ],
+          [
+            "Debrief",
+            "Log landmark recognition and decision points."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Sequence the field work",
+        "body": "Keep permissions and accessibility review ahead of installation.",
+        "points": [
+          [
+            "Review",
+            "Confirm locations and sign ownership."
+          ],
+          [
+            "Install",
+            "Fit temporary signs during the pilot window."
+          ],
+          [
+            "Measure",
+            "Collect observations and remove mockups."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Keep the route usable",
+        "body": "Work with the stop owner on safety, access and cleanup.",
+        "points": [
+          [
+            "Obstruction",
+            "Preserve clear movement around the sign."
+          ],
+          [
+            "Unclear sample",
+            "Record participant and timing limits."
+          ],
+          [
+            "Service changes",
+            "Pause comparison if boarding locations move."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Approval",
+        "title": "Fund the sign trial",
+        "body": "Ask for a pilot budget, field lead and review date.",
+        "points": [
+          [
+            "Budget",
+            "Confirm prototype and observation costs."
+          ],
+          [
+            "Lead",
+            "Name the stop owner and field coordinator."
+          ],
+          [
+            "Review",
+            "Agree on how the wider rollout will be decided."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sales-territory-coverage-report",
+    "name": "Free Sales Territory Coverage Report PowerPoint Template",
+    "shortName": "Sales Territory Coverage Report",
+    "category": "Sales Report",
+    "categorySlug": "sales-report",
+    "description": "Review sales territory coverage through assigned accounts, recent contact and next actions by segment.",
+    "longDescription": "Help managers distinguish account assignment from real outreach, agree on touch rules and queue coverage work where account ownership or activity is missing.",
+    "accent": "97421D",
+    "dark": "392519",
+    "soft": "F2D3A9",
+    "paper": "FFF8EB",
+    "tags": [
+      "Territory coverage",
+      "Account ownership",
+      "Sales operations"
+    ],
+    "included": [
+      "Which accounts are covered?",
+      "Define a covered account",
+      "Find gaps by account group",
+      "Count the coverage gap",
+      "Reconcile roster and activity",
+      "Queue the next touches",
+      "Make the omissions visible",
+      "Commit to a coverage recheck"
+    ],
+    "bestFor": [
+      "Sales managers",
+      "Revenue operations teams",
+      "Territory planners"
+    ],
+    "cover": [
+      "Sales Report",
+      "Which accounts are covered?",
+      "A reporting deck that separates named ownership from recent account activity."
+    ],
+    "coverLabels": [
+      "Assigned",
+      "Contacted",
+      "Unworked"
+    ],
+    "style": "matrix",
+    "story": [
+      {
+        "eyebrow": "Baseline",
+        "title": "Define a covered account",
+        "body": "Write down the events that qualify an account as covered in this review.",
+        "points": [
+          [
+            "Population",
+            "Active accounts in the current territory roster."
+          ],
+          [
+            "Ownership",
+            "A current rep is named in the roster."
+          ],
+          [
+            "Touch rule",
+            "Use a completed contact within the review window."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Segments",
+        "title": "Find gaps by account group",
+        "body": "Separate the gaps a territory owner can address from the gaps that need routing.",
+        "points": [
+          [
+            "Owned and active",
+            "Maintain the current follow-up rhythm."
+          ],
+          [
+            "Owned and quiet",
+            "Queue accounts for owner review."
+          ],
+          [
+            "Unassigned",
+            "Send for routing before assigning outreach."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Count the coverage gap",
+        "body": "Illustrative account totals for a single territory.",
+        "points": [
+          [
+            "120 eligible*",
+            "Example accounts in scope."
+          ],
+          [
+            "90 contacted*",
+            "Example accounts meeting the touch rule."
+          ],
+          [
+            "30 open*",
+            "Example accounts requiring assignment or outreach."
+          ]
+        ],
+        "stat": "120 eligible*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Reconcile roster and activity",
+        "body": "Use the same account keys and reporting cutoff across exports.",
+        "points": [
+          [
+            "Roster",
+            "Freeze the active account list."
+          ],
+          [
+            "Activity",
+            "Deduplicate contacts before classifying."
+          ],
+          [
+            "Exceptions",
+            "Flag stale ownership and missing identifiers."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Actions",
+        "title": "Queue the next touches",
+        "body": "Hand each work item to a role with the context needed to act.",
+        "points": [
+          [
+            "Manager",
+            "Resolve disputed ownership."
+          ],
+          [
+            "Rep",
+            "Review quiet accounts before contacting."
+          ],
+          [
+            "Operations",
+            "Fix routing rules and missing keys."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Make the omissions visible",
+        "body": "Document when the data cannot represent complete account work.",
+        "points": [
+          [
+            "Offline contact",
+            "Identify entries recorded outside the system."
+          ],
+          [
+            "Duplicates",
+            "Check merges around the reporting date."
+          ],
+          [
+            "Cutoff",
+            "Label late activity separately."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Next review",
+        "title": "Commit to a coverage recheck",
+        "body": "Choose an owner to rerun the report after the outreach window closes.",
+        "points": [
+          [
+            "Routing owner",
+            "Publish assignment changes."
+          ],
+          [
+            "Territory lead",
+            "Confirm the open-account list."
+          ],
+          [
+            "Review date",
+            "Agree when to compare movement."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "simple-circuits-investigation-lesson",
+    "name": "Free Simple Circuits Investigation Lesson PowerPoint Template",
+    "shortName": "Simple Circuits Investigation Lesson",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "description": "Teach simple circuits with editable diagrams, prediction prompts, worked observations and an exit ticket.",
+    "longDescription": "Use this classroom presentation to compare open and closed circuit diagrams, explain what students observed and check their reasoning with a short exit prompt.",
+    "accent": "215B9A",
+    "dark": "15284D",
+    "soft": "DFEFFF",
+    "paper": "F5FAFF",
+    "tags": [
+      "Simple circuits",
+      "Science investigation",
+      "Open and closed circuits"
+    ],
+    "included": [
+      "Where does the circuit open?",
+      "Trace a complete path",
+      "Compare open and closed paths",
+      "Read a sample observation set",
+      "Test the prediction on paper",
+      "Move from pairs to discussion",
+      "Check each return path",
+      "Explain why the bulb stays dark"
+    ],
+    "bestFor": [
+      "Elementary science teachers",
+      "STEM educators",
+      "Curriculum designers"
+    ],
+    "cover": [
+      "Lesson Plan",
+      "Where does the circuit open?",
+      "An editable classroom lesson for predicting whether a simple circuit diagram lights a bulb."
+    ],
+    "coverLabels": [
+      "Predict",
+      "Compare",
+      "Explain"
+    ],
+    "style": "circuit",
+    "story": [
+      {
+        "eyebrow": "Goal",
+        "title": "Trace a complete path",
+        "body": "Ask learners to trace from the source through the bulb and back to the source.",
+        "points": [
+          [
+            "Identify",
+            "Point to the source, wire and bulb."
+          ],
+          [
+            "Trace",
+            "Follow each connection on the diagram."
+          ],
+          [
+            "Explain",
+            "Say what changes when a gap appears."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Concept",
+        "title": "Compare open and closed paths",
+        "body": "Move an editable switch shape to show how the circuit path changes.",
+        "points": [
+          [
+            "Closed path",
+            "The drawing shows a complete loop."
+          ],
+          [
+            "Open path",
+            "A break interrupts the loop."
+          ],
+          [
+            "Predict",
+            "Explain which diagram could light the bulb."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Read a sample observation set",
+        "body": "The counts represent a fictional class example. Replace them with your class results.",
+        "points": [
+          [
+            "8 groups*",
+            "Example groups making a prediction."
+          ],
+          [
+            "6 groups*",
+            "Example groups revising a diagram."
+          ],
+          [
+            "8 sketches*",
+            "Example annotated diagrams collected."
+          ]
+        ],
+        "stat": "8 groups*"
+      },
+      {
+        "eyebrow": "Investigation",
+        "title": "Test the prediction on paper",
+        "body": "Use diagram cards first so every learner can explain the reason for a prediction.",
+        "points": [
+          [
+            "Draw",
+            "Sketch a source, bulb and connecting path."
+          ],
+          [
+            "Change",
+            "Introduce a single gap in the drawing."
+          ],
+          [
+            "Compare",
+            "Explain how the new drawing differs."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Lesson plan",
+        "title": "Move from pairs to discussion",
+        "body": "Keep the worksheet, the discussion and the exit ticket connected to the same learning goal.",
+        "points": [
+          [
+            "Warm-up",
+            "Ask learners to point out a circuit gap."
+          ],
+          [
+            "Pair task",
+            "Compare two diagrams and explain the prediction."
+          ],
+          [
+            "Share-out",
+            "Choose drawings that show different reasoning."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Misconception",
+        "title": "Check each return path",
+        "body": "Look for drawings that stop at the bulb or pass through an unconnected wire.",
+        "points": [
+          [
+            "Missing connection",
+            "Ask students to trace back to the source."
+          ],
+          [
+            "Wire crossing",
+            "Ask whether the drawing shows a contact."
+          ],
+          [
+            "Follow-up",
+            "Give a new drawing to explain independently."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Exit ticket",
+        "title": "Explain why the bulb stays dark",
+        "body": "Ask learners to cite a visible feature of a circuit diagram in their answer.",
+        "points": [
+          [
+            "Mark the gap",
+            "Circle the break in the path."
+          ],
+          [
+            "Fix the drawing",
+            "Add a connection on paper."
+          ],
+          [
+            "Explain",
+            "Describe how the edit completes the loop."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "transit-waiting-sociology-thesis-defense",
+    "name": "Free Transit Waiting Sociology Thesis Defense PowerPoint Template",
+    "shortName": "Transit Waiting Sociology Thesis Defense",
+    "category": "Thesis Defense",
+    "categorySlug": "thesis-defense",
+    "description": "Defend a sociology thesis about how transit riders experience waiting, with field notes, interview coding and claims bounded by the study design.",
+    "longDescription": "Present an original fictional research project on waiting at transit stops. The deck separates research question, observation protocol, evidence and limitations for an academic committee.",
+    "accent": "725348",
+    "dark": "302320",
+    "soft": "E9D8C8",
+    "paper": "FBF5EB",
+    "tags": [
+      "Transit waiting",
+      "Sociology defense",
+      "Field observations"
+    ],
+    "included": [
+      "The social experience of waiting",
+      "What makes a wait feel uncertain?",
+      "Treat waiting as situated",
+      "Show the limits of the sample",
+      "Code each waiting episode",
+      "Separate themes from claims",
+      "Bound the interpretation",
+      "Invite questions about the inference"
+    ],
+    "bestFor": [
+      "Sociology students",
+      "Qualitative researchers",
+      "Thesis defense committees"
+    ],
+    "cover": [
+      "Thesis Defense",
+      "The social experience of waiting",
+      "A thesis-defense deck for an illustrative qualitative study at transit stops."
+    ],
+    "coverLabels": [
+      "Setting",
+      "Interpretation",
+      "Limits"
+    ],
+    "style": "fieldnotes",
+    "story": [
+      {
+        "eyebrow": "Question",
+        "title": "What makes a wait feel uncertain?",
+        "body": "Frame the study around how riders interpret a wait in a shared public space.",
+        "points": [
+          [
+            "Unit of analysis",
+            "A waiting episode at a stop."
+          ],
+          [
+            "Research question",
+            "How do riders interpret information and delay?"
+          ],
+          [
+            "Relevance",
+            "Public waiting is shaped by social context."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Framework",
+        "title": "Treat waiting as situated",
+        "body": "Link the research question to your actual sources before presenting.",
+        "points": [
+          [
+            "Space",
+            "Describe where people stand and what they can see."
+          ],
+          [
+            "Information",
+            "Record which cues riders use about arrival."
+          ],
+          [
+            "Interaction",
+            "Distinguish solo waiting from collective responses."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Show the limits of the sample",
+        "body": "Illustrative values describe a fictional study. Add your actual corpus counts and excerpts.",
+        "points": [
+          [
+            "12 sessions*",
+            "Example observation sessions."
+          ],
+          [
+            "16 riders*",
+            "Example participants in short interviews."
+          ],
+          [
+            "3 stops*",
+            "Example sites included in the study."
+          ]
+        ],
+        "stat": "12 sessions*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Code each waiting episode",
+        "body": "Set out how an observation moved from a field note to a tentative theme.",
+        "points": [
+          [
+            "Collect",
+            "Log the setting, events and visible cues."
+          ],
+          [
+            "Code",
+            "Group comparable episodes with a shared rubric."
+          ],
+          [
+            "Audit",
+            "Review disagreements and revisit source notes."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Argument",
+        "title": "Separate themes from claims",
+        "body": "Show the route from interpretation to evidence and name a plausible rival reading.",
+        "points": [
+          [
+            "Theme",
+            "Riders actively cross-check uncertain timings."
+          ],
+          [
+            "Evidence slot",
+            "Insert an anonymized excerpt and observation."
+          ],
+          [
+            "Rival reading",
+            "A specific schedule change may explain the pattern."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Bound the interpretation",
+        "body": "Explain how the stop sample and observation windows shape what can be claimed.",
+        "points": [
+          [
+            "Setting",
+            "Sites share a local network and timetable."
+          ],
+          [
+            "Recruitment",
+            "Short interviews can miss infrequent riders."
+          ],
+          [
+            "Timing",
+            "Observation windows omit some service patterns."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Defense",
+        "title": "Invite questions about the inference",
+        "body": "Close with a claim you can support, a limitation and a next research step.",
+        "points": [
+          [
+            "Claim",
+            "Add the conclusion your evidence warrants."
+          ],
+          [
+            "Limit",
+            "Name the least tested interpretation."
+          ],
+          [
+            "Next study",
+            "Propose a comparison with another setting."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "hand-therapy-intake-clinical-case",
+    "name": "Free Hand Therapy Intake Clinical Case PowerPoint Template",
+    "shortName": "Hand Therapy Intake Clinical Case",
+    "category": "Clinical Case",
+    "categorySlug": "medical",
+    "description": "Present a fictional hand therapy intake case with an activity history, documented observations, evidence gaps and a referral handoff.",
+    "longDescription": "Use this case conference template to distinguish patient-reported activity, observed documentation and unresolved questions. It is designed for de-identified teaching scenarios.",
+    "accent": "3F6263",
+    "dark": "203739",
+    "soft": "DBE9E4",
+    "paper": "F7FBF8",
+    "tags": [
+      "Hand therapy intake",
+      "Clinical case conference",
+      "Case documentation"
+    ],
+    "included": [
+      "Hand therapy intake review",
+      "Capture the reason for review",
+      "Separate report and observation",
+      "Index what the team has",
+      "Record the evidence trail",
+      "Plan the record review",
+      "Keep the teaching case de-identified",
+      "Close with a handoff question"
+    ],
+    "bestFor": [
+      "Hand therapy educators",
+      "Allied health students",
+      "Case conference facilitators"
+    ],
+    "cover": [
+      "Clinical Case",
+      "Hand therapy intake review",
+      "A fictional teaching case for organizing activity goals, observations and questions to carry forward."
+    ],
+    "coverLabels": [
+      "Activity history",
+      "Observed record",
+      "Open questions"
+    ],
+    "style": "clipboard",
+    "story": [
+      {
+        "eyebrow": "Referral",
+        "title": "Capture the reason for review",
+        "body": "Use a fictional case identifier and document who requested the review.",
+        "points": [
+          [
+            "Referral reason",
+            "A person reports difficulty with a routine hand task."
+          ],
+          [
+            "Activity goal",
+            "Record what the person wants to resume."
+          ],
+          [
+            "Context",
+            "Document relevant work and home demands."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Case snapshot",
+        "title": "Separate report and observation",
+        "body": "Keep the speaker and source clear for every entry.",
+        "points": [
+          [
+            "Person reports",
+            "Opening jars is a priority activity."
+          ],
+          [
+            "Team observed",
+            "A sample activity was discussed at intake."
+          ],
+          [
+            "Still unknown",
+            "The referral does not include prior records."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Index what the team has",
+        "body": "Fictional record counts illustrate a case packet. Replace with a de-identified record inventory.",
+        "points": [
+          [
+            "2 notes*",
+            "Illustrative intake documents available."
+          ],
+          [
+            "3 goals*",
+            "Illustrative activity priorities named."
+          ],
+          [
+            "1 record*",
+            "Illustrative external document pending."
+          ]
+        ],
+        "stat": "2 notes*"
+      },
+      {
+        "eyebrow": "Assessment record",
+        "title": "Record the evidence trail",
+        "body": "Use the case discussion to identify what was documented and what needs checking.",
+        "points": [
+          [
+            "History source",
+            "Identify the interview or note by date."
+          ],
+          [
+            "Observation source",
+            "Record who documented the example task."
+          ],
+          [
+            "Question for review",
+            "Write the observation you need to clarify."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Handoff",
+        "title": "Plan the record review",
+        "body": "Use this teaching slide to assign documentation tasks for a case conference.",
+        "points": [
+          [
+            "Before the review",
+            "Request the missing referral record."
+          ],
+          [
+            "At the review",
+            "Compare the goals with documented activities."
+          ],
+          [
+            "After the review",
+            "Update the case note with unresolved questions."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Boundaries",
+        "title": "Keep the teaching case de-identified",
+        "body": "Give learners the details needed to discuss documentation.",
+        "points": [
+          [
+            "Identifiers",
+            "Replace names and dates with fictional entries."
+          ],
+          [
+            "Record gaps",
+            "Label missing material clearly."
+          ],
+          [
+            "Clinical inference",
+            "Reserve conclusions for appropriate supervision."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Discussion",
+        "title": "Close with a handoff question",
+        "body": "Ask which missing fact would help the team interpret the activity concern.",
+        "points": [
+          [
+            "Goal to confirm",
+            "Use the person's own language for the activity."
+          ],
+          [
+            "Record to request",
+            "Name the missing document."
+          ],
+          [
+            "Discussion prompt",
+            "Which observation needs a clearer source?"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "virtual-reality-orientation-pilot-brief",
+    "name": "Free Virtual Reality Orientation Pilot Brief PowerPoint Template",
+    "shortName": "Virtual Reality Orientation Pilot Brief",
+    "category": "AI & Technology",
+    "categorySlug": "artificial-intelligence",
+    "description": "Explain a virtual reality orientation pilot through scene scope, training flow, fictional usability metrics and consent safeguards.",
+    "longDescription": "Introduce a VR walkthrough to training leaders. The deck covers environment capture, offline fallback, accessibility and the decision criteria for a limited pilot.",
+    "accent": "A5F1DA",
+    "dark": "142720",
+    "soft": "29483D",
+    "paper": "EAFDF2",
+    "tags": [
+      "Virtual reality",
+      "Staff orientation",
+      "Technology pilot"
+    ],
+    "included": [
+      "Walk the site before day one",
+      "Orientation time is limited",
+      "Build an orientation scene",
+      "Measure usability in practice",
+      "Connect the tour to follow-up",
+      "Start with one route",
+      "Offer an equivalent walkthrough",
+      "Approve a limited usability pilot"
+    ],
+    "bestFor": [
+      "Learning technology teams",
+      "VR product teams",
+      "Training program owners"
+    ],
+    "cover": [
+      "AI & Technology",
+      "Walk the site before day one",
+      "A technology brief for a fictional virtual orientation experience with a guided alternative."
+    ],
+    "coverLabels": [
+      "Scene library",
+      "Practice task",
+      "Facilitator"
+    ],
+    "style": "viewport",
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Orientation time is limited",
+        "body": "A new starter may arrive before a guide or training room is available.",
+        "points": [
+          [
+            "Setting",
+            "A shared worksite uses a guided introductory tour."
+          ],
+          [
+            "Problem",
+            "Group start dates create uneven access to staff time."
+          ],
+          [
+            "Pilot goal",
+            "Let participants rehearse the route and ask better questions."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "System",
+        "title": "Build an orientation scene",
+        "body": "Keep the virtual activity scoped to navigation and familiarization.",
+        "points": [
+          [
+            "Scene library",
+            "Represent familiar locations with editable labels."
+          ],
+          [
+            "Practice task",
+            "Ask the learner to find a named destination."
+          ],
+          [
+            "Facilitator view",
+            "Provide a reset and an observation log."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Measure usability in practice",
+        "body": "All figures are illustrative pilot signals. Replace them with results from your study.",
+        "points": [
+          [
+            "15 sessions*",
+            "Example sessions observed."
+          ],
+          [
+            "12 completions*",
+            "Example guided tasks finished."
+          ],
+          [
+            "3 pauses*",
+            "Example user-initiated breaks."
+          ]
+        ],
+        "stat": "15 sessions*"
+      },
+      {
+        "eyebrow": "Workflow",
+        "title": "Connect the tour to follow-up",
+        "body": "Give the participant control over the session and offer the same outcome through an alternative.",
+        "points": [
+          [
+            "Briefing",
+            "Explain the experience and the opt-out route."
+          ],
+          [
+            "Walkthrough",
+            "Show where to pause or request help."
+          ],
+          [
+            "Debrief",
+            "Collect navigation questions for the site guide."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Start with one route",
+        "body": "Expand the library after you can verify the content and coaching process.",
+        "points": [
+          [
+            "Draft",
+            "Agree on route and destination labels."
+          ],
+          [
+            "Pilot",
+            "Compare a guided tour with the optional VR walk."
+          ],
+          [
+            "Review",
+            "Decide whether to extend to another location."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Safeguards",
+        "title": "Offer an equivalent walkthrough",
+        "body": "Define stop criteria and participant choices before the first session.",
+        "points": [
+          [
+            "Comfort",
+            "Let participants leave the session whenever needed."
+          ],
+          [
+            "Access",
+            "Provide a facilitated or flat-screen format."
+          ],
+          [
+            "Data",
+            "Document which session notes are retained."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Approve a limited usability pilot",
+        "body": "Ask for a training owner and a review date before adding scenes.",
+        "points": [
+          [
+            "Owner",
+            "Name a facilitator and a site reviewer."
+          ],
+          [
+            "Success criteria",
+            "Agree on completion and comfort measures."
+          ],
+          [
+            "Review",
+            "Approve the pilot window and feedback process."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "botanical-field-guide-illustration-portfolio",
+    "name": "Free Botanical Field Guide Illustration Portfolio PowerPoint Template",
+    "shortName": "Botanical Field Guide Illustration Portfolio",
+    "category": "Creative Portfolio",
+    "categorySlug": "portfolio",
+    "description": "Show botanical illustration work through specimen studies, annotation systems, proofing decisions and editorial handoff.",
+    "longDescription": "Present a cohesive field guide illustration portfolio for publishers and cultural institutions. Replace the editable sample shapes with your own drawings and leave room for credits.",
+    "accent": "32593B",
+    "dark": "203729",
+    "soft": "E0E8CC",
+    "paper": "FBF9ED",
+    "tags": [
+      "Botanical illustration",
+      "Field guide design",
+      "Illustration portfolio"
+    ],
+    "included": [
+      "Field guide illustration",
+      "Define what readers need to see",
+      "Show the annotation system",
+      "Report a sample proofing pass",
+      "From source notes to proof",
+      "Hand over a complete set",
+      "Keep sources and credits clear",
+      "Discuss a field guide commission"
+    ],
+    "bestFor": [
+      "Illustrators",
+      "Educational publishers",
+      "Editorial art directors"
+    ],
+    "cover": [
+      "Creative Portfolio",
+      "Field guide illustration",
+      "A portfolio deck for showing how illustrations help readers compare and identify features."
+    ],
+    "coverLabels": [
+      "Study",
+      "Notation",
+      "Proof"
+    ],
+    "style": "botanical",
+    "story": [
+      {
+        "eyebrow": "Brief",
+        "title": "Define what readers need to see",
+        "body": "An illustration brief starts with the features that distinguish a subject on the page.",
+        "points": [
+          [
+            "Audience",
+            "Readers consulting a printed or digital guide."
+          ],
+          [
+            "Task",
+            "Compare features clearly across facing pages."
+          ],
+          [
+            "Constraint",
+            "Keep linework legible at reduced size."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Work sample",
+        "title": "Show the annotation system",
+        "body": "Use a sample feature, a close view and a consistent label style.",
+        "points": [
+          [
+            "Overall study",
+            "Set the silhouette and orientation."
+          ],
+          [
+            "Detail view",
+            "Magnify the feature under discussion."
+          ],
+          [
+            "Label",
+            "Connect a short caption with an editable leader."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Proof",
+        "title": "Report a sample proofing pass",
+        "body": "All counts below belong to a fictional portfolio case study.",
+        "points": [
+          [
+            "12 drawings*",
+            "Example studies reviewed for line quality."
+          ],
+          [
+            "4 details*",
+            "Example feature enlargements revised."
+          ],
+          [
+            "2 proofs*",
+            "Example print proofs marked up."
+          ]
+        ],
+        "stat": "12 drawings*"
+      },
+      {
+        "eyebrow": "Process",
+        "title": "From source notes to proof",
+        "body": "Explain which decisions were made with the editor and where you kept a revision record.",
+        "points": [
+          [
+            "Study",
+            "Check references and sketch on a fixed scale."
+          ],
+          [
+            "Review",
+            "Flag uncertain features for editorial review."
+          ],
+          [
+            "Prepare",
+            "Deliver artwork and caption notes together."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Production",
+        "title": "Hand over a complete set",
+        "body": "Give editors and printers a clean way to find each drawing and its labels.",
+        "points": [
+          [
+            "Inventory",
+            "Name files to match the editorial index."
+          ],
+          [
+            "Captions",
+            "Pair each label with an artwork identifier."
+          ],
+          [
+            "Proof notes",
+            "Record sizes and contrast adjustments."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Constraints",
+        "title": "Keep sources and credits clear",
+        "body": "Use the portfolio to document commissioned work and credit terms.",
+        "points": [
+          [
+            "Rights",
+            "Include only work approved for the portfolio."
+          ],
+          [
+            "References",
+            "List source or specimen details as appropriate."
+          ],
+          [
+            "Limitations",
+            "Mark diagram shapes as illustrative."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Contact",
+        "title": "Discuss a field guide commission",
+        "body": "Use the final slide to make the next editorial conversation easy.",
+        "points": [
+          [
+            "Scope",
+            "Ask about drawing list and publication formats."
+          ],
+          [
+            "Workflow",
+            "Agree on review points and reference access."
+          ],
+          [
+            "Contact",
+            "Insert portfolio address and reply details."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sdk-compatibility-product-roadmap",
+    "name": "Free SDK Compatibility Product Roadmap PowerPoint Template",
+    "shortName": "SDK Compatibility Product Roadmap",
+    "category": "Product Roadmap",
+    "categorySlug": "product-roadmap",
+    "description": "Plan SDK compatibility improvements by runtime, contract test coverage, maintainer communication and upgrade readiness.",
+    "longDescription": "Use this product roadmap for platform and developer experience teams. It maps verified compatibility, migration guidance and a release decision by runtime.",
+    "accent": "A6DDF5",
+    "dark": "1E293C",
+    "soft": "353D58",
+    "paper": "F3F6FF",
+    "tags": [
+      "SDK compatibility",
+      "Developer roadmap",
+      "Runtime support"
+    ],
+    "included": [
+      "Keep SDK upgrades predictable",
+      "Support promises need evidence",
+      "Group work by compatibility promise",
+      "Inventory the current baseline",
+      "Map a test to each promise",
+      "Move through compatibility gates",
+      "Make exceptions visible",
+      "Set the next compatibility review"
+    ],
+    "bestFor": [
+      "Developer experience teams",
+      "Platform product managers",
+      "SDK maintainers"
+    ],
+    "cover": [
+      "Product Roadmap",
+      "Keep SDK upgrades predictable",
+      "An editable roadmap for compatibility evidence, runtime support and upgrade readiness."
+    ],
+    "coverLabels": [
+      "Baseline",
+      "Verification",
+      "Release"
+    ],
+    "style": "brackets",
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Support promises need evidence",
+        "body": "A maintainer needs to know which runtime and SDK combinations have been verified.",
+        "points": [
+          [
+            "Customer question",
+            "Can we upgrade our runtime and keep this SDK?"
+          ],
+          [
+            "Maintainer question",
+            "Which combinations are tested on each change?"
+          ],
+          [
+            "Documentation gap",
+            "Current notes mix verified and planned support."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Scope",
+        "title": "Group work by compatibility promise",
+        "body": "Keep the roadmap tied to a specific customer-facing contract.",
+        "points": [
+          [
+            "Runtime support",
+            "Name supported runtimes and policy owners."
+          ],
+          [
+            "Contract tests",
+            "Verify representative calls and response shapes."
+          ],
+          [
+            "Upgrade guide",
+            "Explain what an existing customer should check."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Inventory the current baseline",
+        "body": "Replace these illustrative inputs with your maintained support register.",
+        "points": [
+          [
+            "6 runtimes*",
+            "Example runtime entries in the register."
+          ],
+          [
+            "4 verified*",
+            "Example runtime entries with current test evidence."
+          ],
+          [
+            "2 pending*",
+            "Example entries waiting on verification."
+          ]
+        ],
+        "stat": "6 runtimes*"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Map a test to each promise",
+        "body": "Connect a compatibility statement to the corresponding verification and release note.",
+        "points": [
+          [
+            "Maintainer",
+            "Define the expected behavior for each combination."
+          ],
+          [
+            "Test owner",
+            "Record evidence in the current report."
+          ],
+          [
+            "Docs owner",
+            "Publish the promise and known exceptions."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Roadmap",
+        "title": "Move through compatibility gates",
+        "body": "Choose when a runtime can move from planned to verified and published.",
+        "points": [
+          [
+            "Baseline",
+            "Agree on scope and compatibility criteria."
+          ],
+          [
+            "Verification",
+            "Run contract checks and review failures."
+          ],
+          [
+            "Release",
+            "Publish support notes and upgrade guidance."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risks",
+        "title": "Make exceptions visible",
+        "body": "Give customers a supported path if a combination cannot pass review.",
+        "points": [
+          [
+            "Unverified runtime",
+            "Label it clearly in the support register."
+          ],
+          [
+            "Contract mismatch",
+            "Open a compatibility review before release."
+          ],
+          [
+            "Timing",
+            "Coordinate public change notices with support."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Set the next compatibility review",
+        "body": "Assign owners and schedule the release decision after evidence is collected.",
+        "points": [
+          [
+            "Product owner",
+            "Confirm scope and customer commitments."
+          ],
+          [
+            "Maintainer",
+            "Sign off on evidence and exception handling."
+          ],
+          [
+            "Release lead",
+            "Set the decision date and announce the plan."
+          ]
+        ]
+      }
+    ]
+  }
+]
