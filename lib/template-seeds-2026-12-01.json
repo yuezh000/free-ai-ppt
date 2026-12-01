@@ -1,0 +1,1826 @@
+[
+  {
+    "slug": "self-storage-occupancy-business-plan",
+    "name": "Free Self-Storage Occupancy Business Plan PowerPoint Template",
+    "shortName": "Self-Storage Occupancy Business Plan",
+    "category": "Business Plan",
+    "categorySlug": "business-plan",
+    "description": "Plan a self-storage site around unit mix, lease-up, occupancy and the cost of keeping units available.",
+    "longDescription": "Use the unit ledger, occupancy example and lease-up gates to present a storage facility plan. Replace the fictional rent and occupancy inputs with your own site assumptions.",
+    "accent": "824522",
+    "dark": "30201A",
+    "soft": "F0DDCC",
+    "paper": "FFF8F0",
+    "tags": [
+      "Occupancy planning",
+      "Unit mix",
+      "Site economics"
+    ],
+    "bestFor": [
+      "Self-storage operators",
+      "Property entrepreneurs",
+      "Small business advisors"
+    ],
+    "style": "storage",
+    "cover": [
+      "Business Plan",
+      "Plan a self-storage site",
+      "Show how the unit mix, lease-up pace and site costs fit together."
+    ],
+    "coverLabels": [
+      "Unit mix",
+      "Lease-up"
+    ],
+    "included": [
+      "Plan a self-storage site",
+      "Define the catchment",
+      "Build the unit mix",
+      "Model occupied units",
+      "Map the move-in",
+      "Set the opening gates",
+      "Protect the cash runway",
+      "Approve a site review"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Define the catchment",
+        "body": "The plan starts with two renter needs and a site that can serve both.",
+        "points": [
+          [
+            "Household moves",
+            "Look for demand around move-in and move-out dates."
+          ],
+          [
+            "Trade storage",
+            "Ask local operators what access and unit depth they need."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Offer",
+        "title": "Build the unit mix",
+        "body": "Reserve flexible inventory for the sizes with the least certain demand.",
+        "points": [
+          [
+            "Compact bays",
+            "Test demand for boxes, files and seasonal items."
+          ],
+          [
+            "Larger bays",
+            "Offer practical loading access and keep the layout adaptable."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Model occupied units",
+        "body": "Count rent from occupied units before modeling fees or add-ons.",
+        "points": [
+          [
+            "Capacity",
+            "80* units are available in the worked example."
+          ],
+          [
+            "Leased inventory",
+            "60* occupied units imply 75%* occupancy."
+          ]
+        ],
+        "stat": "75%*",
+        "statLabel": "SAMPLE OCCUPANCY"
+      },
+      {
+        "eyebrow": "Operations",
+        "title": "Map the move-in",
+        "body": "Make the handoff make sense to renters and site staff.",
+        "points": [
+          [
+            "Booking",
+            "Confirm unit size and explain access before taking the reservation."
+          ],
+          [
+            "Handover",
+            "Record condition, issue access and explain how to close the rental."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Lease-up",
+        "title": "Set the opening gates",
+        "body": "Treat site readiness, lead flow and lease-up as separate decisions.",
+        "points": [
+          [
+            "Before opening",
+            "Verify access, lighting and accurate unit labels."
+          ],
+          [
+            "After opening",
+            "Track leads by unit size and review unfilled inventory."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Protect the cash runway",
+        "body": "Review slower leasing and rising site costs separately.",
+        "points": [
+          [
+            "Slow demand",
+            "Refresh listings and test a different size mix."
+          ],
+          [
+            "Cost pressure",
+            "Compare fixed expenses against a slower occupancy ramp."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Approve a site review",
+        "body": "Ask for approval to validate the site and the first lease-up assumptions.",
+        "points": [
+          [
+            "Assign",
+            "Name the owner of the property and demand checks."
+          ],
+          [
+            "Return",
+            "Bring the scenarios and any lease constraints to the next review."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "equipment-service-dispatch-startup-pitch",
+    "name": "Free Equipment Service Dispatch Startup Pitch Deck PowerPoint Template",
+    "shortName": "Equipment Service Dispatch Startup Pitch Deck",
+    "category": "Startup Pitch Deck",
+    "categorySlug": "pitch-deck",
+    "description": "Pitch a field-service dispatch app that matches equipment faults with the right service crew and visit window.",
+    "longDescription": "Present the buyer problem, dispatch workflow, fictional pilot and revenue assumptions for an equipment service software startup. Close with a pilot ask that operators can evaluate.",
+    "accent": "E1A4FE",
+    "dark": "24112C",
+    "soft": "462752",
+    "paper": "1B1024",
+    "tags": [
+      "Service dispatch",
+      "Field service app",
+      "Startup pilot"
+    ],
+    "bestFor": [
+      "Field-service founders",
+      "Equipment service teams",
+      "Startup mentors"
+    ],
+    "style": "dispatch",
+    "cover": [
+      "Startup Pitch Deck",
+      "Dispatch the right repair crew",
+      "An investor pitch for a field-service app built around equipment handoffs."
+    ],
+    "coverLabels": [
+      "Fault intake",
+      "Crew handoff"
+    ],
+    "included": [
+      "Dispatch the right repair crew",
+      "A fault starts a handoff",
+      "Give every visit a record",
+      "Count complete dispatches",
+      "Sell to the service desk",
+      "Pilot with a service lane",
+      "Keep a manual override",
+      "Secure a pilot sponsor"
+    ],
+    "story": [
+      {
+        "eyebrow": "Problem",
+        "title": "A fault starts a handoff",
+        "body": "When the work order lacks context, dispatchers spend time reconstructing it.",
+        "points": [
+          [
+            "Site staff",
+            "Send a short description without asset details or site access notes."
+          ],
+          [
+            "Service desk",
+            "Has to check the equipment and crew schedule before it can book."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Product",
+        "title": "Give every visit a record",
+        "body": "The app carries the job from intake through booking in one editable record.",
+        "points": [
+          [
+            "Intake card",
+            "Capture the asset label, service location and access window."
+          ],
+          [
+            "Dispatch view",
+            "Match the job with an available crew and confirm arrival."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Count complete dispatches",
+        "body": "Use the same definition of a complete record across a fictional pilot.",
+        "points": [
+          [
+            "Baseline",
+            "9* of 15* work orders had everything the crew needed."
+          ],
+          [
+            "Pilot",
+            "12* of 15* included the required details before dispatch."
+          ]
+        ],
+        "stat": "12* of 15*",
+        "statLabel": "SAMPLE COMPLETE ORDERS"
+      },
+      {
+        "eyebrow": "Business model",
+        "title": "Sell to the service desk",
+        "body": "Charge for the dispatch workspace and let field staff use the same record.",
+        "points": [
+          [
+            "Buyer",
+            "Target the operations lead at an independent service provider."
+          ],
+          [
+            "Pricing test",
+            "Compare a per-team fee with a per-active-crew fee."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Rollout",
+        "title": "Pilot with a service lane",
+        "body": "Keep the early trial narrow enough for a dispatcher to spot errors.",
+        "points": [
+          [
+            "Start",
+            "Import a small active asset list and observe the intake queue."
+          ],
+          [
+            "Expand",
+            "Add more crews after the work order can travel between shifts."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Keep a manual override",
+        "body": "Let staff recover when dispatch data or availability is stale.",
+        "points": [
+          [
+            "Bad match",
+            "Give the desk a visible way to reject and reassign the visit."
+          ],
+          [
+            "Missing data",
+            "Hold incomplete requests in a review queue with an owner."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Ask",
+        "title": "Secure a pilot sponsor",
+        "body": "Get access to an intake lane and agree on evidence before expanding.",
+        "points": [
+          [
+            "Sponsor",
+            "Ask an operations lead to own the pilot."
+          ],
+          [
+            "Measure",
+            "Review order completeness and time spent coordinating the visit."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "audio-post-production-company-profile",
+    "name": "Free Audio Post-Production Company Profile PowerPoint Template",
+    "shortName": "Audio Post-Production Company Profile",
+    "category": "Company Profile",
+    "categorySlug": "company-profile",
+    "description": "Introduce an audio post-production studio through dialogue editing, mix review and delivery handoffs.",
+    "longDescription": "Show producers how your studio receives editorial materials, manages review and returns mix versions. Replace the fictional service and delivery examples with your actual studio practices.",
+    "accent": "9E3C6C",
+    "dark": "321B35",
+    "soft": "F3D9E7",
+    "paper": "FFF6F8",
+    "tags": [
+      "Audio company profile",
+      "Dialogue edit",
+      "Studio capabilities"
+    ],
+    "bestFor": [
+      "Audio studios",
+      "Post-production supervisors",
+      "Independent sound editors"
+    ],
+    "style": "audio",
+    "cover": [
+      "Company Profile",
+      "Introduce an audio post studio",
+      "A capabilities profile for the work between picture lock and the final mix."
+    ],
+    "coverLabels": [
+      "Dialogue",
+      "Delivery"
+    ],
+    "included": [
+      "Introduce an audio post studio",
+      "Meet the studio at picture lock",
+      "Show the work in layers",
+      "Track revisions by cue",
+      "Review with a cue sheet",
+      "Set delivery checkpoints",
+      "Flag gaps before the mix",
+      "Request a handoff review"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Meet the studio at picture lock",
+        "body": "Introduce the point where your team can make a producer's workload simpler.",
+        "points": [
+          [
+            "Client",
+            "An independent production team preparing a locked cut."
+          ],
+          [
+            "Handoff",
+            "Collect the reference picture, dialogue tracks and delivery brief."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Services",
+        "title": "Show the work in layers",
+        "body": "Describe every service by the asset it returns.",
+        "points": [
+          [
+            "Dialogue editing",
+            "Return organized sessions and a list of unresolved source issues."
+          ],
+          [
+            "Mix preparation",
+            "Assemble clean stems and flag scenes that need review."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Track revisions by cue",
+        "body": "A fictional delivery log puts each audio change against a clear request.",
+        "points": [
+          [
+            "Requests",
+            "16* notes arrived during the example mix review."
+          ],
+          [
+            "Returned",
+            "13* notes were closed in the next review pass."
+          ]
+        ],
+        "stat": "13* of 16*",
+        "statLabel": "SAMPLE NOTES CLOSED"
+      },
+      {
+        "eyebrow": "Process",
+        "title": "Review with a cue sheet",
+        "body": "Give the client a way to point to a moment and confirm the change.",
+        "points": [
+          [
+            "Listen",
+            "Review the labeled cue with the reference picture in view."
+          ],
+          [
+            "Log",
+            "Save the disposition and return an updated mix for approval."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Schedule",
+        "title": "Set delivery checkpoints",
+        "body": "Map intake, review and export around the client delivery window.",
+        "points": [
+          [
+            "Early check",
+            "Confirm the session opens and aligns with the picture."
+          ],
+          [
+            "Final check",
+            "Verify file names, channel layout and delivery manifest."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Flag gaps before the mix",
+        "body": "Make missing source material and late picture changes visible early.",
+        "points": [
+          [
+            "Source gap",
+            "Describe the missing cue and confirm a replacement owner."
+          ],
+          [
+            "Cut change",
+            "Record the affected time range before estimating rework."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Contact",
+        "title": "Request a handoff review",
+        "body": "Invite producers to share their delivery brief and editorial handoff date.",
+        "points": [
+          [
+            "Bring",
+            "Include the picture reference and expected mix deliverables."
+          ],
+          [
+            "Leave with",
+            "A named contact, next checkpoint and scope discussion."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "community-theater-ticket-marketing-plan",
+    "name": "Free Community Theater Ticket Marketing Plan PowerPoint Template",
+    "shortName": "Community Theater Ticket Marketing Plan",
+    "category": "Marketing Plan",
+    "categorySlug": "marketing",
+    "description": "Market a community theater production through cast outreach, event listings and ticket sales by performance.",
+    "longDescription": "Build a campaign that connects first notice to ticket checkout and uses seat availability to guide final reminders. Substitute your own audience, message and campaign figures.",
+    "accent": "F7BE72",
+    "dark": "35151F",
+    "soft": "5A2634",
+    "paper": "2A111B",
+    "tags": [
+      "Theater marketing",
+      "Ticket sales",
+      "Audience development"
+    ],
+    "bestFor": [
+      "Community theaters",
+      "Performing arts marketers",
+      "Box office teams"
+    ],
+    "style": "theater",
+    "cover": [
+      "Marketing Plan",
+      "Fill the house for opening",
+      "A community theater ticket campaign built around the audience and the box office."
+    ],
+    "coverLabels": [
+      "First notice",
+      "Seat selection"
+    ],
+    "included": [
+      "Fill the house for opening",
+      "Start with a reason to attend",
+      "Turn cast reach into listings",
+      "Read seats by performance",
+      "Make buying a ticket easy",
+      "Stage the final campaign",
+      "Handle a capacity change",
+      "Approve the ticket launch"
+    ],
+    "story": [
+      {
+        "eyebrow": "Audience",
+        "title": "Start with a reason to attend",
+        "body": "Connect the performance to a reason each local audience can act on.",
+        "points": [
+          [
+            "Regular patrons",
+            "Lead with the production and a familiar venue."
+          ],
+          [
+            "New neighbors",
+            "Explain the running time, access and what to expect."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Campaign",
+        "title": "Turn cast reach into listings",
+        "body": "Give every promoter the same accurate event details and a clear ticket link.",
+        "points": [
+          [
+            "Cast and crew",
+            "Share an editable message with the performance dates."
+          ],
+          [
+            "Local calendars",
+            "Submit a short listing that names the venue and seating options."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Read seats by performance",
+        "body": "Use a fictional snapshot to decide where the next reminder belongs.",
+        "points": [
+          [
+            "Evening",
+            "56* of 80* seats were booked in the example."
+          ],
+          [
+            "Matinee",
+            "28* of 80* seats were booked at the same checkpoint."
+          ]
+        ],
+        "stat": "35%*",
+        "statLabel": "SAMPLE MATINEE BOOKING"
+      },
+      {
+        "eyebrow": "Channels",
+        "title": "Make buying a ticket easy",
+        "body": "Use reminders to answer the questions that block a purchase.",
+        "points": [
+          [
+            "Event page",
+            "Put arrival, accessibility and the booking link together."
+          ],
+          [
+            "List email",
+            "Link directly to the performance with available seats."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Schedule",
+        "title": "Stage the final campaign",
+        "body": "Prepare the box office and outreach team to work from the same seat count.",
+        "points": [
+          [
+            "Before rehearsals",
+            "Confirm the listing and get photos approved."
+          ],
+          [
+            "Before opening",
+            "Review availability and send the reminder for the right show."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Handle a capacity change",
+        "body": "Give the campaign a fallback when availability changes or a show moves.",
+        "points": [
+          [
+            "Full performance",
+            "Link to an alternate show with remaining seats."
+          ],
+          [
+            "Venue update",
+            "Correct the event page before sending a fresh notice."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Action",
+        "title": "Approve the ticket launch",
+        "body": "Confirm that the page, local listings and reminders are ready to go.",
+        "points": [
+          [
+            "Owner",
+            "Assign a box office contact and a campaign coordinator."
+          ],
+          [
+            "First review",
+            "Bring booking by show and the top audience questions."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "archive-digitization-pilot-project-proposal",
+    "name": "Free Archive Digitization Pilot Proposal PowerPoint Template",
+    "shortName": "Archive Digitization Pilot Proposal",
+    "category": "Project Proposal",
+    "categorySlug": "project-proposal",
+    "description": "Propose a small archive digitization project with rights screening, capture checks and accession records.",
+    "longDescription": "Use the scope, sample quality log and delivery gates to request approval for an archival scanning pilot. Replace the fictional batch figures with your collection and staffing plan.",
+    "accent": "255F65",
+    "dark": "17343D",
+    "soft": "D8ECE8",
+    "paper": "F5FAF5",
+    "tags": [
+      "Archive scanning",
+      "Digitization pilot",
+      "Rights review"
+    ],
+    "bestFor": [
+      "Archive managers",
+      "Library project leads",
+      "Collections teams"
+    ],
+    "style": "archive",
+    "cover": [
+      "Project Proposal",
+      "Open an archive digitization pilot",
+      "A project proposal for preserving a small collection and checking its digital handoff."
+    ],
+    "coverLabels": [
+      "Select",
+      "Verify"
+    ],
+    "included": [
+      "Open an archive digitization pilot",
+      "Define the collection at risk",
+      "Accept only ready materials",
+      "Log the first capture batch",
+      "Link every file to its record",
+      "Move from trial to handoff",
+      "Hold uncertain files back",
+      "Authorize a bounded pilot"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Define the collection at risk",
+        "body": "Explain why this collection is a fit for a bounded first batch.",
+        "points": [
+          [
+            "Collection",
+            "Pick a consistent group with a readable existing index."
+          ],
+          [
+            "Need",
+            "Document requests for access and any handling constraints."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Scope",
+        "title": "Accept only ready materials",
+        "body": "Make rights status and physical readiness part of selection.",
+        "points": [
+          [
+            "Include",
+            "Choose items with clear permission and an accession record."
+          ],
+          [
+            "Hold",
+            "Separate fragile items and items with unresolved rights."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Log the first capture batch",
+        "body": "Record capture quality separately from metadata completeness.",
+        "points": [
+          [
+            "Checked",
+            "24* fictional items were captured and reviewed."
+          ],
+          [
+            "Returned",
+            "3* need recapture because an edge was missing."
+          ]
+        ],
+        "stat": "3* of 24*",
+        "statLabel": "SAMPLE RECAPTURE QUEUE"
+      },
+      {
+        "eyebrow": "Process",
+        "title": "Link every file to its record",
+        "body": "Keep the physical item, capture filename and catalog entry traceable.",
+        "points": [
+          [
+            "At capture",
+            "Verify the record key before exposing or scanning the page."
+          ],
+          [
+            "At review",
+            "Match the file to the record and sign off completeness."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Move from trial to handoff",
+        "body": "Define who accepts the batch and what the delivery includes.",
+        "points": [
+          [
+            "Trial",
+            "Test a small sample with the agreed file and metadata format."
+          ],
+          [
+            "Deliver",
+            "Package verified files, the catalog export and the exception log."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Hold uncertain files back",
+        "body": "Keep rights and handling questions visible when the project reports progress.",
+        "points": [
+          [
+            "Rights",
+            "Separate restricted work into a private review list."
+          ],
+          [
+            "Handling",
+            "Ask the collection owner to approve any special treatment."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Authorize a bounded pilot",
+        "body": "Ask for a collection owner, a capture window and a reviewer.",
+        "points": [
+          [
+            "Approve",
+            "Confirm eligible items and the acceptance checklist."
+          ],
+          [
+            "Review",
+            "Bring the exception log and resourcing estimate back to the sponsor."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "quote-to-order-sales-report",
+    "name": "Free Quote-to-Order Sales Report PowerPoint Template",
+    "shortName": "Quote-to-Order Sales Report",
+    "category": "Sales Report",
+    "categorySlug": "sales-report",
+    "description": "Report how issued quotes convert to orders and identify delays, revisions and unresolved buyer decisions.",
+    "longDescription": "Use comparable quote cohorts, a worked conversion example and a follow-up queue to report on movement from quote to order. Replace the illustrative counts with your own CRM records.",
+    "accent": "315D9B",
+    "dark": "142842",
+    "soft": "DCE9FA",
+    "paper": "F7FAFF",
+    "tags": [
+      "Quote conversion",
+      "Sales operations",
+      "Order reporting"
+    ],
+    "bestFor": [
+      "Sales operations",
+      "Account managers",
+      "Commercial leaders"
+    ],
+    "style": "quote",
+    "cover": [
+      "Sales Report",
+      "Review quote-to-order movement",
+      "An editable sales report for what happens between sending a quote and booking an order."
+    ],
+    "coverLabels": [
+      "Issued quotes",
+      "Confirmed orders"
+    ],
+    "included": [
+      "Review quote-to-order movement",
+      "Define the quote cohort",
+      "Separate decisions from delays",
+      "Reconcile quotes with orders",
+      "Link the records cleanly",
+      "Assign follow-up by blocker",
+      "Note timing and partial orders",
+      "Agree the next cohort review"
+    ],
+    "story": [
+      {
+        "eyebrow": "Scope",
+        "title": "Define the quote cohort",
+        "body": "Group quotes by their original issue window and the same observation period.",
+        "points": [
+          [
+            "In scope",
+            "Count the initial quote for each deal eligible to convert."
+          ],
+          [
+            "Separate",
+            "Track revisions without treating them as new opportunities."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Movement",
+        "title": "Separate decisions from delays",
+        "body": "Report what happened to each quote before interpreting the total.",
+        "points": [
+          [
+            "Accepted",
+            "Match the quote to a confirmed order."
+          ],
+          [
+            "Still open",
+            "Label the blocker and attach a follow-up owner."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Reconcile quotes with orders",
+        "body": "Work through a fictional cohort with a consistent denominator.",
+        "points": [
+          [
+            "Issued",
+            "The example started with 40* eligible quotes."
+          ],
+          [
+            "Booked",
+            "18* reached confirmed order status before the cutoff."
+          ]
+        ],
+        "stat": "45%*",
+        "statLabel": "SAMPLE QUOTE CONVERSION"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Link the records cleanly",
+        "body": "Compare the quote register with orders before reporting conversion.",
+        "points": [
+          [
+            "CRM export",
+            "Keep the quote key, deal key and latest decision status."
+          ],
+          [
+            "Order export",
+            "Confirm which sales order closes the original quote."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Action plan",
+        "title": "Assign follow-up by blocker",
+        "body": "Ask sales and operations to act on different open issues.",
+        "points": [
+          [
+            "Buyer decision",
+            "Confirm who owns the unanswered quote and due date."
+          ],
+          [
+            "Internal delay",
+            "Send pricing or stock questions to a named specialist."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Note timing and partial orders",
+        "body": "Use consistent treatment of quotes that land near the cutoff.",
+        "points": [
+          [
+            "Late orders",
+            "Keep the original issue cohort when the order arrives."
+          ],
+          [
+            "Partial orders",
+            "State whether acceptance counts at deal or line level."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Summary",
+        "title": "Agree the next cohort review",
+        "body": "Review which actions can change movement before the next report.",
+        "points": [
+          [
+            "Assign",
+            "Give each aging quote a person and a follow-up date."
+          ],
+          [
+            "Return",
+            "Compare the next cohort using the same rules and time window."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "soil-drainage-investigation-lesson",
+    "name": "Free Soil Drainage Investigation Lesson PowerPoint Template",
+    "shortName": "Soil Drainage Investigation Lesson",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "description": "Teach students to compare how water drains through soil samples using a fair classroom investigation.",
+    "longDescription": "Plan a prediction, sample setup, evidence discussion and exit ticket. The worked observations are illustrative and can be replaced with student measurements.",
+    "accent": "7B422A",
+    "dark": "33291F",
+    "soft": "EFD5B5",
+    "paper": "FFF8EA",
+    "tags": [
+      "Soil drainage",
+      "Fair tests",
+      "Classroom investigation"
+    ],
+    "bestFor": [
+      "Elementary science teachers",
+      "Classroom aides",
+      "STEM activity leaders"
+    ],
+    "style": "soil",
+    "cover": [
+      "Lesson Plan",
+      "Which soil drains fastest?",
+      "Plan a fair test, collect the drainage and explain what your group observes."
+    ],
+    "coverLabels": [
+      "Predict",
+      "Compare"
+    ],
+    "included": [
+      "Which soil drains fastest?",
+      "Where does poured water go?",
+      "Keep the setup the same",
+      "Compare the collected water",
+      "Collect and label each result",
+      "Share claims with evidence",
+      "Check for uneven packing",
+      "Use evidence to answer"
+    ],
+    "story": [
+      {
+        "eyebrow": "Question",
+        "title": "Where does poured water go?",
+        "body": "Invite students to connect soil drainage to puddles after rain.",
+        "points": [
+          [
+            "Observe",
+            "Describe what a puddle looks like before it disappears."
+          ],
+          [
+            "Predict",
+            "Pick the soil you think will drain more quickly and give a reason."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Fair test",
+        "title": "Keep the setup the same",
+        "body": "Students vary the soil sample and keep the rest of the setup consistent.",
+        "points": [
+          [
+            "Keep",
+            "Use matching cups, soil amounts and water pours."
+          ],
+          [
+            "Change",
+            "Choose a different soil sample for each cup."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Compare the collected water",
+        "body": "Use the sample record to practice turning observations into a claim.",
+        "points": [
+          [
+            "Sandy sample",
+            "The cup collected 32* mL in the worked example."
+          ],
+          [
+            "Clay-rich sample",
+            "The cup collected 11* mL in the same interval."
+          ]
+        ],
+        "stat": "21 mL*",
+        "statLabel": "SAMPLE DIFFERENCE"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Collect and label each result",
+        "body": "Ask groups to read the volume at the same point in the activity.",
+        "points": [
+          [
+            "Before pouring",
+            "Label the sample cup and collection cup."
+          ],
+          [
+            "After waiting",
+            "Record the amount collected with the sample name."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Class plan",
+        "title": "Share claims with evidence",
+        "body": "Put each result beside its setup so students can compare fairly.",
+        "points": [
+          [
+            "In groups",
+            "Complete the record and draw the test setup."
+          ],
+          [
+            "Together",
+            "Look for patterns and explain where observations differ."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Check for uneven packing",
+        "body": "Ask how differences in cup setup could change what drains.",
+        "points": [
+          [
+            "Possible issue",
+            "A packed sample can behave differently from a loose one."
+          ],
+          [
+            "Improvement",
+            "Agree on how to fill cups before trying again."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Exit ticket",
+        "title": "Use evidence to answer",
+        "body": "Ask students to name the quicker-draining sample in their own test.",
+        "points": [
+          [
+            "Report",
+            "Include a measured result or a careful observation."
+          ],
+          [
+            "Reflect",
+            "Name one setup detail to keep the same next time."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "night-noise-mapping-thesis-defense",
+    "name": "Free Night Noise Mapping Thesis Defense PowerPoint Template",
+    "shortName": "Night Noise Mapping Thesis Defense",
+    "category": "Thesis Defense",
+    "categorySlug": "thesis-defense",
+    "description": "Defend an urban geography study of how nighttime sound observations vary by block and time window.",
+    "longDescription": "Present a research question, an observation design, a fictional comparison and the limits of mapping nighttime sound. Replace the worked readings and interpretation with your own research.",
+    "accent": "D8DF88",
+    "dark": "243229",
+    "soft": "405143",
+    "paper": "1C2821",
+    "tags": [
+      "Sound mapping",
+      "Urban geography",
+      "Fieldwork defense"
+    ],
+    "bestFor": [
+      "Urban geography students",
+      "Environmental studies researchers",
+      "Thesis supervisors"
+    ],
+    "style": "noise",
+    "cover": [
+      "Thesis Defense",
+      "Map noise after dark",
+      "A thesis defense about how observation choices shape the sound map."
+    ],
+    "coverLabels": [
+      "Street segments",
+      "Time windows"
+    ],
+    "included": [
+      "Map noise after dark",
+      "Locate the question in place",
+      "Define a comparable observation",
+      "Walk through a sample contrast",
+      "Pair readings with field notes",
+      "Build the map argument",
+      "Bound the inference",
+      "Summarize the contribution"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Locate the question in place",
+        "body": "Explain why a city total can hide differences between nearby streets.",
+        "points": [
+          [
+            "Setting",
+            "Compare a loading street with a quieter residential block."
+          ],
+          [
+            "Question",
+            "Ask how the recorded pattern changes across observation windows."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Study design",
+        "title": "Define a comparable observation",
+        "body": "Keep repeated visits and site conditions visible in the design.",
+        "points": [
+          [
+            "Site record",
+            "Log street segment, instrument position and time window."
+          ],
+          [
+            "Field notes",
+            "Record temporary events that could explain a reading."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Walk through a sample contrast",
+        "body": "Treat the comparison as a fictional example of the reporting method.",
+        "points": [
+          [
+            "Loading street",
+            "The worked example records 63* dB for a matched window."
+          ],
+          [
+            "Residential block",
+            "The worked example records 51* dB in that window."
+          ]
+        ],
+        "stat": "12 dB*",
+        "statLabel": "SAMPLE CONTRAST"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Pair readings with field notes",
+        "body": "Keep the map connected to the actual observation record.",
+        "points": [
+          [
+            "Prepare",
+            "Check that segment identifiers match the observation sheet."
+          ],
+          [
+            "Compare",
+            "Group repeated readings and annotate unusual activity."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Structure",
+        "title": "Build the map argument",
+        "body": "Move from the sites to the comparison and then to interpretation.",
+        "points": [
+          [
+            "Show",
+            "Present the observation coverage before showing the readings."
+          ],
+          [
+            "Explain",
+            "Connect the comparison to land use and temporary activity."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Bound the inference",
+        "body": "State what the observation schedule and sample sites allow you to claim.",
+        "points": [
+          [
+            "Coverage",
+            "Mark unobserved streets and periods on the map."
+          ],
+          [
+            "Attribution",
+            "Describe possible sources without assigning causal weight."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Defense",
+        "title": "Summarize the contribution",
+        "body": "Close with the comparison the design can support and the next observation.",
+        "points": [
+          [
+            "Contribution",
+            "Show how time and place affect the interpretation."
+          ],
+          [
+            "Next step",
+            "Extend observations to another window using the same protocol."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "dental-visit-handoff-clinical-case",
+    "name": "Free Dental Visit Handoff Clinical Case PowerPoint Template",
+    "shortName": "Dental Visit Handoff Clinical Case",
+    "category": "Clinical Case",
+    "categorySlug": "medical",
+    "description": "Present a fictional dental case about handoff documentation, patient questions and unresolved follow-up.",
+    "longDescription": "Facilitate a case discussion around referral information, the visit record and the next point of contact. The fictional workflow includes no patient identifiers and can be used for documentation teaching.",
+    "accent": "106762",
+    "dark": "163435",
+    "soft": "D8F1EA",
+    "paper": "F3FCF7",
+    "tags": [
+      "Dental handoff",
+      "Case conference",
+      "Documentation practice"
+    ],
+    "bestFor": [
+      "Dental educators",
+      "Clinical teaching teams",
+      "Case conference facilitators"
+    ],
+    "style": "dental",
+    "cover": [
+      "Clinical Case",
+      "Review a dental visit handoff",
+      "A fictional case conference on care communication and closing the documentation loop."
+    ],
+    "coverLabels": [
+      "Referral",
+      "Follow-up"
+    ],
+    "included": [
+      "Review a dental visit handoff",
+      "Reconstruct the visit record",
+      "Compare the handoff accounts",
+      "Audit the handoff fields",
+      "Trace questions to an owner",
+      "Close the communication loop",
+      "Keep the case de-identified",
+      "Agree on a better handoff"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Reconstruct the visit record",
+        "body": "Start from the fictional referral and the reason the patient expected to be seen.",
+        "points": [
+          [
+            "Referral note",
+            "Summarize the concern and identify the referring office."
+          ],
+          [
+            "Visit intake",
+            "Record the patient's question in their own words."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Case focus",
+        "title": "Compare the handoff accounts",
+        "body": "The conference can examine the documentation that was visible at each step.",
+        "points": [
+          [
+            "Before visit",
+            "Mark the material the receiving team could see."
+          ],
+          [
+            "After visit",
+            "Confirm what the patient and referring office were told."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Audit the handoff fields",
+        "body": "A fictional audit of a single handoff illustrates the documentation gap.",
+        "points": [
+          [
+            "Expected",
+            "6* fields are on the sample handoff checklist."
+          ],
+          [
+            "Recorded",
+            "4* were documented before the teaching review."
+          ]
+        ],
+        "stat": "4* of 6*",
+        "statLabel": "SAMPLE FIELDS COMPLETE"
+      },
+      {
+        "eyebrow": "Review method",
+        "title": "Trace questions to an owner",
+        "body": "Keep the review anchored to the record and to accountable contacts.",
+        "points": [
+          [
+            "Record review",
+            "Identify which note or message supports each statement."
+          ],
+          [
+            "Open question",
+            "Label the information gap and name a follow-up owner."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Follow-up",
+        "title": "Close the communication loop",
+        "body": "Confirm where a response will be recorded and who receives it.",
+        "points": [
+          [
+            "Patient contact",
+            "Confirm the preferred channel and point of contact."
+          ],
+          [
+            "Referrer update",
+            "Agree who sends the update and records receipt."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Keep the case de-identified",
+        "body": "A teaching record should include only information needed for discussion.",
+        "points": [
+          [
+            "Trim",
+            "Remove specific times, names and other identifying details."
+          ],
+          [
+            "Label",
+            "Distinguish recorded facts from assumptions needing review."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Discussion",
+        "title": "Agree on a better handoff",
+        "body": "Close the conference with a clear next contact and updated record.",
+        "points": [
+          [
+            "Discuss",
+            "Ask which field should have prompted a follow-up."
+          ],
+          [
+            "Capture",
+            "Add the owner and expected reply to the teaching checklist."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "satellite-imagery-change-detection-brief",
+    "name": "Free Satellite Imagery Change Detection Brief PowerPoint Template",
+    "shortName": "Satellite Imagery Change Detection Brief",
+    "category": "AI & Technology",
+    "categorySlug": "artificial-intelligence",
+    "description": "Explain a human-reviewed change detection pilot for before-and-after satellite imagery.",
+    "longDescription": "Use paired image windows, a fictional review set and error triage to define how a change detection pilot will be judged. All schematic tiles and example metrics are editable.",
+    "accent": "A8D7EF",
+    "dark": "18293D",
+    "soft": "294A63",
+    "paper": "122138",
+    "tags": [
+      "Change detection",
+      "Satellite imagery",
+      "Model review"
+    ],
+    "bestFor": [
+      "Geospatial analysts",
+      "Computer vision teams",
+      "Remote sensing program leads"
+    ],
+    "style": "tiles",
+    "cover": [
+      "AI & Technology",
+      "Detect change in satellite imagery",
+      "A technical brief for testing an imagery comparison before reviewers rely on it."
+    ],
+    "coverLabels": [
+      "Image pair",
+      "Review flag"
+    ],
+    "included": [
+      "Detect change in satellite imagery",
+      "Decide which changes matter",
+      "Pair comparable observations",
+      "Read the human review results",
+      "Triage false alarm patterns",
+      "Run a bounded reviewer pilot",
+      "Bound the pilot claims",
+      "Approve a labeled review set"
+    ],
+    "story": [
+      {
+        "eyebrow": "Context",
+        "title": "Decide which changes matter",
+        "body": "Define the land-cover changes the pilot should surface for review.",
+        "points": [
+          [
+            "Include",
+            "Clarify what counts as a site footprint change."
+          ],
+          [
+            "Exclude",
+            "Treat clouds and inconsistent framing as review issues."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pipeline",
+        "title": "Pair comparable observations",
+        "body": "Make the image pair and its review state visible to users.",
+        "points": [
+          [
+            "Align",
+            "Confirm the pair covers the same area before running a comparison."
+          ],
+          [
+            "Flag",
+            "Show candidate changes alongside the original image pair."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Read the human review results",
+        "body": "Use a fictional labeled review set to illustrate the acceptance discussion.",
+        "points": [
+          [
+            "Flagged",
+            "The method surfaced 20* candidate tiles."
+          ],
+          [
+            "Confirmed",
+            "A reviewer confirmed 14* flags in the example."
+          ]
+        ],
+        "stat": "70%*",
+        "statLabel": "SAMPLE CONFIRMED FLAGS"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Triage false alarm patterns",
+        "body": "Preserve enough information to inspect the reason behind a flag.",
+        "points": [
+          [
+            "Label",
+            "Record the reviewer outcome and the suspected cause."
+          ],
+          [
+            "Group",
+            "Separate cloud artifacts, alignment errors and genuine changes."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Plan",
+        "title": "Run a bounded reviewer pilot",
+        "body": "Start small enough to look at every flagged tile and a sample of unflagged tiles.",
+        "points": [
+          [
+            "Prepare",
+            "Choose a defined area and assign imagery and review owners."
+          ],
+          [
+            "Evaluate",
+            "Compare review workload with and without the flags."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Bound the pilot claims",
+        "body": "Make coverage and missed-change risks visible in reporting.",
+        "points": [
+          [
+            "Sensor differences",
+            "Mark pairs with mismatched capture conditions."
+          ],
+          [
+            "Missing evidence",
+            "Include unflagged review examples before judging recall."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Approve a labeled review set",
+        "body": "Agree on a review definition and the evidence needed for expansion.",
+        "points": [
+          [
+            "Sponsor",
+            "Assign an owner for image quality and review triage."
+          ],
+          [
+            "Checkpoint",
+            "Review misses, false alarms and reviewer effort together."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "folding-carton-packaging-design-portfolio",
+    "name": "Free Folding Carton Packaging Design Portfolio PowerPoint Template",
+    "shortName": "Folding Carton Packaging Design Portfolio",
+    "category": "Creative Portfolio",
+    "categorySlug": "portfolio",
+    "description": "Show a packaging design project from the original shelf brief through panel hierarchy, material proof and handoff.",
+    "longDescription": "Walk a client or hiring team through the requirements for a fictional folding carton, the design choices, the proof and the production handoff. Replace the geometric carton study with your own editable artwork.",
+    "accent": "9A4836",
+    "dark": "372722",
+    "soft": "F4D5BE",
+    "paper": "FFF7EC",
+    "tags": [
+      "Packaging portfolio",
+      "Folding carton",
+      "Design proof"
+    ],
+    "bestFor": [
+      "Packaging designers",
+      "Brand designers",
+      "Design candidates"
+    ],
+    "style": "carton",
+    "cover": [
+      "Creative Portfolio",
+      "Present a folding carton project",
+      "A portfolio story about changing how a package reads on a crowded shelf."
+    ],
+    "coverLabels": [
+      "Shelf brief",
+      "Carton proof"
+    ],
+    "included": [
+      "Present a folding carton project",
+      "Name the shelf problem",
+      "Give each panel a job",
+      "Review the shelf proof",
+      "Check fold and print together",
+      "Present the production handoff",
+      "Explain a practical constraint",
+      "Invite the next review"
+    ],
+    "story": [
+      {
+        "eyebrow": "Brief",
+        "title": "Name the shelf problem",
+        "body": "Explain what a shopper should be able to identify on the front panel.",
+        "points": [
+          [
+            "Audience",
+            "Specify the context in which the pack will be noticed."
+          ],
+          [
+            "Constraint",
+            "Record panel size, material and mandatory copy needs."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Concept",
+        "title": "Give each panel a job",
+        "body": "Use the main panels to separate recognition from decision support.",
+        "points": [
+          [
+            "Front",
+            "Lead with the identifying name and distinct product cue."
+          ],
+          [
+            "Side",
+            "Put information that needs closer reading in a predictable area."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Review the shelf proof",
+        "body": "Present a fictional review that highlights what changed between iterations.",
+        "points": [
+          [
+            "Seen",
+            "5* of 8* participants spotted the first sample quickly."
+          ],
+          [
+            "Revised",
+            "7* of 8* spotted the revised example in the same setup."
+          ]
+        ],
+        "stat": "7* of 8*",
+        "statLabel": "SAMPLE PROOF RESPONSE"
+      },
+      {
+        "eyebrow": "Process",
+        "title": "Check fold and print together",
+        "body": "Make room for proof rounds in the visual story.",
+        "points": [
+          [
+            "Mock fold",
+            "Check where content crosses a seam or disappears."
+          ],
+          [
+            "Print proof",
+            "Compare dark tones, legibility and material feel."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Structure",
+        "title": "Present the production handoff",
+        "body": "Show the design and the documentation a production partner receives.",
+        "points": [
+          [
+            "Artwork",
+            "Group panel versions and identify the approved proof."
+          ],
+          [
+            "Checklist",
+            "Include materials, finish notes and file ownership."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Tradeoffs",
+        "title": "Explain a practical constraint",
+        "body": "Share the limits that shaped the final packaging choice.",
+        "points": [
+          [
+            "Material",
+            "Explain where the stock changes contrast."
+          ],
+          [
+            "Readability",
+            "Identify the area that needed a larger type treatment."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Next brief",
+        "title": "Invite the next review",
+        "body": "Close with what the work shows and the next conversation.",
+        "points": [
+          [
+            "Share",
+            "Offer the final proof and a clear project summary."
+          ],
+          [
+            "Ask",
+            "Invite questions about production, versioning and shelf context."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "developer-documentation-product-roadmap",
+    "name": "Free Developer Documentation Product Roadmap PowerPoint Template",
+    "shortName": "Developer Documentation Product Roadmap",
+    "category": "Product Roadmap",
+    "categorySlug": "product-roadmap",
+    "description": "Plan a developer documentation roadmap around quickstarts, reference coverage and release readiness.",
+    "longDescription": "Organize documentation work by developer task, owner and release dependency. Use the worked audit and review gates to agree when a feature is ready for external developers.",
+    "accent": "5F4D96",
+    "dark": "2A2341",
+    "soft": "E7E0F7",
+    "paper": "FAF7FF",
+    "tags": [
+      "Documentation roadmap",
+      "Developer experience",
+      "Release readiness"
+    ],
+    "bestFor": [
+      "Developer experience leads",
+      "Technical writers",
+      "API product managers"
+    ],
+    "style": "docs",
+    "cover": [
+      "Product Roadmap",
+      "Roadmap developer documentation",
+      "A product plan for documentation that stays usable as the API changes."
+    ],
+    "coverLabels": [
+      "Quickstarts",
+      "Reference"
+    ],
+    "included": [
+      "Roadmap developer documentation",
+      "Follow the first developer task",
+      "Group work by developer intent",
+      "Inventory the example gaps",
+      "Give every item an owner",
+      "Link docs to release gates",
+      "Avoid updating too early",
+      "Commit the first milestone"
+    ],
+    "story": [
+      {
+        "eyebrow": "Problem",
+        "title": "Follow the first developer task",
+        "body": "Locate the places where developers stop between introduction and integration.",
+        "points": [
+          [
+            "Entry",
+            "Ask how a new user chooses the correct quickstart."
+          ],
+          [
+            "Friction",
+            "Record examples that fail or point to a replaced endpoint."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Priorities",
+        "title": "Group work by developer intent",
+        "body": "Use the developer's goal to link doc items to release planning.",
+        "points": [
+          [
+            "Getting started",
+            "Prioritize the simplest documented path to a working request."
+          ],
+          [
+            "Reference",
+            "Identify which endpoint examples need updates before shipping."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Evidence",
+        "title": "Inventory the example gaps",
+        "body": "Use a fictional audit to set sequencing and staffing expectations.",
+        "points": [
+          [
+            "Checked",
+            "The example audit reviewed 18* documentation examples."
+          ],
+          [
+            "Needs work",
+            "6* required an edit to match the proposed behavior."
+          ]
+        ],
+        "stat": "6* of 18*",
+        "statLabel": "SAMPLE EXAMPLES TO UPDATE"
+      },
+      {
+        "eyebrow": "Method",
+        "title": "Give every item an owner",
+        "body": "Write the dependency next to the planned documentation change.",
+        "points": [
+          [
+            "Writer",
+            "Name the owner of explanation and example updates."
+          ],
+          [
+            "Reviewer",
+            "Assign an engineer to verify snippets against the release."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Schedule",
+        "title": "Link docs to release gates",
+        "body": "Separate the work that must ship with the feature from later enhancements.",
+        "points": [
+          [
+            "Before public launch",
+            "Verify quickstarts and changed endpoints."
+          ],
+          [
+            "After launch",
+            "Plan supplemental guides and polish from reader feedback."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk",
+        "title": "Avoid updating too early",
+        "body": "Ready-to-merge documentation can become stale when the API changes again.",
+        "points": [
+          [
+            "Moving endpoints",
+            "Add a verification prompt once field names settle."
+          ],
+          [
+            "Hidden gaps",
+            "List the docs promised to partners and field support."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Decision",
+        "title": "Commit the first milestone",
+        "body": "Agree which documentation is required and who signs off.",
+        "points": [
+          [
+            "Commit",
+            "Select the quickstart and reference work that blocks launch."
+          ],
+          [
+            "Review",
+            "Read the example audit and check for open release dependencies."
+          ]
+        ]
+      }
+    ]
+  }
+]

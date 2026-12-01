@@ -20,14 +20,14 @@ test("administrator sees mocked tasks and trial candidates",async({page})=>{
   await expect(page.getByText("startup-pitch-deck",{exact:true})).toBeVisible();
   await expect(page.getByText("Task submission · ON",{exact:true})).toBeVisible();
   await expect(page.getByTestId("admin-user-member")).toContainText("member@example.com");
-  await expect(page.getByTestId("admin-resource-primary")).toContainText("192");
+  await expect(page.getByTestId("admin-resource-primary")).toContainText("204");
   await expect(page.getByText("Indexable resource urls",{exact:true})).toBeVisible();
-  await expect(page.getByTestId("admin-resource-indexed")).toContainText("1529");
-  await expect(page.getByTestId("admin-resource-templates")).toContainText("175");
+  await expect(page.getByTestId("admin-resource-indexed")).toContainText("1625");
+  await expect(page.getByTestId("admin-resource-templates")).toContainText("187");
   await expect(page.getByTestId("admin-resource-categories")).toContainText("12");
   await expect(page.getByTestId("admin-resource-guides")).toContainText("2");
-  await expect(page.getByTestId("admin-resource-row-template-details")).toContainText("1400");
-  await expect(page.getByTestId("admin-resource-stats")).toContainText("Sitemap total: 1545 URLs");
+  await expect(page.getByTestId("admin-resource-row-template-details")).toContainText("1496");
+  await expect(page.getByTestId("admin-resource-stats")).toContainText("Sitemap total: 1641 URLs");
 });
 
 test("non-admin account is denied by the mocked admin API",async({page})=>{
