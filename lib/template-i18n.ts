@@ -1673,8 +1673,81 @@ const localized20261201Names: Partial<Record<Locale, Record<string, [string, str
   },
 };
 
+const localized20261202Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "furniture-rental-startup-pitch": [
+      "免费家具租赁创业路演 PowerPoint 模板",
+      "家具租赁创业路演"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "免费雨后水体浊度研究答辩 PowerPoint 模板",
+      "雨后水体浊度研究答辩"
+    ]
+  },
+  "zh-TW": {
+    "furniture-rental-startup-pitch": [
+      "免費家具租賃創業簡報 PowerPoint 範本",
+      "家具租賃創業簡報"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "免費雨後水體濁度研究答辯 PowerPoint 範本",
+      "雨後水體濁度研究答辯"
+    ]
+  },
+  "ja": {
+    "furniture-rental-startup-pitch": [
+      "家具レンタル事業のピッチ · PowerPoint",
+      "家具レンタル事業のピッチ"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "降雨後の濁度研究の論文審査 · PowerPoint",
+      "降雨後の濁度研究の論文審査"
+    ]
+  },
+  "ko": {
+    "furniture-rental-startup-pitch": [
+      "가구 대여 창업 피치 · PowerPoint",
+      "가구 대여 창업 피치"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "강우 후 탁도 연구 논문 심사 · PowerPoint",
+      "강우 후 탁도 연구 논문 심사"
+    ]
+  },
+  "fr": {
+    "furniture-rental-startup-pitch": [
+      "Présentation de startup de location de meubles · PowerPoint",
+      "Présentation de startup de location de meubles"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "Soutenance sur la turbidité après la pluie · PowerPoint",
+      "Soutenance sur la turbidité après la pluie"
+    ]
+  },
+  "es": {
+    "furniture-rental-startup-pitch": [
+      "Presentación de startup de alquiler de muebles · PowerPoint",
+      "Presentación de startup de alquiler de muebles"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "Defensa sobre turbidez tras la lluvia · PowerPoint",
+      "Defensa sobre turbidez tras la lluvia"
+    ]
+  },
+  "ru": {
+    "furniture-rental-startup-pitch": [
+      "Презентация стартапа по аренде мебели · PowerPoint",
+      "Презентация стартапа по аренде мебели"
+    ],
+    "rainfall-turbidity-thesis-defense": [
+      "Защита исследования мутности воды после дождя · PowerPoint",
+      "Защита исследования мутности воды после дождя"
+    ]
+  }
+};
+
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 

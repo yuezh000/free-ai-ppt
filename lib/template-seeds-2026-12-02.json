@@ -1,0 +1,340 @@
+[
+  {
+    "slug": "furniture-rental-startup-pitch",
+    "name": "Free Furniture Rental Startup Pitch Deck PowerPoint Template",
+    "shortName": "Furniture Rental Startup Pitch Deck",
+    "category": "Startup Pitch Deck",
+    "categorySlug": "pitch-deck",
+    "accent": "A44D34",
+    "dark": "263B3C",
+    "soft": "F2E8D9",
+    "description": "A furniture rental investor deck for explaining resident needs, set recovery, refurbishment costs and a staged pilot.",
+    "longDescription": "A furniture rental investor deck for explaining resident needs, set recovery, refurbishment costs and a staged pilot. An original modular joinery system uses offset rails, editable seat blocks and terracotta inventory tabs. Eight original widescreen slides contain editable native shapes and system fonts. All sample values are illustrative. Replace placeholder content with verified information before presenting.",
+    "tags": [
+      "Furniture Rental Startup Pitch Deck",
+      "Startup Pitch Deck",
+      "Editable",
+      "16:9"
+    ],
+    "bestFor": [
+      "Rental service founders",
+      "Circular service pilots",
+      "Investor discussions"
+    ],
+    "included": [
+      "Investor Brief",
+      "Customer Friction",
+      "Service Model",
+      "Illustrative Pilot",
+      "Operating Method",
+      "Pilot Plan",
+      "Risks & Limits",
+      "Funding Discussion"
+    ],
+    "cover": [
+      "INVESTOR BRIEF",
+      "Furnish the stay. Recover the set.",
+      "A fictional furniture rental service for temporary apartment residents."
+    ],
+    "coverPoints": [
+      [
+        "The customer",
+        "Residents who need a furnished space for a limited stay."
+      ],
+      [
+        "The offer",
+        "A repeatable set with delivery, collection and condition checks."
+      ]
+    ],
+    "story": [
+      {
+        "eyebrow": "CUSTOMER FRICTION",
+        "title": "Moving dates outlast furniture decisions",
+        "body": "Short stays create a gap between buying a room and borrowing a few items.",
+        "points": [
+          [
+            "Arrival",
+            "The resident needs a usable room before the first working day."
+          ],
+          [
+            "Departure",
+            "Resale and collection become another moving-day task."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "SERVICE MODEL",
+        "title": "A room set with a return path",
+        "body": "The product is the complete handoff, including the end of the rental.",
+        "points": [
+          [
+            "Select + install",
+            "Choose a standard set and confirm building access."
+          ],
+          [
+            "Collect + inspect",
+            "Grade condition before making a set available again."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "ILLUSTRATIVE PILOT",
+        "title": "Track sets through the whole cycle",
+        "body": "A fictional cohort separates successful collections from furniture ready to rent again.",
+        "points": [
+          [
+            "Collected",
+            "18* of 20* sets returned within the agreed window."
+          ],
+          [
+            "Ready again",
+            "15* of those 18* sets passed inspection without repair."
+          ]
+        ],
+        "stat": "15 / 20*",
+        "statLabel": "Sets ready again / sets issued"
+      },
+      {
+        "eyebrow": "OPERATING METHOD",
+        "title": "Price the work between rentals",
+        "body": "Revenue is only part of the decision; record delivery, recovery and refurbishment.",
+        "points": [
+          [
+            "Illustrative month",
+            "Rental receipts 9,000*; delivery and collection 2,400*."
+          ],
+          [
+            "Contribution boundary",
+            "Repairs 1,100*; storage 1,000*; remainder 4,500* before other costs."
+          ]
+        ],
+        "stat": "4,500*",
+        "statLabel": "Illustrative currency units; before acquisition and overhead"
+      },
+      {
+        "eyebrow": "PILOT PLAN",
+        "title": "Prove recovery before expanding",
+        "body": "A staged release keeps inventory commitments tied to observed operations.",
+        "points": [
+          [
+            "Prepare",
+            "Agree access rules with pilot buildings and define condition grades."
+          ],
+          [
+            "Run + decide",
+            "Track each set, reconcile costs, then review expansion readiness."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "RISKS & LIMITS",
+        "title": "A return is not a rentable asset",
+        "body": "A small pilot cannot establish long-term demand or replacement costs.",
+        "points": [
+          [
+            "Operational risk",
+            "Damage, missed collection and storage can consume the margin."
+          ],
+          [
+            "Evidence limit",
+            "Repeat-use estimates remain unverified until later rental cycles."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "FUNDING DISCUSSION",
+        "title": "Fund the loop, then review it",
+        "body": "Use a milestone-based ask for inventory, handling and a bounded pilot.",
+        "points": [
+          [
+            "Decision requested",
+            "Approve a pilot budget after replacing the sample assumptions."
+          ],
+          [
+            "Next conversation",
+            "Bring the condition log, contribution bridge and resident feedback."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      }
+    ]
+  },
+  {
+    "slug": "rainfall-turbidity-thesis-defense",
+    "name": "Free Rainfall Turbidity Thesis Defense PowerPoint Template",
+    "shortName": "Rainfall Turbidity Thesis Defense",
+    "category": "Thesis Defense",
+    "categorySlug": "thesis-defense",
+    "accent": "246C89",
+    "dark": "172D46",
+    "soft": "E7F1F3",
+    "description": "A water research defense template for presenting matched sampling windows, illustrative turbidity comparisons and the limits of causal interpretation.",
+    "longDescription": "A water research defense template for presenting matched sampling windows, illustrative turbidity comparisons and the limits of causal interpretation. An original paired-sample register uses parallel data strips, independent station markers and ruled evidence margins. Eight original widescreen slides contain editable native shapes and system fonts. All sample values are illustrative. Replace placeholder content with verified information before presenting.",
+    "tags": [
+      "Rainfall Turbidity Thesis Defense",
+      "Thesis Defense",
+      "Editable",
+      "16:9"
+    ],
+    "bestFor": [
+      "Environmental research students",
+      "Methods seminars",
+      "Thesis committees"
+    ],
+    "included": [
+      "Thesis Defense",
+      "Research Context",
+      "Study Design",
+      "Illustrative Evidence",
+      "Interpretation",
+      "Research Process",
+      "Limitations",
+      "Defense Discussion"
+    ],
+    "cover": [
+      "THESIS DEFENSE",
+      "Read the river after the rain",
+      "A fictional paired-sample study of turbidity across observation windows."
+    ],
+    "coverPoints": [
+      [
+        "Research question",
+        "How do matched upstream and downstream samples differ after rainfall?"
+      ],
+      [
+        "Scope",
+        "An editable defense structure, not a report of measured findings."
+      ]
+    ],
+    "story": [
+      {
+        "eyebrow": "RESEARCH CONTEXT",
+        "title": "Timing can change the comparison",
+        "body": "A station label alone does not explain the conditions behind a sample.",
+        "points": [
+          [
+            "Working gap",
+            "Separate site differences from changes in sampling time."
+          ],
+          [
+            "Study boundary",
+            "Compare matched windows; avoid claims about an entire catchment."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "STUDY DESIGN",
+        "title": "Pair the window before the value",
+        "body": "Use a sample register to connect location, timing and instrument checks.",
+        "points": [
+          [
+            "Matching rule",
+            "Collect both site samples inside the same predefined window."
+          ],
+          [
+            "Quality record",
+            "Log calibration, duplicate readings and missing samples."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "ILLUSTRATIVE EVIDENCE",
+        "title": "Show the pairs before the summary",
+        "body": "These fictional values demonstrate presentation structure only.",
+        "points": [
+          [
+            "Window A*",
+            "Upstream 12* NTU; downstream 18* NTU; difference +6* NTU."
+          ],
+          [
+            "Window B*",
+            "Upstream 15* NTU; downstream 19* NTU; difference +4* NTU."
+          ]
+        ],
+        "stat": "+5* NTU",
+        "statLabel": "Mean paired difference in this fictional example"
+      },
+      {
+        "eyebrow": "INTERPRETATION",
+        "title": "A contrast is not a cause",
+        "body": "The illustrative pairs show a difference, but cannot isolate its source.",
+        "points": [
+          [
+            "Supported statement",
+            "The downstream example values exceed their matched upstream values."
+          ],
+          [
+            "Unsupported leap",
+            "Do not attribute the difference to a land use without further evidence."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "RESEARCH PROCESS",
+        "title": "Make exclusions visible",
+        "body": "A transparent chain links the sampling plan to the final defense claim.",
+        "points": [
+          [
+            "Before collection",
+            "Specify windows, calibration checks and missing-data rules."
+          ],
+          [
+            "Before reporting",
+            "Reconcile the register, document exclusions and review paired results."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "LIMITATIONS",
+        "title": "The window is deliberately narrow",
+        "body": "A small teaching dataset cannot establish seasonal behavior or safety.",
+        "points": [
+          [
+            "Coverage",
+            "Few windows and locations limit generalization."
+          ],
+          [
+            "Measurement",
+            "Instrument uncertainty and time offsets need explicit discussion."
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "eyebrow": "DEFENSE DISCUSSION",
+        "title": "Defend the boundary of the claim",
+        "body": "The contribution is a clear comparison protocol with inspectable evidence.",
+        "points": [
+          [
+            "Next study",
+            "Extend matched sampling across additional conditions and sites."
+          ],
+          [
+            "Committee prompt",
+            "Which added observation would most change the interpretation?"
+          ]
+        ],
+        "stat": "",
+        "statLabel": ""
+      }
+    ]
+  }
+]
