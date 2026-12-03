@@ -1,0 +1,445 @@
+[
+  {
+    "slug": "used-book-buying-business-plan",
+    "shortName": "Used Bookshop Buying Plan",
+    "category": "Business Plan",
+    "categorySlug": "business-plan",
+    "accent": "8F3B2E",
+    "dark": "322822",
+    "soft": "F6EBD7",
+    "description": "Plan a used bookshop’s trade-in desk, buying budget and shelf turnover with an editable PowerPoint deck and a worked example of a used-book lot.",
+    "longDescription": "Build a buying plan for a neighborhood secondhand bookshop. Show which titles the shop will accept, how much cash a lot ties up, and when the buyer should pause intake. Shelf-edge labels and book-spine diagrams are native PowerPoint objects. Substitute your own shop costs and sales before sharing the plan.",
+    "tags": [
+      "Secondhand books",
+      "Trade-in desk",
+      "Inventory planning",
+      "Editable PowerPoint"
+    ],
+    "bestFor": [
+      "Independent booksellers setting intake terms",
+      "Buyers planning a trade-in pilot",
+      "Owners reviewing cash tied up in stock"
+    ],
+    "slides": [
+      {
+        "eyebrow": "Buying brief",
+        "title": "A buying desk for used books",
+        "body": "A neighborhood bookshop can buy good stock and still run out of shelf space.",
+        "entries": [
+          [
+            "Pilot decision",
+            "Set a cash ceiling and a shelf limit before opening the trade-in desk."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Customer need",
+        "title": "Two people meet at the buying desk",
+        "body": "A seller needs a clear offer. A returning reader needs a shelf worth browsing.",
+        "entries": [
+          [
+            "At intake",
+            "Tell the seller which genres the shop is buying before they carry a box inside."
+          ],
+          [
+            "On the shelf",
+            "Reserve space for reader requests. Track the titles people ask for and leave without."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Buying policy",
+        "title": "What earns a place on the shelf?",
+        "body": "Give the buyer a decision they can explain while the seller is still at the counter.",
+        "entries": [
+          [
+            "BUY",
+            "A requested title in readable condition with an open shelf slot."
+          ],
+          [
+            "HOLD",
+            "A promising edition that needs a price check. Agree when the seller will hear back."
+          ],
+          [
+            "PASS",
+            "A duplicate in a full section. Return it with a clear reason."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Lot economics",
+        "title": "Follow the cash in one lot",
+        "body": "An illustrative first pass shows how much cash comes back before rent and staff time.",
+        "entries": [
+          [
+            "Buy the lot",
+            "20* books × $2* cash paid = $40* out."
+          ],
+          [
+            "Sell part of it",
+            "12* books × $6* received = $72* in."
+          ],
+          [
+            "Cash recovered",
+            "$32* above the purchase outlay. The other 8* books still occupy space."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Intake method",
+        "title": "Give each lot a short paper trail",
+        "body": "Keep enough detail to revisit the buying decision after the books reach the floor.",
+        "entries": [
+          [
+            "Counter record",
+            "Enter the lot ID, cash paid, genre and accepted quantity."
+          ],
+          [
+            "Shelf record",
+            "Carry the lot ID to the price label. Log a sale, withdrawal or markdown against it."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pilot calendar",
+        "title": "Test one section before expanding",
+        "body": "Select a section with steady requests and enough free space to observe a complete buying cycle.",
+        "entries": [
+          [
+            "Before opening",
+            "Set a cash envelope and photograph the empty shelf space."
+          ],
+          [
+            "Buying days",
+            "Record offers accepted, cash used and books placed."
+          ],
+          [
+            "Review day",
+            "Count remaining titles, reconcile receipts and decide the next buying window."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Exposure limit",
+        "title": "A busy desk can hide slow stock",
+        "body": "Treat space and cash as separate constraints when the shelf stops moving.",
+        "entries": [
+          [
+            "Cash warning",
+            "Pause offers when the buying envelope is spent, even if space remains."
+          ],
+          [
+            "Space warning",
+            "Close intake for a full genre. Review stale copies before reopening it."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Owner decision",
+        "title": "Open the desk on agreed terms",
+        "body": "Use the first buying cycle to decide whether this section earns another cash allocation.",
+        "entries": [
+          [
+            "Approve",
+            "Name the buyer and sign off the space and cash limits."
+          ],
+          [
+            "Return with",
+            "A lot record showing cash recovered, books left and reader requests filled."
+          ]
+        ]
+      }
+    ],
+    "name": "Free Used Bookshop Buying Plan PowerPoint Template"
+  },
+  {
+    "slug": "letterpress-print-studio-profile",
+    "shortName": "Letterpress Print Studio Profile",
+    "category": "Company Profile",
+    "categorySlug": "company-profile",
+    "accent": "2154A4",
+    "dark": "182844",
+    "soft": "E1E9F5",
+    "description": "Introduce a letterpress print studio to design clients with an editable profile covering paper choice, two-color registration, proof approval and production handoff.",
+    "longDescription": "Present the capabilities of a fictional short-run letterpress studio. A two-ink proof diagram shows clients what to check when ink layers meet. The sample job traces decisions from artwork intake to approval and delivery. Replace the example with your studio’s equipment, proof limits and actual jobs.",
+    "tags": [
+      "Letterpress",
+      "Print studio",
+      "Client capabilities",
+      "Proof approval"
+    ],
+    "bestFor": [
+      "Independent print studios",
+      "Design agencies choosing a print partner",
+      "Client kickoff meetings"
+    ],
+    "slides": [
+      {
+        "eyebrow": "Studio introduction",
+        "title": "A small studio for precise impressions",
+        "body": "Letterpress stationery and edition work, from the first paper test to the signed press proof.",
+        "entries": [
+          [
+            "Client guide",
+            "Commissioning a short print run"
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Client brief",
+        "title": "Paper changes what the artwork can do",
+        "body": "A file can look finished while the stock, impression and ink sequence are still open questions.",
+        "entries": [
+          [
+            "What arrives",
+            "A design file, an intended use and a target mailing or handoff date."
+          ],
+          [
+            "What we settle",
+            "The sheet, ink order and details the client must see on a physical proof."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Studio capabilities",
+        "title": "One design, separate ink passes",
+        "body": "The studio prepares artwork for discrete inks, then reviews how the layers meet on paper.",
+        "entries": [
+          [
+            "Ink A",
+            "A broad field establishes the printed area."
+          ],
+          [
+            "Ink B",
+            "A smaller mark sits inside the field. The approved proof sets its position."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Example commission",
+        "title": "What a proof changed",
+        "body": "In this fictional invitation job, a fine detail disappeared on the first stock sample.",
+        "entries": [
+          [
+            "2* stocks tested",
+            "The client compared the same small lettering on both papers."
+          ],
+          [
+            "1* proof approved",
+            "The revised lettering held on the preferred stock. The signed sheet traveled with the job."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Working method",
+        "title": "A signed sheet goes to the press",
+        "body": "A shared reference makes decisions visible when a different person takes over.",
+        "entries": [
+          [
+            "Prepare",
+            "Mark trim, folds and spot inks on the job sheet."
+          ],
+          [
+            "Pull a proof",
+            "Check appearance on the chosen stock in the planned ink order."
+          ],
+          [
+            "Release",
+            "Attach the client’s sign-off and retain a matching studio sample."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Commission schedule",
+        "title": "What the client receives, and when",
+        "body": "Agree the calendar after stock availability and artwork scope are confirmed.",
+        "entries": [
+          [
+            "At booking",
+            "A written scope covering stock, ink count, quantity and delivery format."
+          ],
+          [
+            "Before the run",
+            "A physical proof and a named approval deadline."
+          ],
+          [
+            "At delivery",
+            "Finished pieces, packing count and a retained reference for reorders."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Production limits",
+        "title": "Changes that reopen the proof",
+        "body": "Protect the client’s decision when the materials or artwork change.",
+        "entries": [
+          [
+            "Stock substitution",
+            "Send a new impression on the proposed paper. Confirm the revised feel and contrast."
+          ],
+          [
+            "Revised artwork",
+            "Identify the changed area and obtain approval on the new proof before production."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Start a commission",
+        "title": "Bring the piece you want to make",
+        "body": "Send the artwork and tell the studio how the finished piece will be handled.",
+        "entries": [
+          [
+            "For a first estimate",
+            "Share the trim size, quantity, paper preference and delivery date."
+          ],
+          [
+            "For a reorder",
+            "Bring the retained sample or job reference so the team can compare the new proof."
+          ]
+        ]
+      }
+    ],
+    "name": "Free Letterpress Print Studio Profile PowerPoint Template"
+  },
+  {
+    "slug": "steady-beat-and-rest-music-lesson",
+    "shortName": "Steady Beat and Rest Music Lesson",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "accent": "6B3284",
+    "dark": "32213F",
+    "soft": "F5E9FA",
+    "description": "Teach a steady beat through rests with editable tap-and-wait cues, a worked classroom observation, partner practice and a silent-beat exit ticket.",
+    "longDescription": "Help early primary musicians keep an internal pulse when the sound stops. Native PowerPoint circles distinguish taps from rests, and evenly spaced positions let the teacher vary a pattern without changing the pulse. Use the partner observation and exit ticket to plan the next rehearsal.",
+    "tags": [
+      "Elementary music",
+      "Steady beat",
+      "Rests",
+      "Partner practice"
+    ],
+    "bestFor": [
+      "Elementary music teachers",
+      "Classroom rhythm warm-ups",
+      "Small-group music practice"
+    ],
+    "slides": [
+      {
+        "eyebrow": "Music lesson",
+        "title": "Can you hear the missing tap?",
+        "body": "Keep the beat going while your hands stay quiet.",
+        "entries": [
+          [
+            "Teacher cue",
+            "Show the pulse with a gentle sway. Leave room for the class to join."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Listening prompt",
+        "title": "Listen for the next tap",
+        "body": "The teacher taps a steady pulse, leaves a silent space, then taps again.",
+        "entries": [
+          [
+            "Children",
+            "Keep swaying while the sound is away."
+          ],
+          [
+            "Teacher",
+            "Watch whether the next tap lands with the sway."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Read the pattern",
+        "title": "A quiet place still gets a beat",
+        "body": "Each circle takes the same amount of time. Filled circles sound. Open circles stay quiet.",
+        "entries": [
+          [
+            "Tap",
+            "Pat a knee at a filled circle."
+          ],
+          [
+            "Rest",
+            "Keep the same sway at an open circle."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Observation example",
+        "title": "Did the sound return on time?",
+        "body": "A fictional pair rehearsed the same cue several times. Compare timing with the teacher’s pulse.",
+        "entries": [
+          [
+            "3* of 4* tries",
+            "The returning tap landed with the pulse."
+          ],
+          [
+            "1* early return",
+            "The listener pointed to the open circle. The pair tried the silent beat again."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Practice method",
+        "title": "Move first, then add sound",
+        "body": "Let the body carry the pulse before the hands play the pattern.",
+        "entries": [
+          [
+            "Sway",
+            "Rock evenly while the teacher points to each place."
+          ],
+          [
+            "Tap",
+            "Keep rocking. Add a pat only on the filled places."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Partner plan",
+        "title": "Trade the leader’s part",
+        "body": "One partner points to the circles in time. The other plays what the pattern asks.",
+        "entries": [
+          [
+            "Lead",
+            "Point once per beat, including the quiet places."
+          ],
+          [
+            "Swap",
+            "Trade roles and repeat at the same comfortable pace."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Troubleshooting",
+        "title": "When the silence gets shorter",
+        "body": "An early tap can mean the player skipped over the open place.",
+        "entries": [
+          [
+            "Listen",
+            "Have the teacher keep a soft pulse throughout."
+          ],
+          [
+            "Try again",
+            "Touch a shoulder silently on the rest, then return to the knee tap."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Exit ticket",
+        "title": "Play it once without a pointer",
+        "body": "Follow the marks from left to right. Keep moving through each quiet place.",
+        "entries": [
+          [
+            "Show",
+            "Play the pattern while a partner holds the pulse."
+          ],
+          [
+            "Explain",
+            "Point to a rest and say what your body did there."
+          ]
+        ]
+      }
+    ],
+    "name": "Free Steady Beat and Rest Music Lesson PowerPoint Template"
+  }
+]

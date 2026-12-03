@@ -27,8 +27,8 @@ test("November 30 batch is listed in the sitemap in all locales", async ({ reque
   const response = await request.get("/sitemap.xml");
   expect(response.ok()).toBeTruthy();
   const entries = [...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((entry) => entry[1]);
-  expect(entries).toHaveLength(1657);
-  expect(new Set(entries).size).toBe(1657);
+  expect(entries).toHaveLength(1681);
+  expect(new Set(entries).size).toBe(1681);
   for (const prefix of ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"]) {
     for (const { slug, categorySlug } of decks) {
       expect(entries).toContain(`${origin}${prefix}/templates/${slug}`);

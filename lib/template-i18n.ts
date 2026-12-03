@@ -1746,8 +1746,109 @@ const localized20261202Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261203Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "used-book-buying-business-plan": [
+      "免费二手书店收书经营计划 PowerPoint 模板",
+      "二手书店收书经营计划"
+    ],
+    "letterpress-print-studio-profile": [
+      "免费凸版印刷工作室简介 PowerPoint 模板",
+      "凸版印刷工作室简介"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "免费稳定节拍与休止音乐课 PowerPoint 模板",
+      "稳定节拍与休止音乐课"
+    ]
+  },
+  "zh-TW": {
+    "used-book-buying-business-plan": [
+      "免費二手書店收書營運計畫 PowerPoint 範本",
+      "二手書店收書營運計畫"
+    ],
+    "letterpress-print-studio-profile": [
+      "免費凸版印刷工作室簡介 PowerPoint 範本",
+      "凸版印刷工作室簡介"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "免費穩定節拍與休止音樂課 PowerPoint 範本",
+      "穩定節拍與休止音樂課"
+    ]
+  },
+  "ja": {
+    "used-book-buying-business-plan": [
+      "古書店の買取事業計画 · PowerPoint",
+      "古書店の買取事業計画"
+    ],
+    "letterpress-print-studio-profile": [
+      "活版印刷スタジオの会社紹介 · PowerPoint",
+      "活版印刷スタジオの会社紹介"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "拍と休符の音楽レッスン · PowerPoint",
+      "拍と休符の音楽レッスン"
+    ]
+  },
+  "ko": {
+    "used-book-buying-business-plan": [
+      "중고 서점 도서 매입 사업 계획 · PowerPoint",
+      "중고 서점 도서 매입 사업 계획"
+    ],
+    "letterpress-print-studio-profile": [
+      "활판 인쇄 스튜디오 소개 · PowerPoint",
+      "활판 인쇄 스튜디오 소개"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "일정한 박과 쉼표 음악 수업 · PowerPoint",
+      "일정한 박과 쉼표 음악 수업"
+    ]
+  },
+  "fr": {
+    "used-book-buying-business-plan": [
+      "Plan d’achat de livres d’occasion · PowerPoint",
+      "Plan d’achat de livres d’occasion"
+    ],
+    "letterpress-print-studio-profile": [
+      "Présentation d’un atelier de typographie · PowerPoint",
+      "Présentation d’un atelier de typographie"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "Leçon de musique sur la pulsation et les silences · PowerPoint",
+      "Leçon de musique sur la pulsation et les silences"
+    ]
+  },
+  "es": {
+    "used-book-buying-business-plan": [
+      "Plan de compra para una librería de segunda mano · PowerPoint",
+      "Plan de compra para una librería de segunda mano"
+    ],
+    "letterpress-print-studio-profile": [
+      "Perfil de un taller de impresión tipográfica · PowerPoint",
+      "Perfil de un taller de impresión tipográfica"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "Clase de música sobre el pulso y los silencios · PowerPoint",
+      "Clase de música sobre el pulso y los silencios"
+    ]
+  },
+  "ru": {
+    "used-book-buying-business-plan": [
+      "Бизнес-план по закупке подержанных книг · PowerPoint",
+      "Бизнес-план по закупке подержанных книг"
+    ],
+    "letterpress-print-studio-profile": [
+      "Презентация мастерской высокой печати · PowerPoint",
+      "Презентация мастерской высокой печати"
+    ],
+    "steady-beat-and-rest-music-lesson": [
+      "Урок музыки о пульсе и паузах · PowerPoint",
+      "Урок музыки о пульсе и паузах"
+    ]
+  }
+};
+
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
