@@ -1,0 +1,292 @@
+[
+  {
+    "slug": "museum-offline-caption-kiosk-proposal",
+    "name": "Free Museum Caption Kiosk Proposal PowerPoint Template",
+    "shortName": "Museum Caption Kiosk Proposal",
+    "category": "Project Proposal",
+    "categorySlug": "project-proposal",
+    "accent": "873D2F",
+    "dark": "352A24",
+    "soft": "F4EBDD",
+    "description": "Propose an offline museum caption kiosk with editable PowerPoint slides for visitor flow, update ownership, accessibility testing, and pilot approval.",
+    "longDescription": "Use this deck to scope a museum exhibit pilot where visitors can read captions even when gallery Wi-Fi is weak. An editable exhibit label illustrates the experience, while separate decision slides document content updates, accessibility review, and pilot acceptance. Replace the fictional counts with your own walkthrough findings.",
+    "tags": [
+      "Museum accessibility",
+      "Offline kiosk",
+      "Exhibit captions",
+      "Pilot proposal"
+    ],
+    "bestFor": [
+      "Exhibit teams defining a caption pilot",
+      "Museum operations staff assigning content ownership",
+      "Accessibility reviewers planning a gallery walkthrough"
+    ],
+    "slides": [
+      {
+        "eyebrow": "Pilot proposal",
+        "title": "Captions that stay in the gallery",
+        "body": "An offline reading station for a museum exhibit with unreliable Wi-Fi.",
+        "entries": [
+          [
+            "Decision requested",
+            "Approve a supervised trial in one gallery."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Visitor need",
+        "title": "The story should travel with the object",
+        "body": "Visitors should find the caption while standing near the display.",
+        "entries": [
+          [
+            "Discovery",
+            "Give the reader a clear label at the object."
+          ],
+          [
+            "Availability",
+            "Keep the caption with the exhibit when the network drops."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Visitor flow",
+        "title": "From object label to caption",
+        "body": "Use the same object name on the display and on the kiosk.",
+        "entries": [
+          [
+            "Find the object",
+            "A readable gallery label points to the kiosk."
+          ],
+          [
+            "Read the caption",
+            "The visitor selects the object and reads a locally stored caption."
+          ],
+          [
+            "Return to the gallery",
+            "A home control clears the selection for the next visitor."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pilot evidence",
+        "title": "What the walkthrough should measure",
+        "body": "Record a short and repeatable visitor task.",
+        "entries": [
+          [
+            "Findability",
+            "7* of 10* fictional participants located the caption without a prompt."
+          ],
+          [
+            "Offline behavior",
+            "10* of 10* fictional attempts opened the caption after Wi-Fi was disabled."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Update method",
+        "title": "Every caption needs an owner",
+        "body": "Make each exhibit edit traceable from approval to the kiosk.",
+        "entries": [
+          [
+            "Curatorial review",
+            "Approve the object text and its display label together."
+          ],
+          [
+            "Installation",
+            "Keep the previous approved caption bundle available for recovery."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Pilot plan",
+        "title": "Stage the rollout around gallery hours",
+        "body": "Let each stage produce evidence for the next decision.",
+        "entries": [
+          [
+            "Before opening",
+            "Load a reviewed set and rehearse the offline flow."
+          ],
+          [
+            "During the trial",
+            "Invite visitors to complete the walkthrough and record interruptions."
+          ],
+          [
+            "After closing",
+            "Review missed captions and decide which changes need another trial."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Risk review",
+        "title": "Agree when to pause the kiosk",
+        "body": "Give gallery staff a fallback they can activate during a visit.",
+        "entries": [
+          [
+            "Incorrect caption",
+            "Remove the affected item from the kiosk and provide a printed caption."
+          ],
+          [
+            "Blocked controls",
+            "Pause the trial if a visitor cannot return to the exhibit menu."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Approval",
+        "title": "Authorize the gallery walkthrough",
+        "body": "Confirm the exhibit, reviewer, and staff owner before starting.",
+        "entries": [
+          [
+            "Next decision",
+            "Review the walkthrough log before extending the pilot."
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "bus-stop-shade-thesis-defense",
+    "name": "Free Bus Stop Shade Thesis Defense PowerPoint Template",
+    "shortName": "Bus Stop Shade Thesis Defense",
+    "category": "Thesis Defense",
+    "categorySlug": "thesis-defense",
+    "accent": "234C75",
+    "dark": "152F49",
+    "soft": "E3ECF1",
+    "description": "Defend a bus stop shade study with editable PowerPoint slides for site pairing, timed observations, illustrative results, and limitations.",
+    "longDescription": "Walk a thesis committee through a study of how afternoon shadows intersect a bus stop waiting zone. The deck includes a site cross-section, observation protocol, paired comparison, and limitations. The worked example uses labeled fictional measurements. Replace them with your own documented field observations.",
+    "tags": [
+      "Transit fieldwork",
+      "Street shade",
+      "Paired observations",
+      "Research defense"
+    ],
+    "bestFor": [
+      "Planning students defending field studies",
+      "Design researchers presenting transit observations",
+      "Thesis committees reviewing small-sample methods"
+    ],
+    "slides": [
+      {
+        "eyebrow": "Field study defense",
+        "title": "Where does the bus stop shade fall?",
+        "body": "A matched-stop study of shade within the marked waiting zone.",
+        "entries": [
+          [
+            "Research focus",
+            "Measure coverage at the boarding point throughout the afternoon."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Research question",
+        "title": "Measure where riders wait",
+        "body": "A shade patch can miss the marked waiting zone as the sun moves.",
+        "entries": [
+          [
+            "Unit of analysis",
+            "Use the marked waiting zone as the area for each observation."
+          ],
+          [
+            "Comparison",
+            "Pair stops with similar street orientation and boarding arrangements."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Study design",
+        "title": "Pair stops before counting shade",
+        "body": "Document stop features that affect whether a site is suitable for comparison.",
+        "entries": [
+          [
+            "Match first",
+            "Record curb orientation, waiting-zone width, and nearby obstructions."
+          ],
+          [
+            "Observe together",
+            "Visit the stops within the same collection interval."
+          ],
+          [
+            "Compare within pairs",
+            "Preserve each pair in the analysis so site variation stays visible."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Illustrative observations",
+        "title": "Show paired coverage on one scale",
+        "body": "The fictional example shows how to report coverage without generalizing.",
+        "entries": [
+          [
+            "Stop A",
+            "60%* of the waiting zone shaded during the selected interval."
+          ],
+          [
+            "Stop B",
+            "25%* of the waiting zone shaded during the same interval."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Field method",
+        "title": "Trace the boundary consistently",
+        "body": "Use a common diagram to record the curb, waiting zone, and shadow edge.",
+        "entries": [
+          [
+            "On site",
+            "Log the observation window and whether clouds obscured the shadow edge."
+          ],
+          [
+            "After collection",
+            "Have a second reviewer code uncertain boundaries from the same record."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Analysis plan",
+        "title": "Trace each comparison",
+        "body": "Carry the observation status into every figure and table.",
+        "entries": [
+          [
+            "Field log",
+            "Record the stop pair and the conditions for each visit."
+          ],
+          [
+            "Coverage table",
+            "Keep shaded and total waiting-zone areas together."
+          ],
+          [
+            "Defense figure",
+            "Show each pair before discussing the pooled observations."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Limitations",
+        "title": "Coverage describes a place and time",
+        "body": "Waiting-zone coverage is an area observation. Comfort requires separate evidence.",
+        "entries": [
+          [
+            "Conditions",
+            "A small set of afternoons leaves other seasons and weather unobserved."
+          ],
+          [
+            "Behavior",
+            "Rider movement and seating preferences need their own observations."
+          ]
+        ]
+      },
+      {
+        "eyebrow": "Defense close",
+        "title": "What should the next field visit test?",
+        "body": "Repeat the paired comparison across more observation windows.",
+        "entries": [
+          [
+            "Discussion prompt",
+            "Which conditions should be held constant in the next round?"
+          ]
+        ]
+      }
+    ]
+  }
+]

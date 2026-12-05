@@ -9,6 +9,6 @@ export const expectedCategoryCounts: Record<string, number> = {
   medical: 15,
   portfolio: 16,
   "product-roadmap": 15,
-  "project-proposal": 17,
-  "thesis-defense": 16,
+  "project-proposal": 18,
+  "thesis-defense": 17,
 };

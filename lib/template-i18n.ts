@@ -1746,6 +1746,79 @@ const localized20261202Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261205Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "museum-offline-caption-kiosk-proposal": [
+      "免费博物馆字幕终端提案 PowerPoint 模板",
+      "博物馆字幕终端提案"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "免费公交站遮阴研究答辩 PowerPoint 模板",
+      "公交站遮阴研究答辩"
+    ]
+  },
+  "zh-TW": {
+    "museum-offline-caption-kiosk-proposal": [
+      "免費博物館字幕終端提案 PowerPoint 範本",
+      "博物館字幕終端提案"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "免費公車站遮蔭研究答辯 PowerPoint 範本",
+      "公車站遮蔭研究答辯"
+    ]
+  },
+  "ja": {
+    "museum-offline-caption-kiosk-proposal": [
+      "博物館の字幕端末提案の無料 PowerPoint テンプレート",
+      "博物館の字幕端末提案"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "バス停の日陰調査の論文審査向け無料 PowerPoint テンプレート",
+      "バス停の日陰調査の論文審査"
+    ]
+  },
+  "ko": {
+    "museum-offline-caption-kiosk-proposal": [
+      "박물관 자막 키오스크 제안 무료 PowerPoint 템플릿",
+      "박물관 자막 키오스크 제안"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "버스 정류장 그늘 연구 논문 심사 무료 PowerPoint 템플릿",
+      "버스 정류장 그늘 연구 논문 심사"
+    ]
+  },
+  "fr": {
+    "museum-offline-caption-kiosk-proposal": [
+      "Modèle PowerPoint gratuit de proposition de borne de sous-titrage au musée",
+      "Proposition de borne de sous-titrage au musée"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "Modèle PowerPoint gratuit de soutenance sur l’ombre aux arrêts de bus",
+      "Soutenance sur l’ombre aux arrêts de bus"
+    ]
+  },
+  "es": {
+    "museum-offline-caption-kiosk-proposal": [
+      "Plantilla PowerPoint gratuita de propuesta de quiosco de subtítulos para museos",
+      "Propuesta de quiosco de subtítulos para museos"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "Plantilla PowerPoint gratuita de defensa de tesis sobre la sombra en paradas de autobús",
+      "Defensa de tesis sobre la sombra en paradas de autobús"
+    ]
+  },
+  "ru": {
+    "museum-offline-caption-kiosk-proposal": [
+      "Бесплатный шаблон PowerPoint для проекта киоска с субтитрами в музее",
+      "Проект музейного киоска с субтитрами"
+    ],
+    "bus-stop-shade-thesis-defense": [
+      "Бесплатный шаблон PowerPoint для защиты исследования тени на автобусных остановках",
+      "Защита исследования тени на автобусных остановках"
+    ]
+  }
+};
+
 const localized20261203Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "used-book-buying-business-plan": [
@@ -1848,7 +1921,7 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
