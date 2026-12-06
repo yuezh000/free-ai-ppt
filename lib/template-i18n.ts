@@ -1746,6 +1746,135 @@ const localized20261202Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261206Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "florist-subscription-business-plan": [
+      "免费花店订阅业务计划 PowerPoint 模板",
+      "花店订阅业务计划"
+    ],
+    "library-card-signup-marketing-plan": [
+      "免费图书馆办证营销计划 PowerPoint 模板",
+      "图书馆办证营销计划"
+    ],
+    "community-compost-dropoff-proposal": [
+      "免费社区堆肥投放试点提案 PowerPoint 模板",
+      "社区堆肥投放试点提案"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "免费工作区权限上线路线图 PowerPoint 模板",
+      "工作区权限上线路线图"
+    ]
+  },
+  "zh-TW": {
+    "florist-subscription-business-plan": [
+      "免費花店訂閱營運計畫 PowerPoint 範本",
+      "花店訂閱營運計畫"
+    ],
+    "library-card-signup-marketing-plan": [
+      "免費圖書館辦證行銷計畫 PowerPoint 範本",
+      "圖書館辦證行銷計畫"
+    ],
+    "community-compost-dropoff-proposal": [
+      "免費社區堆肥收集試辦提案 PowerPoint 範本",
+      "社區堆肥收集試辦提案"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "免費工作區權限推出路線圖 PowerPoint 範本",
+      "工作區權限推出路線圖"
+    ]
+  },
+  "ja": {
+    "florist-subscription-business-plan": [
+      "花店の定期購入事業計画の無料 PowerPoint テンプレート",
+      "花店の定期購入事業計画"
+    ],
+    "library-card-signup-marketing-plan": [
+      "図書館カード登録の広報計画の無料 PowerPoint テンプレート",
+      "図書館カード登録の広報計画"
+    ],
+    "community-compost-dropoff-proposal": [
+      "地域の生ごみ回収拠点の提案の無料 PowerPoint テンプレート",
+      "地域の生ごみ回収拠点の提案"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "ワークスペース権限の展開ロードマップの無料 PowerPoint テンプレート",
+      "ワークスペース権限の展開ロードマップ"
+    ]
+  },
+  "ko": {
+    "florist-subscription-business-plan": [
+      "꽃집 구독 사업 계획 무료 PowerPoint 템플릿",
+      "꽃집 구독 사업 계획"
+    ],
+    "library-card-signup-marketing-plan": [
+      "도서관 카드 가입 마케팅 계획 무료 PowerPoint 템플릿",
+      "도서관 카드 가입 마케팅 계획"
+    ],
+    "community-compost-dropoff-proposal": [
+      "지역 퇴비 수거 거점 제안 무료 PowerPoint 템플릿",
+      "지역 퇴비 수거 거점 제안"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "워크스페이스 권한 출시 로드맵 무료 PowerPoint 템플릿",
+      "워크스페이스 권한 출시 로드맵"
+    ]
+  },
+  "fr": {
+    "florist-subscription-business-plan": [
+      "Plan d’affaires pour un abonnement floral · modèle PowerPoint gratuit",
+      "Plan d’affaires pour un abonnement floral"
+    ],
+    "library-card-signup-marketing-plan": [
+      "Plan marketing pour les inscriptions à la bibliothèque · modèle PowerPoint gratuit",
+      "Plan marketing pour les inscriptions à la bibliothèque"
+    ],
+    "community-compost-dropoff-proposal": [
+      "Projet de point de collecte de compost · modèle PowerPoint gratuit",
+      "Projet de point de collecte de compost"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "Feuille de route du déploiement des droits d’accès · modèle PowerPoint gratuit",
+      "Feuille de route du déploiement des droits d’accès"
+    ]
+  },
+  "es": {
+    "florist-subscription-business-plan": [
+      "Plan de negocio para una suscripción floral · plantilla gratuita de PowerPoint",
+      "Plan de negocio para una suscripción floral"
+    ],
+    "library-card-signup-marketing-plan": [
+      "Plan de marketing para el carné de biblioteca · plantilla gratuita de PowerPoint",
+      "Plan de marketing para el carné de biblioteca"
+    ],
+    "community-compost-dropoff-proposal": [
+      "Propuesta de recogida comunitaria de residuos orgánicos · plantilla gratuita de PowerPoint",
+      "Propuesta de recogida comunitaria de residuos orgánicos"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "Hoja de ruta para desplegar permisos del espacio de trabajo · plantilla gratuita de PowerPoint",
+      "Hoja de ruta para desplegar permisos del espacio de trabajo"
+    ]
+  },
+  "ru": {
+    "florist-subscription-business-plan": [
+      "Бизнес-план цветочной подписки · бесплатный шаблон PowerPoint",
+      "Бизнес-план цветочной подписки"
+    ],
+    "library-card-signup-marketing-plan": [
+      "План продвижения читательского билета · бесплатный шаблон PowerPoint",
+      "План продвижения читательского билета"
+    ],
+    "community-compost-dropoff-proposal": [
+      "Проект пункта сбора отходов для компоста · бесплатный шаблон PowerPoint",
+      "Проект пункта сбора отходов для компоста"
+    ],
+    "workspace-permissions-rollout-roadmap": [
+      "Дорожная карта внедрения прав доступа · бесплатный шаблон PowerPoint",
+      "Дорожная карта внедрения прав доступа"
+    ]
+  }
+};
+
 const localized20261205Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "museum-offline-caption-kiosk-proposal": [
@@ -1921,7 +2050,7 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
