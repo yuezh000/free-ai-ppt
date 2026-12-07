@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "podcast-platform-curation-startup-pitch",
+    "name": "Free Podcast Platform Curation Startup Pitch PowerPoint Template",
+    "shortName": "Podcast Platform Curation Pitch",
+    "category": "Startup Pitch Deck",
+    "categorySlug": "pitch-deck",
+    "description": "Download an editable podcast platform startup pitch deck about listener discovery, creator curation, test evidence, revenue and rollout gates.",
+    "longDescription": "Use this free eight-slide PowerPoint pitch to explain a hypothetical podcast platform that helps listeners find relevant shows and helps independent creators reach them. The original signal-path design separates assumptions, illustrative evidence, a curated listening workflow, revenue logic, rollout gates and the funding decision. Replace all example values and claims with verified information before presenting.",
+    "accent": "F1B66A",
+    "dark": "17243B",
+    "soft": "E7EDF4",
+    "tags": ["Startup Pitch Deck", "Podcast Platform", "Creator Economy", "Editable PowerPoint"],
+    "bestFor": ["Podcast platform pitches", "Creator tools", "Seed-stage planning", "Product concept reviews"],
+    "slides": [
+      {"eyebrow":"Pitch","title":"Make the next listen easier to find","body":"A hypothetical discovery platform for independent audio creators and curious listeners.","label":"Concept","detail":"Curated listening paths make a wide catalog feel personal."},
+      {"eyebrow":"Problem","title":"Choice outruns discovery","body":"Frame the moments when listeners stop browsing before finding a relevant show.","label":"User question","detail":"Which topic, voice and length fit this moment?"},
+      {"eyebrow":"Product","title":"Build a path through the catalog","body":"Connect a listener intent to a short, explainable sequence of independent shows.","label":"Core flow","detail":"Choose a theme, preview a clip, save a listening path."},
+      {"eyebrow":"Evidence","title":"Test the first listening path","body":"Use an illustrative pilot to show what a real discovery test must measure.","label":"Illustrative only","detail":"80* invited listeners; 28* saved a path; 11* returned. Replace with verified cohort data."},
+      {"eyebrow":"Model","title":"Earn when creators gain a useful audience","body":"Keep discovery open, then test a paid creator workspace with transparent reporting.","label":"Revenue hypothesis","detail":"Charge for workflow tools, not preferential ranking."},
+      {"eyebrow":"Plan","title":"Expand only after repeat listening","body":"Sequence editorial curation, a small creator pilot and broader catalog coverage.","label":"Release gates","detail":"Validate completion, creator consent and listener return before each expansion."},
+      {"eyebrow":"Risks","title":"Protect trust in every recommendation","body":"State how users can understand why an episode appears and how creators can opt out.","label":"Control","detail":"Review mistaken labels and avoid paid placement in organic results."},
+      {"eyebrow":"Ask","title":"Fund the discovery pilot","body":"Request a scoped experiment with named owners and a decision date.","label":"Next decision","detail":"Approve listener research and a creator invitation plan; review evidence before scaling."}
+    ]
+  },
+  {
+    "slug": "commercial-rooftop-solar-service-profile",
+    "name": "Free Commercial Rooftop Solar Service Company Profile PowerPoint Template",
+    "shortName": "Rooftop Solar Service Profile",
+    "category": "Company Profile",
+    "categorySlug": "company-profile",
+    "description": "Download an editable commercial rooftop solar service company profile with survey, design, installation, commissioning and support sections.",
+    "longDescription": "Present a hypothetical commercial rooftop solar service team with this free editable eight-slide PowerPoint company profile. Its original survey-grid system explains the customer need, service offer, illustrative work evidence, delivery method, handoffs, project limits and next conversation. The deck makes no real generation or savings claim; replace every illustrative value with site-specific verified information.",
+    "accent": "B95838",
+    "dark": "173B46",
+    "soft": "F6F1E8",
+    "tags": ["Company Profile", "Rooftop Solar", "Energy Services", "Editable PowerPoint"],
+    "bestFor": ["Solar service introductions", "Commercial facilities discussions", "Installer capability reviews", "Procurement conversations"],
+    "slides": [
+      {"eyebrow":"Company profile","title":"From roof survey to reliable handover","body":"A hypothetical service team for commercial rooftop solar projects.","label":"Service promise","detail":"Clear decisions at every site and delivery gate."},
+      {"eyebrow":"Customer need","title":"Start with the site, not a savings claim","body":"Document roof condition, electrical access and operating constraints before proposing a system.","label":"First conversation","detail":"Bring a site contact, recent drawings and known maintenance limits."},
+      {"eyebrow":"Services","title":"One accountable delivery sequence","body":"Show the services a client can expect from initial review through support.","label":"Scope","detail":"Survey, concept design, installation coordination, commissioning and follow-up."},
+      {"eyebrow":"Evidence","title":"Make the site record auditable","body":"Use an illustrative register to show the kind of information needed for a real proposal.","label":"Illustrative only","detail":"3* roof zones reviewed; 2* access constraints logged. Replace with a verified survey."},
+      {"eyebrow":"Method","title":"Check each design assumption","body":"Connect site observations to engineering review and client approval.","label":"Decision trail","detail":"Record roof loading, access, electrical interface and permit ownership."},
+      {"eyebrow":"Delivery","title":"Use named gates for each handoff","body":"Set a sequence that separates design approval from site work and commissioning.","label":"Gate sequence","detail":"Survey sign-off, design review, work release and acceptance record."},
+      {"eyebrow":"Limits","title":"Keep uncertainty visible","body":"Flag information that needs a qualified site-specific assessment.","label":"Open items","detail":"Structural capacity, permits, connection terms and performance estimates require validation."},
+      {"eyebrow":"Next step","title":"Arrange a site review","body":"Invite the facilities and electrical teams to confirm the project brief.","label":"Client action","detail":"Share site records and name a decision owner for the survey."}
+    ]
+  }
+]

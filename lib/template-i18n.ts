@@ -2049,8 +2049,39 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261207Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "podcast-platform-curation-startup-pitch": ["免费播客平台内容策展创业路演 PowerPoint 模板", "播客平台内容策展路演"],
+    "commercial-rooftop-solar-service-profile": ["免费商用屋顶光伏服务公司介绍 PowerPoint 模板", "商用屋顶光伏服务公司介绍"],
+  },
+  "zh-TW": {
+    "podcast-platform-curation-startup-pitch": ["免費播客平台內容策展新創簡報 PowerPoint 範本", "播客平台內容策展簡報"],
+    "commercial-rooftop-solar-service-profile": ["免費商用屋頂太陽能服務公司介紹 PowerPoint 範本", "商用屋頂太陽能服務公司介紹"],
+  },
+  ja: {
+    "podcast-platform-curation-startup-pitch": ["無料ポッドキャスト配信サービスのピッチ資料 · PowerPoint", "ポッドキャスト配信サービス"],
+    "commercial-rooftop-solar-service-profile": ["無料商業施設向け屋上太陽光サービス会社紹介 · PowerPoint", "屋上太陽光サービス会社紹介"],
+  },
+  ko: {
+    "podcast-platform-curation-startup-pitch": ["무료 팟캐스트 큐레이션 플랫폼 창업 발표 · PowerPoint", "팟캐스트 큐레이션 플랫폼"],
+    "commercial-rooftop-solar-service-profile": ["무료 상업용 옥상 태양광 서비스 회사 소개 · PowerPoint", "옥상 태양광 서비스 회사 소개"],
+  },
+  fr: {
+    "podcast-platform-curation-startup-pitch": ["Pitch gratuit pour une plateforme de podcasts sélectionnés · PowerPoint", "Plateforme de podcasts sélectionnés"],
+    "commercial-rooftop-solar-service-profile": ["Présentation gratuite d’un service solaire pour toitures commerciales · PowerPoint", "Service solaire pour toitures commerciales"],
+  },
+  es: {
+    "podcast-platform-curation-startup-pitch": ["Presentación gratuita de plataforma de pódcasts seleccionados · PowerPoint", "Plataforma de pódcasts seleccionados"],
+    "commercial-rooftop-solar-service-profile": ["Perfil gratuito de servicio solar para cubiertas comerciales · PowerPoint", "Servicio solar para cubiertas comerciales"],
+  },
+  ru: {
+    "podcast-platform-curation-startup-pitch": ["Бесплатная презентация платформы подкастов · PowerPoint", "Платформа подкастов"],
+    "commercial-rooftop-solar-service-profile": ["Бесплатная презентация компании по солнечным системам для коммерческих крыш · PowerPoint", "Сервис солнечных систем для крыш"],
+  },
+};
+
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
