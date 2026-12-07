@@ -34,6 +34,15 @@ STEPS = (
     "pricing_payment_clicked",
 )
 STEP_LABELS = ("UV", "注册", "试用受理", "价格页", "购买点击")
+SIGNUP_STEPS = (
+    "signup_form_viewed",
+    "signup_code_requested",
+    "signup_verification_attempted",
+    "signup_completed",
+)
+SIGNUP_LABELS = ("注册表单展示", "验证码请求成功", "提交验证码", "注册完成")
+SIGNUP_TRACKING_LAUNCH_DAY = date(2026, 12, 7)
+QUERY_EVENTS = tuple(dict.fromkeys((*STEPS, *SIGNUP_STEPS)))
 PAGE_SIZE = 2000
 MAX_EVENTS = 100_000
 
@@ -58,7 +67,7 @@ def hogql_time(value: datetime) -> str:
 def fetch_events(start: datetime, end: datetime, token: str) -> list[FunnelEvent]:
     events: list[FunnelEvent] = []
     cursor: tuple[datetime, str] | None = None
-    names = ",".join(f"'{name}'" for name in STEPS)
+    names = ",".join(f"'{name}'" for name in QUERY_EVENTS)
     for _ in range(MAX_EVENTS // PAGE_SIZE + 1):
         after = ""
         if cursor is not None:
@@ -117,30 +126,32 @@ def fetch_events(start: datetime, end: datetime, token: str) -> list[FunnelEvent
     raise RuntimeError(f"PostHog returned more than {MAX_EVENTS} events; report withheld")
 
 
-def summarize(events: list[FunnelEvent], start: datetime, end: datetime) -> dict:
+def summarize(
+    events: list[FunnelEvent], start: datetime, end: datetime, steps: tuple[str, ...] = STEPS
+) -> dict:
     selected = sorted(
-        (event for event in events if start <= event.timestamp < end),
+        (event for event in events if start <= event.timestamp < end and event.name in steps),
         key=lambda event: (event.timestamp, event.event_id),
     )
-    activity: dict[str, set[str]] = {name: set() for name in STEPS}
+    activity: dict[str, set[str]] = {name: set() for name in steps}
     by_person: dict[str, list[str]] = defaultdict(list)
     for event in selected:
         activity[event.name].add(event.person_id)
         by_person[event.person_id].append(event.name)
 
-    reached = [0] * len(STEPS)
+    reached = [0] * len(steps)
     for names in by_person.values():
         next_step = 0
         for name in names:
-            if name == STEPS[next_step]:
+            if name == steps[next_step]:
                 next_step += 1
-                if next_step == len(STEPS):
+                if next_step == len(steps):
                     break
         for index in range(next_step):
             reached[index] += 1
 
     return {
-        "activity_users": [len(activity[name]) for name in STEPS],
+        "activity_users": [len(activity[name]) for name in steps],
         "ordered_users": reached,
         "events_scanned": len(selected),
     }
@@ -174,21 +185,51 @@ def render(report: dict) -> str:
             f"近7日最大流失：{STEP_LABELS[largest_index]}→{STEP_LABELS[largest_index + 1]}，"
             f"减少 {largest_loss} 人，阶段转化率 {rate(ordered[largest_index + 1], ordered[largest_index])}。"
         )
-    return "\n".join(
-        [
-            f"PostHog 漏斗日报｜{report['date']}（北京时间，生产域名）",
-            f"阶段：{' → '.join(STEP_LABELS)}",
-            f"昨日独立人数：{path(day['activity_users'])}",
-            f"昨日同用户有序：{path(day['ordered_users'])}",
-            f"近7日同用户有序：{path(ordered)}；总转化 {rate(ordered[-1], ordered[0])}",
-            f"近7日阶段转化：{step_rates}",
-            f"前7日同用户有序：{path(previous['ordered_users'])}",
-            f"较前7日人数变化：UV {ordered[0] - previous['ordered_users'][0]:+d}，注册 {ordered[1] - previous['ordered_users'][1]:+d}，试用 {ordered[2] - previous['ordered_users'][2]:+d}，价格页 {ordered[3] - previous['ordered_users'][3]:+d}，购买点击 {ordered[4] - previous['ordered_users'][4]:+d}",
-            f"近7日独立人数：{path(week['activity_users'])}",
-            observation,
-            "口径：同窗口内按 person_id 和事件时间排序；试用受理=生成任务提交成功（未区分赠送额度）；购买点击仅表示意愿，当前付款仍为 coming_soon；未标记的线上测试流量也会计入。",
-        ]
-    )
+    lines = [
+        f"PostHog 漏斗日报｜{report['date']}（北京时间，生产域名）",
+        f"阶段：{' → '.join(STEP_LABELS)}",
+        f"昨日独立人数：{path(day['activity_users'])}",
+        f"昨日同用户有序：{path(day['ordered_users'])}",
+        f"近7日同用户有序：{path(ordered)}；总转化 {rate(ordered[-1], ordered[0])}",
+        f"近7日阶段转化：{step_rates}",
+        f"前7日同用户有序：{path(previous['ordered_users'])}",
+        f"较前7日人数变化：UV {ordered[0] - previous['ordered_users'][0]:+d}，注册 {ordered[1] - previous['ordered_users'][1]:+d}，试用 {ordered[2] - previous['ordered_users'][2]:+d}，价格页 {ordered[3] - previous['ordered_users'][3]:+d}，购买点击 {ordered[4] - previous['ordered_users'][4]:+d}",
+        f"近7日独立人数：{path(week['activity_users'])}",
+        observation,
+        "口径：同窗口内按 person_id 和事件时间排序；试用受理=生成任务提交成功（未区分赠送额度）；购买点击仅表示意愿，当前付款仍为 coming_soon；未标记的线上测试流量也会计入。",
+    ]
+    if date.fromisoformat(report["date"]) >= SIGNUP_TRACKING_LAUNCH_DAY:
+        signup = report["signup_funnel"]
+        signup_day = signup["day"]
+        signup_week = signup["last_7_days"]
+        signup_previous = signup["previous_7_days"]
+        signup_ordered = signup_week["ordered_users"]
+        signup_rates = "，".join(
+            f"{SIGNUP_LABELS[i + 1]}/{SIGNUP_LABELS[i]} {rate(signup_ordered[i + 1], signup_ordered[i])}"
+            for i in range(len(SIGNUP_STEPS) - 1)
+        )
+        lines.extend((
+            "注册漏斗阶段：" + " → ".join(SIGNUP_LABELS),
+            f"昨日注册独立人数：{path(signup_day['activity_users'])}",
+            f"昨日注册同用户有序：{path(signup_day['ordered_users'])}；总转化 {rate(signup_day['ordered_users'][-1], signup_day['ordered_users'][0])}",
+            f"近7日注册同用户有序：{path(signup_ordered)}；总转化 {rate(signup_ordered[-1], signup_ordered[0])}",
+            f"近7日注册阶段转化：{signup_rates}",
+        ))
+        if date.fromisoformat(report["date"]) - timedelta(days=13) > SIGNUP_TRACKING_LAUNCH_DAY:
+            lines.append(f"前7日注册同用户有序：{path(signup_previous['ordered_users'])}")
+            lines.append(
+                "较前7日注册人数变化："
+                + "，".join(
+                    f"{label} {current - prior:+d}"
+                    for label, current, prior in zip(
+                        SIGNUP_LABELS, signup_ordered, signup_previous["ordered_users"]
+                    )
+                )
+            )
+        else:
+            lines.append("注册漏斗前7日对比：埋点于 2026-12-07 上线，上线日仅覆盖部分时段；基线不完整，暂不比较。")
+        lines.append("注册漏斗口径：仅统计生产域名；同一 person_id 必须在统计窗口内依次完成各阶段。验证码请求成功不代表邮件送达，提交验证码不代表验证成功。")
+    return "\n".join(lines)
 
 
 def main() -> int:
@@ -219,6 +260,13 @@ def main() -> int:
         "day": summarize(events, day_start, end),
         "last_7_days": summarize(events, week_start, end),
         "previous_7_days": summarize(events, previous_start, week_start),
+        "signup_funnel": {
+            "stages": list(SIGNUP_LABELS),
+            "event_names": list(SIGNUP_STEPS),
+            "day": summarize(events, day_start, end, SIGNUP_STEPS),
+            "last_7_days": summarize(events, week_start, end, SIGNUP_STEPS),
+            "previous_7_days": summarize(events, previous_start, week_start, SIGNUP_STEPS),
+        },
     }
     output = args.output or Path(f"/tmp/codex/freeaippt-posthog-{report_date.isoformat()}.json")
     output.parent.mkdir(parents=True, exist_ok=True)
