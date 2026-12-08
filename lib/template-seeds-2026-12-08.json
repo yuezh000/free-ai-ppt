@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "headache-assessment-neurology-case",
+    "name": "Free Headache Assessment Neurology Clinical Case PowerPoint Template",
+    "shortName": "Headache Neurology Case Review",
+    "category": "Clinical Case",
+    "categorySlug": "medical",
+    "description": "Download an editable neurology case review for presenting a hypothetical headache assessment, observation record, uncertainty and follow-up plan.",
+    "longDescription": "This free eight-slide neurology case PowerPoint template organizes a hypothetical, de-identified headache review around the referral question, context, observations, illustrative evidence, review method, follow-up ownership, limitations and discussion. Its original branching-record design keeps each observation and decision distinct. The deck does not provide a diagnosis or treatment recommendation. Replace every example with verified case information and qualified clinical judgment before use.",
+    "accent": "6956A6",
+    "dark": "20243A",
+    "soft": "F2F0F7",
+    "tags": ["Neurology Case", "Headache Review", "Clinical Handoff", "Editable PowerPoint"],
+    "bestFor": ["Neurology case conferences", "De-identified case teaching", "Clinical handoff reviews", "Assessment documentation"],
+    "slides": [
+      {"eyebrow":"Case conference","title":"Follow the evidence before the label","body":"A hypothetical, de-identified headache assessment for team discussion.","label":"Review question","detail":"Which observations need confirmation before the next decision?"},
+      {"eyebrow":"Referral question","title":"Define what the review must answer","body":"Record the reason for referral, the patient's stated concern and the decision due at this visit.","label":"Context to verify","detail":"Referral wording, prior notes and the person responsible for follow-up."},
+      {"eyebrow":"History","title":"Separate the timeline from interpretation","body":"Build a dated account of symptom changes and document what is still unknown.","label":"Observation map","detail":"Onset, pattern, associated features and context remain separate fields."},
+      {"eyebrow":"Evidence","title":"Make every observation traceable","body":"Use an illustrative record to show how a real case review should cite its source.","label":"Illustrative only","detail":"3* review entries; 2* unresolved questions. Replace with verified notes."},
+      {"eyebrow":"Assessment method","title":"Review findings in a named sequence","body":"Use the local clinical protocol to reconcile the history, examination and any available records.","label":"Decision trail","detail":"Document which clinician reviewed each item and what needs escalation."},
+      {"eyebrow":"Follow-up plan","title":"Make the handoff explicit","body":"Assign the next review, the communication route and the record that will close the loop.","label":"Ownership","detail":"Name a responsible team and confirm the patient's agreed next contact."},
+      {"eyebrow":"Limitations","title":"Keep missing information visible","body":"Do not infer a diagnosis from a partial timeline or an illustrative presentation.","label":"Open items","detail":"Confirm original records, examination details and locally required checks."},
+      {"eyebrow":"Discussion","title":"Close with a defensible next question","body":"Invite the team to review the evidence gaps and agree who will verify them.","label":"Team action","detail":"Record the decision owner, the follow-up route and outstanding evidence."}
+    ]
+  },
+  {
+    "slug": "factory-changeover-engineering-portfolio",
+    "name": "Free Factory Changeover Engineering Portfolio PowerPoint Template",
+    "shortName": "Factory Changeover Portfolio",
+    "category": "Creative Portfolio",
+    "categorySlug": "portfolio",
+    "description": "Download an editable industrial engineering portfolio for showing a hypothetical factory changeover study, process evidence and implementation handoff.",
+    "longDescription": "This free eight-slide industrial engineering portfolio PowerPoint template shows how to present a hypothetical factory changeover improvement project. It moves from the brief and baseline to a process map, illustrative evidence, test method, rollout gates, constraints and a concise portfolio close. An original workshop-card visual system uses editable native shapes, clear labels and warm contrast to keep the engineer's reasoning visible. Replace all sample observations and figures with verified project records before sharing.",
+    "accent": "C45132",
+    "dark": "27332D",
+    "soft": "F5F0E6",
+    "tags": ["Industrial Engineering", "Process Portfolio", "Factory Changeover", "Editable PowerPoint"],
+    "bestFor": ["Industrial engineering portfolios", "Manufacturing process reviews", "Job interviews", "Continuous improvement case studies"],
+    "slides": [
+      {"eyebrow":"Selected work","title":"A clearer path through changeover","body":"A hypothetical factory process study, from observation to a testable handoff.","label":"Portfolio lens","detail":"Show the decisions behind the work, not only the final result."},
+      {"eyebrow":"Project brief","title":"Define the changeover boundary","body":"State the station, the people involved and the point at which a run is ready to restart.","label":"Scope","detail":"Map only the work the project team can observe and influence."},
+      {"eyebrow":"Current flow","title":"Trace the handoffs across a shift","body":"Follow preparation, equipment setup, first-piece review and release as separate steps.","label":"Process view","detail":"Show who receives each handoff and which record confirms completion."},
+      {"eyebrow":"Evidence","title":"Record the baseline before proposing a fix","body":"Use illustrative observations to show what a real time study would collect.","label":"Illustrative only","detail":"4* observed runs; 2* handoff delays. Replace with verified study data."},
+      {"eyebrow":"Working method","title":"Test one change at a time","body":"Compare the current flow with a documented trial, keeping scope and measurement consistent.","label":"Review method","detail":"Log the trial condition, observer, exceptions and agreed acceptance check."},
+      {"eyebrow":"Rollout","title":"Turn a useful trial into repeatable work","body":"Sequence operator review, standard work approval and the next shift handoff.","label":"Release gates","detail":"Do not call the trial complete until the owner accepts the updated process."},
+      {"eyebrow":"Constraints","title":"Show what the study cannot prove","body":"Make variation, missing observations and safety approvals visible beside the result.","label":"Limitations","detail":"A small illustrative sample does not establish a production-wide improvement."},
+      {"eyebrow":"Portfolio close","title":"Show the next question worth testing","body":"Summarize the problem framing, method, evidence standard and owner handoff.","label":"Conversation","detail":"Discuss how this approach could be adapted to a verified site brief."}
+    ]
+  }
+]

@@ -2049,6 +2049,37 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261208Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "headache-assessment-neurology-case": ["免费头痛评估神经科临床病例 PowerPoint 模板", "头痛评估神经科病例"],
+    "factory-changeover-engineering-portfolio": ["免费工厂换线工业工程作品集 PowerPoint 模板", "工厂换线工程作品集"],
+  },
+  "zh-TW": {
+    "headache-assessment-neurology-case": ["免費頭痛評估神經科臨床病例 PowerPoint 範本", "頭痛評估神經科病例"],
+    "factory-changeover-engineering-portfolio": ["免費工廠換線工業工程作品集 PowerPoint 範本", "工廠換線工程作品集"],
+  },
+  ja: {
+    "headache-assessment-neurology-case": ["無料の頭痛評価・神経科症例 PowerPoint テンプレート", "頭痛評価の神経科症例"],
+    "factory-changeover-engineering-portfolio": ["無料の工場段取り替え工業工学ポートフォリオ · PowerPoint", "工場段取り替えポートフォリオ"],
+  },
+  ko: {
+    "headache-assessment-neurology-case": ["무료 두통 평가 신경과 임상 사례 PowerPoint 템플릿", "두통 평가 신경과 사례"],
+    "factory-changeover-engineering-portfolio": ["무료 공장 교체 작업 산업공학 포트폴리오 PowerPoint 템플릿", "공장 교체 작업 포트폴리오"],
+  },
+  fr: {
+    "headache-assessment-neurology-case": ["Modèle PowerPoint gratuit de cas neurologique sur l’évaluation des céphalées", "Cas neurologique sur les céphalées"],
+    "factory-changeover-engineering-portfolio": ["Portfolio gratuit d’ingénierie industrielle sur un changement de série · PowerPoint", "Portfolio de changement de série"],
+  },
+  es: {
+    "headache-assessment-neurology-case": ["Plantilla PowerPoint gratis de caso neurológico para evaluar cefaleas", "Caso neurológico de cefaleas"],
+    "factory-changeover-engineering-portfolio": ["Portafolio gratis de ingeniería industrial sobre cambios de línea · PowerPoint", "Portafolio de cambios de línea"],
+  },
+  ru: {
+    "headache-assessment-neurology-case": ["Бесплатный шаблон неврологического случая с оценкой головной боли · PowerPoint", "Неврологический случай: головная боль"],
+    "factory-changeover-engineering-portfolio": ["Бесплатное портфолио инженера по переналадке производства · PowerPoint", "Портфолио переналадки производства"],
+  },
+};
+
 const localized20261207Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "podcast-platform-curation-startup-pitch": ["免费播客平台内容策展创业路演 PowerPoint 模板", "播客平台内容策展路演"],
@@ -2081,7 +2112,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
