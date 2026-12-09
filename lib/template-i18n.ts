@@ -2049,6 +2049,16 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261209Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": { "archive-metadata-ai-review-brief": ["免费馆藏元数据 AI 审核 PowerPoint 模板", "馆藏元数据 AI 审核"] },
+  "zh-TW": { "archive-metadata-ai-review-brief": ["免費館藏中繼資料 AI 審核 PowerPoint 範本", "館藏中繼資料 AI 審核"] },
+  ja: { "archive-metadata-ai-review-brief": ["無料のアーカイブメタデータ AI レビュー · PowerPoint", "アーカイブメタデータ AI レビュー"] },
+  ko: { "archive-metadata-ai-review-brief": ["무료 아카이브 메타데이터 AI 검토 PowerPoint 템플릿", "아카이브 메타데이터 AI 검토"] },
+  fr: { "archive-metadata-ai-review-brief": ["Modèle PowerPoint gratuit pour l’examen IA des métadonnées d’archives", "Examen IA des métadonnées d’archives"] },
+  es: { "archive-metadata-ai-review-brief": ["Plantilla PowerPoint gratis de revisión de metadatos de archivo con IA", "Revisión de metadatos de archivo con IA"] },
+  ru: { "archive-metadata-ai-review-brief": ["Бесплатный шаблон PowerPoint для проверки архивных метаданных с ИИ", "Проверка архивных метаданных с ИИ"] },
+};
+
 const localized20261208Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "headache-assessment-neurology-case": ["免费头痛评估神经科临床病例 PowerPoint 模板", "头痛评估神经科病例"],
@@ -2112,7 +2122,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 

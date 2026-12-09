@@ -39,7 +39,7 @@ test("December 7 resource URLs appear in the complete sitemap", async ({ request
   const response = await request.get("/sitemap.xml");
   expect(response.ok()).toBeTruthy();
   const sitemap = await response.text();
-  expect((sitemap.match(/<loc>/g) ?? [])).toHaveLength(1761);
+  expect((sitemap.match(/<loc>/g) ?? [])).toHaveLength(1769);
   for (const { slug, categorySlug } of decks) {
     for (const prefix of ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"]) {
       expect(sitemap).toContain(`<loc>https://freeaippt.space${prefix}/templates/${slug}</loc>`);

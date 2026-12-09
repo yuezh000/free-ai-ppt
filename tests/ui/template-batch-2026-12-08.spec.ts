@@ -44,7 +44,7 @@ test("December 8 category and detail routes are present in all sitemap locales",
   const response = await request.get("/sitemap.xml");
   expect(response.status()).toBe(200);
   const urls = new Set([...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((entry) => entry[1]));
-  expect(urls.size).toBe(1761);
+  expect(urls.size).toBe(1769);
   for (const { slug, categorySlug } of decks) {
     for (const prefix of ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"]) {
       expect(urls.has(`https://freeaippt.space${prefix}/templates/${slug}`)).toBeTruthy();

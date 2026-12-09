@@ -1,5 +1,5 @@
 export const expectedCategoryCounts: Record<string, number> = {
-  "artificial-intelligence": 15,
+  "artificial-intelligence": 16,
   "business-plan": 18,
   "company-profile": 16,
   education: 19,

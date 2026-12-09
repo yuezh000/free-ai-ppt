@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "archive-metadata-ai-review-brief",
+    "name": "Free Archive Metadata AI Review PowerPoint Template",
+    "shortName": "Archive Metadata AI Review",
+    "category": "AI & Technology",
+    "categorySlug": "artificial-intelligence",
+    "description": "Download an editable AI review deck for a hypothetical archive metadata workflow, with evidence checks, human approval and a controlled pilot plan.",
+    "longDescription": "This free eight-slide archive metadata AI review PowerPoint template helps teams discuss a hypothetical assisted cataloging workflow. It separates the record problem, proposed review path, illustrative evaluation, human decision method, pilot gates, limitations and next approval. An original warm-paper audit ledger uses editable PowerPoint text, lines and shapes. It contains no real institutional results or claims about model performance. Replace every placeholder with verified local evidence before presenting.",
+    "accent": "AD593A",
+    "dark": "233D3A",
+    "soft": "F5F0E5",
+    "tags": ["AI review", "Archive metadata", "Human oversight", "Editable PowerPoint"],
+    "bestFor": ["Archive digitization teams", "AI governance workshops", "Library metadata reviews", "Human-in-the-loop pilot proposals"],
+    "slides": [
+      {"eyebrow":"AI & TECHNOLOGY · REVIEW BRIEF","title":"Make every catalog suggestion reviewable","body":"A hypothetical workflow for assisted archive metadata, with evidence and human approval at each handoff.","label":"Decision to frame","detail":"Which fields can a reviewer verify from an original record?"},
+      {"eyebrow":"01 · CONTEXT","title":"A record gap is a review problem","body":"Describe the fields that need attention and the source material a cataloger can actually inspect.","label":"Boundary","detail":"Keep original records, proposed fields and final approvals separate."},
+      {"eyebrow":"02 · WORKFLOW","title":"Trace a suggestion to its source","body":"A model can propose a field, but a person needs the source span and a clear decision route.","label":"Review chain","detail":"Source → suggestion → evidence check → accept, edit or reject."},
+      {"eyebrow":"03 · EVIDENCE","title":"Measure the work reviewers really do","body":"Illustrative sample figures show the kind of pilot log to collect, not a performance claim.","label":"Illustrative only","detail":"12* sample records · 3* proposed fields per record · 2* review passes."},
+      {"eyebrow":"04 · METHOD","title":"Test with disagreement visible","body":"Compare proposed metadata with reviewer decisions, recording corrections and unresolved cases.","label":"Review protocol","detail":"Log source, field, rationale, reviewer and final disposition."},
+      {"eyebrow":"05 · PILOT PLAN","title":"Expand only after a signed review","body":"Begin with a bounded record set, inspect exceptions and agree on a release decision with owners.","label":"Gates","detail":"Prepare records → review suggestions → audit exceptions → decide."},
+      {"eyebrow":"06 · LIMITS","title":"Keep uncertain fields out of the catalog","body":"Missing scans, ambiguous names and restricted records need separate handling before publication.","label":"Stop rule","detail":"Route unsupported suggestions to a specialist; do not auto-publish."},
+      {"eyebrow":"07 · NEXT DECISION","title":"Approve a test, not an outcome","body":"Ask the archive lead to confirm the record set, review owners, evidence standard and stop criteria.","label":"Action","detail":"Agree the pilot brief and the date for an evidence review."}
+    ]
+  }
+]
