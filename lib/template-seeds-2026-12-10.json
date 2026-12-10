@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "food-web-field-notes-lesson",
+    "name": "Free Food Web Field Notes Lesson PowerPoint Template",
+    "shortName": "Food Web Field Notes",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "description": "Download an editable food web lesson template with observation prompts, a classroom evidence board, a simple model, and a reflection activity.",
+    "longDescription": "This free eight-slide food web lesson PowerPoint template gives teachers an editable structure for an observation-led ecology class. Students start with a question, sort possible roles, build a local model, examine illustrative sample notes, test a change, and explain the limits of their evidence. The original field-note design uses native PowerPoint shapes and text in charcoal, mist blue, and citrus. It contains no copied illustrations or species claims. Replace every sample observation with a verified local example before teaching.",
+    "accent": "C4E64A",
+    "dark": "253139",
+    "soft": "EAF3EE",
+    "tags": ["Food web", "Ecology lesson", "Field notes", "Editable PowerPoint"],
+    "bestFor": ["Elementary ecology lessons", "Observation-led science activities", "Food web model discussions", "Teacher-led evidence reviews"],
+    "slides": [
+      {"eyebrow":"ECOLOGY · FIELD NOTES","title":"Who depends on whom in a habitat?","body":"An observation-led lesson for building and questioning a food web model.","label":"Lesson question","detail":"What evidence belongs beside each connection?"},
+      {"eyebrow":"01 · STARTING QUESTION","title":"Begin with what we can observe","body":"Choose a familiar habitat and list living things students can identify from reliable local sources.","label":"Observe","detail":"Separate a seen organism from a guessed relationship."},
+      {"eyebrow":"02 · CORE IDEA","title":"Give every connection a reason","body":"Use producer and consumer as working roles. Explain each arrow with a source or observation.","label":"Model rule","detail":"A line is a claim that needs supporting evidence."},
+      {"eyebrow":"03 · EVIDENCE BOARD","title":"Sample notes are prompts, not findings","body":"Use the example cards to ask what was recorded, what remains uncertain, and what to check next.","label":"ILLUSTRATIVE SAMPLE","detail":"6* observation cards · 3* possible links · 2* open questions"},
+      {"eyebrow":"04 · METHOD","title":"Build, annotate, then challenge","body":"Place organism names first. Draw a proposed relationship only after naming the evidence behind it.","label":"Classroom routine","detail":"Name → connect → cite → question."},
+      {"eyebrow":"05 · ACTIVITY PLAN","title":"Test one change in the model","body":"Ask what might change if one organism is absent, then mark the prediction as unverified.","label":"Activity sequence","detail":"Observe → model → predict → review."},
+      {"eyebrow":"06 · LIMITS","title":"A classroom model stays provisional","body":"Missing observations and seasonal change can leave important relationships unresolved.","label":"Evidence boundary","detail":"Mark unsupported connections as questions, not facts."},
+      {"eyebrow":"07 · REFLECTION","title":"Explain one link and one uncertainty","body":"Invite each learner to present a supported connection, a remaining question, and a next observation.","label":"Exit prompt","detail":"What would help us improve this model?"}
+    ]
+  }
+]

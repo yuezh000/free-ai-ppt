@@ -44,8 +44,8 @@ test("December 9 detail and category are indexed in every language", async ({ re
   const response = await request.get("/sitemap.xml");
   expect(response.status()).toBe(200);
   const entries = [...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
-  expect(entries.length).toBe(1769);
-  expect(new Set(entries).size).toBe(1769);
+  expect(entries.length).toBe(1777);
+  expect(new Set(entries).size).toBe(1777);
   for (const { slug, categorySlug } of decks) {
     for (const prefix of origins) {
       expect(entries).toContain(`https://freeaippt.space${prefix}/templates/${slug}`);

@@ -2049,6 +2049,16 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261210Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": { "food-web-field-notes-lesson": ["免费食物网野外观察课 PowerPoint 模板", "食物网观察课"] },
+  "zh-TW": { "food-web-field-notes-lesson": ["免費食物網野外觀察課 PowerPoint 範本", "食物網觀察課"] },
+  ja: { "food-web-field-notes-lesson": ["無料の食物網フィールドノート授業 PowerPoint テンプレート", "食物網フィールドノート"] },
+  ko: { "food-web-field-notes-lesson": ["무료 먹이그물 현장 관찰 수업 PowerPoint 템플릿", "먹이그물 관찰 수업"] },
+  fr: { "food-web-field-notes-lesson": ["Modèle PowerPoint gratuit de leçon sur le réseau alimentaire", "Leçon sur le réseau alimentaire"] },
+  es: { "food-web-field-notes-lesson": ["Plantilla PowerPoint gratis de lección sobre redes tróficas", "Lección sobre redes tróficas"] },
+  ru: { "food-web-field-notes-lesson": ["Бесплатный шаблон PowerPoint для урока о пищевых сетях", "Урок о пищевых сетях"] },
+};
+
 const localized20261209Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": { "archive-metadata-ai-review-brief": ["免费馆藏元数据 AI 审核 PowerPoint 模板", "馆藏元数据 AI 审核"] },
   "zh-TW": { "archive-metadata-ai-review-brief": ["免費館藏中繼資料 AI 審核 PowerPoint 範本", "館藏中繼資料 AI 審核"] },
@@ -2122,7 +2132,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
