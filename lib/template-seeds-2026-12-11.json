@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "weather-map-evidence-lesson",
+    "name": "Free Weather Map Evidence Lesson PowerPoint Template",
+    "shortName": "Weather Map Evidence Lesson",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "description": "Teach learners to read a simple weather map with an editable eight-slide lesson on observations, map keys, evidence, uncertainty, and explanation.",
+    "longDescription": "This free weather map evidence lesson PowerPoint template gives teachers an original eight-slide inquiry sequence. Learners distinguish a map symbol from an observation, compare illustrative station cards, explain a pattern, identify missing evidence, and propose a next check. The editable native-shape visual system uses a midnight observation board, cool blue data bands, and apricot markers. It includes no real forecast, measured weather data, or borrowed map artwork. Replace all illustrative values with verified classroom observations before use.",
+    "accent": "F4A36C",
+    "dark": "142B3D",
+    "soft": "E9F4F7",
+    "tags": ["Weather map lesson", "Earth science", "Map reading", "Editable PowerPoint"],
+    "bestFor": ["Middle-school Earth science", "Map-reading practice", "Evidence-based classroom discussion", "Teacher-led weather investigations"],
+    "slides": [
+      {"eyebrow":"EARTH SCIENCE · MAP LAB","title":"What can a weather map actually tell us?","body":"An inquiry lesson about symbols, observations, and careful explanations.","label":"LESSON QUESTION","detail":"Which claim is supported by the map?"},
+      {"eyebrow":"01 · STARTING QUESTION","title":"A symbol is a clue, not a conclusion","body":"Ask learners what they notice on a fictional map before interpreting what the marks might mean.","label":"NOTICE FIRST","detail":"Record the mark, its location, and the legend entry."},
+      {"eyebrow":"02 · CORE IDEA","title":"Read the key before reading the pattern","body":"A map key tells us what a mark represents. It does not tell us why a pattern occurred.","label":"MAP READING ROUTINE","detail":"Locate → decode → compare → qualify."},
+      {"eyebrow":"03 · EVIDENCE","title":"Compare stations on the same scale","body":"Use the fictional station cards to practice describing a difference without claiming a forecast.","label":"ILLUSTRATIVE SAMPLE","detail":"Station A: 18°C*  ·  Station B: 22°C*"},
+      {"eyebrow":"04 · METHOD","title":"Build a claim from two visible observations","body":"Pair each claim with the map marks that support it and state what the map cannot show.","label":"CLAIM CHECK","detail":"Observation → comparison → cautious statement."},
+      {"eyebrow":"05 · ACTIVITY PLAN","title":"Annotate, compare, then explain","body":"Work in pairs to mark two locations, read the legend, and write one evidence-linked sentence.","label":"CLASSROOM FLOW","detail":"Mark → read → compare → discuss."},
+      {"eyebrow":"06 · LIMITS","title":"A single snapshot leaves open questions","body":"The fictional map lacks a time series and instrument details. Learners should name those gaps.","label":"EVIDENCE BOUNDARY","detail":"No trend or cause can be inferred from this sample."},
+      {"eyebrow":"07 · EXIT PROMPT","title":"Explain what the map shows—and what it does not","body":"Invite one supported comparison, one uncertainty, and one observation that would help next.","label":"TAKEAWAY","detail":"Make the evidence visible before making a claim."}
+    ]
+  }
+]

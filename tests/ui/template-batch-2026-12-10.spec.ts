@@ -41,8 +41,8 @@ test("December 10 detail and category appear in every sitemap locale", async ({ 
   const response = await request.get("/sitemap.xml");
   expect(response.status()).toBe(200);
   const entries = [...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
-  expect(entries.length).toBe(1777);
-  expect(new Set(entries).size).toBe(1777);
+  expect(entries.length).toBe(1785);
+  expect(new Set(entries).size).toBe(1785);
   for (const prefix of locales) {
     expect(entries).toContain(`https://freeaippt.space${prefix}/templates/${slug}`);
     expect(entries).toContain(`https://freeaippt.space${prefix}/templates/${categorySlug}`);

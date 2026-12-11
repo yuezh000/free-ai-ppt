@@ -2049,6 +2049,16 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261211Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": { "weather-map-evidence-lesson": ["免费天气图证据分析课 PowerPoint 模板", "天气图证据分析课"] },
+  "zh-TW": { "weather-map-evidence-lesson": ["免費天氣圖證據分析課 PowerPoint 範本", "天氣圖證據分析課"] },
+  ja: { "weather-map-evidence-lesson": ["無料の天気図と証拠分析授業 PowerPoint テンプレート", "天気図と証拠分析"] },
+  ko: { "weather-map-evidence-lesson": ["무료 기상 지도 증거 분석 수업 PowerPoint 템플릿", "기상 지도 증거 분석"] },
+  fr: { "weather-map-evidence-lesson": ["Modèle PowerPoint gratuit de leçon sur les cartes météo", "Leçon sur les cartes météo"] },
+  es: { "weather-map-evidence-lesson": ["Plantilla PowerPoint gratis de lección sobre mapas del tiempo", "Lección sobre mapas del tiempo"] },
+  ru: { "weather-map-evidence-lesson": ["Бесплатный шаблон PowerPoint для урока по погодным картам", "Урок по погодным картам"] },
+};
+
 const localized20261210Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": { "food-web-field-notes-lesson": ["免费食物网野外观察课 PowerPoint 模板", "食物网观察课"] },
   "zh-TW": { "food-web-field-notes-lesson": ["免費食物網野外觀察課 PowerPoint 範本", "食物網觀察課"] },
@@ -2132,7 +2142,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
