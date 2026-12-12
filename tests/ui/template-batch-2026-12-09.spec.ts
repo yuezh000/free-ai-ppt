@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import decks from "../../lib/template-seeds-2026-12-09.json";
-import { expectedCategoryCounts } from "./template-category-counts";
+import { expectedCategoryCounts, expectedInventory } from "./template-category-counts";
 
 const origins = ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"];
 
@@ -44,8 +44,8 @@ test("December 9 detail and category are indexed in every language", async ({ re
   const response = await request.get("/sitemap.xml");
   expect(response.status()).toBe(200);
   const entries = [...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
-  expect(entries.length).toBe(1785);
-  expect(new Set(entries).size).toBe(1785);
+  expect(entries.length).toBe(expectedInventory.sitemapUrls);
+  expect(new Set(entries).size).toBe(expectedInventory.sitemapUrls);
   for (const { slug, categorySlug } of decks) {
     for (const prefix of origins) {
       expect(entries).toContain(`https://freeaippt.space${prefix}/templates/${slug}`);

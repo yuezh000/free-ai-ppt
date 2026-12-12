@@ -20,10 +20,12 @@ async function htmlFiles(directory) {
 
 for (const locale of locales) {
   const localeRoot = path.join(outputRoot, locale);
-  for (const file of await htmlFiles(localeRoot)) {
+  const homepage = path.join(outputRoot, `${locale}.html`);
+  for (const file of [homepage, ...await htmlFiles(localeRoot)]) {
     const source = await readFile(file, "utf8");
-    englishVariants.add(path.relative(localeRoot, file));
-    const relative = path.relative(localeRoot, file).replaceAll(path.sep, "/").replace(/(?:\/index)?\.html$/, "");
+    const counterpart = file === homepage ? "index.html" : path.relative(localeRoot, file);
+    englishVariants.add(counterpart);
+    const relative = file === homepage ? "" : counterpart.replaceAll(path.sep, "/").replace(/(?:\/index)?\.html$/, "");
     const route = relative ? `/${locale}/${relative}` : `/${locale}/`;
     const required = [
       `<html lang="${locale}"`,

@@ -2049,6 +2049,107 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261212Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "ice-cream-cart-business-plan": ["免费冰淇淋推车商业计划 PowerPoint 模板", "冰淇淋推车商业计划"],
+    "rail-connection-startup-pitch": ["免费铁路换乘提醒创业路演 PowerPoint 模板", "铁路换乘提醒创业路演"],
+    "sash-window-restoration-company-profile": ["免费提拉窗修复公司介绍 PowerPoint 模板", "提拉窗修复公司介绍"],
+    "stargazing-tour-marketing-plan": ["免费观星之旅营销计划 PowerPoint 模板", "观星之旅营销计划"],
+    "recess-play-kit-project-proposal": ["免费课间游戏器材借用项目提案 PowerPoint 模板", "课间游戏器材借用项目提案"],
+    "discount-leakage-sales-report": ["免费销售折扣流失分析报告 PowerPoint 模板", "销售折扣流失分析报告"],
+    "poetry-line-break-lesson": ["免费诗歌分行课 PowerPoint 模板", "诗歌分行课"],
+    "pottery-rim-archaeology-thesis-defense": ["免费陶器口沿考古论文答辩 PowerPoint 模板", "陶器口沿考古论文答辩"],
+    "pediatric-visit-communication-case": ["免费儿科就诊沟通病例讨论 PowerPoint 模板", "儿科就诊沟通病例讨论"],
+    "printed-organizer-fit-technology-brief": ["免费3D 打印适配测试 PowerPoint 模板", "3D 打印适配测试"],
+    "stage-makeup-continuity-portfolio": ["免费舞台妆容连戏作品集 PowerPoint 模板", "舞台妆容连戏作品集"],
+    "offline-sync-product-roadmap": ["免费离线同步产品路线图 PowerPoint 模板", "离线同步产品路线图"],
+  },
+  "zh-TW": {
+    "ice-cream-cart-business-plan": ["免費冰淇淋推車商業計畫 PowerPoint 範本", "冰淇淋推車商業計畫"],
+    "rail-connection-startup-pitch": ["免費鐵路轉乘提醒新創簡報 PowerPoint 範本", "鐵路轉乘提醒新創簡報"],
+    "sash-window-restoration-company-profile": ["免費上下推窗修復公司簡介 PowerPoint 範本", "上下推窗修復公司簡介"],
+    "stargazing-tour-marketing-plan": ["免費觀星之旅行銷計畫 PowerPoint 範本", "觀星之旅行銷計畫"],
+    "recess-play-kit-project-proposal": ["免費下課遊戲器材借用專案提案 PowerPoint 範本", "下課遊戲器材借用專案提案"],
+    "discount-leakage-sales-report": ["免費銷售折扣流失分析報告 PowerPoint 範本", "銷售折扣流失分析報告"],
+    "poetry-line-break-lesson": ["免費詩歌分行課程 PowerPoint 範本", "詩歌分行課程"],
+    "pottery-rim-archaeology-thesis-defense": ["免費陶器口緣考古論文口試 PowerPoint 範本", "陶器口緣考古論文口試"],
+    "pediatric-visit-communication-case": ["免費兒科看診溝通病例討論 PowerPoint 範本", "兒科看診溝通病例討論"],
+    "printed-organizer-fit-technology-brief": ["免費3D 列印適配測試 PowerPoint 範本", "3D 列印適配測試"],
+    "stage-makeup-continuity-portfolio": ["免費舞台妝容連戲作品集 PowerPoint 範本", "舞台妝容連戲作品集"],
+    "offline-sync-product-roadmap": ["免費離線同步產品藍圖 PowerPoint 範本", "離線同步產品藍圖"],
+  },
+  "ja": {
+    "ice-cream-cart-business-plan": ["無料のアイスクリーム移動販売の事業計画 PowerPoint テンプレート", "アイスクリーム移動販売の事業計画"],
+    "rail-connection-startup-pitch": ["無料の鉄道乗り換え通知サービスの投資家向けピッチ PowerPoint テンプレート", "鉄道乗り換え通知サービスの投資家向けピッチ"],
+    "sash-window-restoration-company-profile": ["無料の上げ下げ窓修復の会社紹介 PowerPoint テンプレート", "上げ下げ窓修復の会社紹介"],
+    "stargazing-tour-marketing-plan": ["無料の星空ツアーのマーケティング計画 PowerPoint テンプレート", "星空ツアーのマーケティング計画"],
+    "recess-play-kit-project-proposal": ["無料の休み時間の遊具貸出企画書 PowerPoint テンプレート", "休み時間の遊具貸出企画書"],
+    "discount-leakage-sales-report": ["無料の値引きによる売上損失の分析 PowerPoint テンプレート", "値引きによる売上損失の分析"],
+    "poetry-line-break-lesson": ["無料の詩の改行を学ぶ授業 PowerPoint テンプレート", "詩の改行を学ぶ授業"],
+    "pottery-rim-archaeology-thesis-defense": ["無料の土器口縁部の考古学論文審査 PowerPoint テンプレート", "土器口縁部の考古学論文審査"],
+    "pediatric-visit-communication-case": ["無料の小児科の対話を考える症例検討 PowerPoint テンプレート", "小児科の対話を考える症例検討"],
+    "printed-organizer-fit-technology-brief": ["無料の3Dプリントのはめ合い試験 PowerPoint テンプレート", "3Dプリントのはめ合い試験"],
+    "stage-makeup-continuity-portfolio": ["無料の舞台メイクの連続性を示す作品集 PowerPoint テンプレート", "舞台メイクの連続性を示す作品集"],
+    "offline-sync-product-roadmap": ["無料のオフライン同期の製品ロードマップ PowerPoint テンプレート", "オフライン同期の製品ロードマップ"],
+  },
+  "ko": {
+    "ice-cream-cart-business-plan": ["무료 아이스크림 카트 사업 계획 PowerPoint 템플릿", "아이스크림 카트 사업 계획"],
+    "rail-connection-startup-pitch": ["무료 열차 환승 알림 스타트업 피치 덱 PowerPoint 템플릿", "열차 환승 알림 스타트업 피치 덱"],
+    "sash-window-restoration-company-profile": ["무료 상하 미닫이창 복원 회사 소개 PowerPoint 템플릿", "상하 미닫이창 복원 회사 소개"],
+    "stargazing-tour-marketing-plan": ["무료 별 관측 투어 마케팅 계획 PowerPoint 템플릿", "별 관측 투어 마케팅 계획"],
+    "recess-play-kit-project-proposal": ["무료 쉬는 시간 놀이 도구 대여 제안서 PowerPoint 템플릿", "쉬는 시간 놀이 도구 대여 제안서"],
+    "discount-leakage-sales-report": ["무료 매출 할인 누수 분석 보고서 PowerPoint 템플릿", "매출 할인 누수 분석 보고서"],
+    "poetry-line-break-lesson": ["무료 시의 행갈이 수업 PowerPoint 템플릿", "시의 행갈이 수업"],
+    "pottery-rim-archaeology-thesis-defense": ["무료 토기 구연부 고고학 논문 심사 PowerPoint 템플릿", "토기 구연부 고고학 논문 심사"],
+    "pediatric-visit-communication-case": ["무료 소아 진료 의사소통 사례 PowerPoint 템플릿", "소아 진료 의사소통 사례"],
+    "printed-organizer-fit-technology-brief": ["무료 3D 프린팅 맞춤 시험 PowerPoint 템플릿", "3D 프린팅 맞춤 시험"],
+    "stage-makeup-continuity-portfolio": ["무료 무대 분장 연속성 포트폴리오 PowerPoint 템플릿", "무대 분장 연속성 포트폴리오"],
+    "offline-sync-product-roadmap": ["무료 오프라인 동기화 제품 로드맵 PowerPoint 템플릿", "오프라인 동기화 제품 로드맵"],
+  },
+  "fr": {
+    "ice-cream-cart-business-plan": ["Modèle PowerPoint gratuit · Plan d’affaires pour un chariot à glaces", "Plan d’affaires pour un chariot à glaces"],
+    "rail-connection-startup-pitch": ["Modèle PowerPoint gratuit · Pitch de startup sur les correspondances ferroviaires", "Pitch de startup sur les correspondances ferroviaires"],
+    "sash-window-restoration-company-profile": ["Modèle PowerPoint gratuit · Entreprise de restauration de fenêtres à guillotine", "Entreprise de restauration de fenêtres à guillotine"],
+    "stargazing-tour-marketing-plan": ["Modèle PowerPoint gratuit · Plan marketing pour des soirées astronomiques", "Plan marketing pour des soirées astronomiques"],
+    "recess-play-kit-project-proposal": ["Modèle PowerPoint gratuit · Projet de prêt de jeux de récréation", "Projet de prêt de jeux de récréation"],
+    "discount-leakage-sales-report": ["Modèle PowerPoint gratuit · Rapport sur les écarts de remise", "Rapport sur les écarts de remise"],
+    "poetry-line-break-lesson": ["Modèle PowerPoint gratuit · Leçon de poésie sur le passage à la ligne", "Leçon de poésie sur le passage à la ligne"],
+    "pottery-rim-archaeology-thesis-defense": ["Modèle PowerPoint gratuit · Soutenance d’archéologie sur les bords de poterie", "Soutenance d’archéologie sur les bords de poterie"],
+    "pediatric-visit-communication-case": ["Modèle PowerPoint gratuit · Cas de communication en pédiatrie", "Cas de communication en pédiatrie"],
+    "printed-organizer-fit-technology-brief": ["Modèle PowerPoint gratuit · Essai d’ajustement en impression 3D", "Essai d’ajustement en impression 3D"],
+    "stage-makeup-continuity-portfolio": ["Modèle PowerPoint gratuit · Portfolio de raccords de maquillage de scène", "Portfolio de raccords de maquillage de scène"],
+    "offline-sync-product-roadmap": ["Modèle PowerPoint gratuit · Feuille de route de la synchronisation hors ligne", "Feuille de route de la synchronisation hors ligne"],
+  },
+  "es": {
+    "ice-cream-cart-business-plan": ["Plantilla de PowerPoint gratis · Plan de negocio para un carrito de helados", "Plan de negocio para un carrito de helados"],
+    "rail-connection-startup-pitch": ["Plantilla de PowerPoint gratis · Pitch de una startup de conexiones ferroviarias", "Pitch de una startup de conexiones ferroviarias"],
+    "sash-window-restoration-company-profile": ["Plantilla de PowerPoint gratis · Empresa de restauración de ventanas de guillotina", "Empresa de restauración de ventanas de guillotina"],
+    "stargazing-tour-marketing-plan": ["Plantilla de PowerPoint gratis · Plan de marketing de rutas astronómicas", "Plan de marketing de rutas astronómicas"],
+    "recess-play-kit-project-proposal": ["Plantilla de PowerPoint gratis · Propuesta de préstamo de juegos para el recreo", "Propuesta de préstamo de juegos para el recreo"],
+    "discount-leakage-sales-report": ["Plantilla de PowerPoint gratis · Informe de desviaciones en descuentos de ventas", "Informe de desviaciones en descuentos de ventas"],
+    "poetry-line-break-lesson": ["Plantilla de PowerPoint gratis · Clase de poesía sobre el salto de verso", "Clase de poesía sobre el salto de verso"],
+    "pottery-rim-archaeology-thesis-defense": ["Plantilla de PowerPoint gratis · Defensa de tesis sobre bordes de cerámica arqueológica", "Defensa de tesis sobre bordes de cerámica arqueológica"],
+    "pediatric-visit-communication-case": ["Plantilla de PowerPoint gratis · Caso de comunicación en pediatría", "Caso de comunicación en pediatría"],
+    "printed-organizer-fit-technology-brief": ["Plantilla de PowerPoint gratis · Prueba de ajuste de impresión 3D", "Prueba de ajuste de impresión 3D"],
+    "stage-makeup-continuity-portfolio": ["Plantilla de PowerPoint gratis · Portafolio de continuidad de maquillaje escénico", "Portafolio de continuidad de maquillaje escénico"],
+    "offline-sync-product-roadmap": ["Plantilla de PowerPoint gratis · Hoja de ruta de sincronización sin conexión", "Hoja de ruta de sincronización sin conexión"],
+  },
+  "ru": {
+    "ice-cream-cart-business-plan": ["Бесплатный шаблон PowerPoint · Бизнес-план тележки с мороженым", "Бизнес-план тележки с мороженым"],
+    "rail-connection-startup-pitch": ["Бесплатный шаблон PowerPoint · Презентация стартапа для пересадок на поездах", "Презентация стартапа для пересадок на поездах"],
+    "sash-window-restoration-company-profile": ["Бесплатный шаблон PowerPoint · Компания по реставрации подъёмных окон", "Компания по реставрации подъёмных окон"],
+    "stargazing-tour-marketing-plan": ["Бесплатный шаблон PowerPoint · Маркетинг туров для наблюдения за звёздами", "Маркетинг туров для наблюдения за звёздами"],
+    "recess-play-kit-project-proposal": ["Бесплатный шаблон PowerPoint · Проект проката игр на переменах", "Проект проката игр на переменах"],
+    "discount-leakage-sales-report": ["Бесплатный шаблон PowerPoint · Отчёт об отклонениях в скидках", "Отчёт об отклонениях в скидках"],
+    "poetry-line-break-lesson": ["Бесплатный шаблон PowerPoint · Урок поэзии о переносе строки", "Урок поэзии о переносе строки"],
+    "pottery-rim-archaeology-thesis-defense": ["Бесплатный шаблон PowerPoint · Защита работы по археологии венчиков керамики", "Защита работы по археологии венчиков керамики"],
+    "pediatric-visit-communication-case": ["Бесплатный шаблон PowerPoint · Разбор общения на приёме у педиатра", "Разбор общения на приёме у педиатра"],
+    "printed-organizer-fit-technology-brief": ["Бесплатный шаблон PowerPoint · Проверка посадки детали после 3D-печати", "Проверка посадки детали после 3D-печати"],
+    "stage-makeup-continuity-portfolio": ["Бесплатный шаблон PowerPoint · Портфолио сценического грима и его преемственности", "Портфолио сценического грима и его преемственности"],
+    "offline-sync-product-roadmap": ["Бесплатный шаблон PowerPoint · Дорожная карта офлайн-синхронизации", "Дорожная карта офлайн-синхронизации"],
+  },
+};
+
 const localized20261211Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": { "weather-map-evidence-lesson": ["免费天气图证据分析课 PowerPoint 模板", "天气图证据分析课"] },
   "zh-TW": { "weather-map-evidence-lesson": ["免費天氣圖證據分析課 PowerPoint 範本", "天氣圖證據分析課"] },
@@ -2142,7 +2243,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 

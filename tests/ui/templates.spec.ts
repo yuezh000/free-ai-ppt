@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { expectedCategoryCounts } from "./template-category-counts";
+import { expectedCategoryCounts, expectedInventory } from "./template-category-counts";
 
 test("template directory exposes twelve focused presentation categories", async ({ page }) => {
   await page.goto("/templates");
@@ -8,7 +8,7 @@ test("template directory exposes twelve focused presentation categories", async 
   await expect(categories).toHaveCount(12);
   await expect(page.getByTestId("template-category-business-plan")).toContainText(expectedCategoryCounts["business-plan"] + " free templates");
   await expect(page.getByTestId("template-category-artificial-intelligence")).toBeVisible();
-  await expect(page.locator(".template-card")).toHaveCount(205);
+  await expect(page.locator(".template-card")).toHaveCount(expectedInventory.templates);
   await expect(page.getByRole("heading", { level: 3, name: "Free Subscription Unit Economics Business Plan PowerPoint Template", exact: true })).toBeVisible();
 
   await page.getByTestId("template-category-marketing").click();

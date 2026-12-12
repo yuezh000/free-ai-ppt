@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import deck from "../../lib/template-seeds-2026-12-10.json";
-import { expectedCategoryCounts } from "./template-category-counts";
+import { expectedCategoryCounts, expectedInventory } from "./template-category-counts";
 
 const { slug, categorySlug, name, description } = deck[0];
 const locales = ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"];
@@ -41,8 +41,8 @@ test("December 10 detail and category appear in every sitemap locale", async ({ 
   const response = await request.get("/sitemap.xml");
   expect(response.status()).toBe(200);
   const entries = [...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((match) => match[1]);
-  expect(entries.length).toBe(1785);
-  expect(new Set(entries).size).toBe(1785);
+  expect(entries.length).toBe(expectedInventory.sitemapUrls);
+  expect(new Set(entries).size).toBe(expectedInventory.sitemapUrls);
   for (const prefix of locales) {
     expect(entries).toContain(`https://freeaippt.space${prefix}/templates/${slug}`);
     expect(entries).toContain(`https://freeaippt.space${prefix}/templates/${categorySlug}`);

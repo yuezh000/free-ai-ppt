@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { expectedInventory } from "./template-category-counts";
 import decks from "../../lib/template-seeds-2026-11-30.json";
 
 const origin = "https://freeaippt.space";
@@ -27,8 +28,8 @@ test("November 30 batch is listed in the sitemap in all locales", async ({ reque
   const response = await request.get("/sitemap.xml");
   expect(response.ok()).toBeTruthy();
   const entries = [...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((entry) => entry[1]);
-  expect(entries).toHaveLength(1785);
-  expect(new Set(entries).size).toBe(1785);
+  expect(entries).toHaveLength(expectedInventory.sitemapUrls);
+  expect(new Set(entries).size).toBe(expectedInventory.sitemapUrls);
   for (const prefix of ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"]) {
     for (const { slug, categorySlug } of decks) {
       expect(entries).toContain(`${origin}${prefix}/templates/${slug}`);

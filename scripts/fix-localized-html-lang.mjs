@@ -18,7 +18,9 @@ const files = await htmlFiles(outputRoot);
 const counts = Object.fromEntries([...locales].map((locale) => [locale, 0]));
 
 for (const file of files) {
-  const [locale] = path.relative(outputRoot, file).split(path.sep);
+  // The locale homepage is out/fr.html, while its nested pages are in out/fr/.
+  const [segment] = path.relative(outputRoot, file).split(path.sep);
+  const locale = path.basename(segment, ".html");
   if (!locales.has(locale)) continue;
   const source = await readFile(file, "utf8");
   const localized = source.replace(/<html lang="[^"]*"/, `<html lang="${locale}"`);

@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import decks from "../../lib/template-seeds-2026-12-07.json";
-import { expectedCategoryCounts } from "./template-category-counts";
+import { expectedCategoryCounts, expectedInventory } from "./template-category-counts";
 
 for (const { slug, categorySlug, name, description } of decks) {
   test(`December 7 card, detail and editable download for ${slug}`, async ({ page, request }) => {
@@ -39,7 +39,7 @@ test("December 7 resource URLs appear in the complete sitemap", async ({ request
   const response = await request.get("/sitemap.xml");
   expect(response.ok()).toBeTruthy();
   const sitemap = await response.text();
-  expect((sitemap.match(/<loc>/g) ?? [])).toHaveLength(1785);
+  expect((sitemap.match(/<loc>/g) ?? [])).toHaveLength(expectedInventory.sitemapUrls);
   for (const { slug, categorySlug } of decks) {
     for (const prefix of ["", "/zh-CN", "/zh-TW", "/ja", "/ko", "/fr", "/es", "/ru"]) {
       expect(sitemap).toContain(`<loc>https://freeaippt.space${prefix}/templates/${slug}</loc>`);

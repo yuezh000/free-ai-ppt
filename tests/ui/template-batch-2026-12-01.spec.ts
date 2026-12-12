@@ -1,4 +1,5 @@
 import { expect, test } from "@playwright/test";
+import { expectedInventory } from "./template-category-counts";
 import decks from "../../lib/template-seeds-2026-12-01.json";
 
 const origin = "https://freeaippt.space";
@@ -32,7 +33,7 @@ test("December 1 templates are listed in the sitemap in all eight languages", as
   const response = await request.get("/sitemap.xml");
   expect(response.status()).toBe(200);
   const urls = new Set([...(await response.text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((entry) => entry[1]));
-  expect(urls.size).toBe(1785);
+  expect(urls.size).toBe(expectedInventory.sitemapUrls);
   for (const locale of locales) {
     for (const { slug, categorySlug } of decks) {
       expect(urls.has(`${origin}${prefix(locale)}/templates/${slug}`)).toBeTruthy();
