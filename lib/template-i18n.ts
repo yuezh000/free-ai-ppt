@@ -2049,6 +2049,107 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261213Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "bouldering-gym-business-plan": ["免费抱石攀岩馆商业计划书 PowerPoint 模板", "抱石攀岩馆商业计划书"],
+    "shared-parking-startup-pitch": ["免费共享停车创业路演 PowerPoint 模板", "共享停车创业路演"],
+    "passenger-ferry-shipyard-profile": ["免费客渡船船厂介绍 PowerPoint 模板", "客渡船船厂介绍"],
+    "soccer-club-sponsorship-marketing-plan": ["免费足球俱乐部赞助营销计划 PowerPoint 模板", "足球俱乐部赞助营销计划"],
+    "neighborhood-seed-library-proposal": ["免费社区种子图书馆项目提案 PowerPoint 模板", "社区种子图书馆项目提案"],
+    "accessory-attach-rate-sales-report": ["免费配件连带率销售报告 PowerPoint 模板", "配件连带率销售报告"],
+    "butterfly-line-symmetry-lesson": ["免费蝴蝶轴对称数学课 PowerPoint 模板", "蝴蝶轴对称数学课"],
+    "beach-pebble-geology-thesis-defense": ["免费海滩卵石地质学论文答辩 PowerPoint 模板", "海滩卵石地质学论文答辩"],
+    "ankle-pain-symptom-diary-clinical-case": ["免费踝痛症状日记病例讨论 PowerPoint 模板", "踝痛症状日记病例讨论"],
+    "ai-caption-timing-review": ["免费AI 字幕时间校对 PowerPoint 模板", "AI 字幕时间校对"],
+    "enamel-jewelry-design-portfolio": ["免费珐琅珠宝设计作品集 PowerPoint 模板", "珐琅珠宝设计作品集"],
+    "notification-preferences-product-roadmap": ["免费通知偏好设置产品路线图 PowerPoint 模板", "通知偏好设置产品路线图"],
+  },
+  "zh-TW": {
+    "bouldering-gym-business-plan": ["免費抱石攀岩館營運計畫書 PowerPoint 範本", "抱石攀岩館營運計畫書"],
+    "shared-parking-startup-pitch": ["免費共享停車位創業簡報 PowerPoint 範本", "共享停車位創業簡報"],
+    "passenger-ferry-shipyard-profile": ["免費客渡船造船廠介紹 PowerPoint 範本", "客渡船造船廠介紹"],
+    "soccer-club-sponsorship-marketing-plan": ["免費足球俱樂部贊助行銷計畫 PowerPoint 範本", "足球俱樂部贊助行銷計畫"],
+    "neighborhood-seed-library-proposal": ["免費社區種子圖書館專案提案 PowerPoint 範本", "社區種子圖書館專案提案"],
+    "accessory-attach-rate-sales-report": ["免費配件加購率銷售報告 PowerPoint 範本", "配件加購率銷售報告"],
+    "butterfly-line-symmetry-lesson": ["免費蝴蝶線對稱數學課 PowerPoint 範本", "蝴蝶線對稱數學課"],
+    "beach-pebble-geology-thesis-defense": ["免費海灘卵石地質學論文口試 PowerPoint 範本", "海灘卵石地質學論文口試"],
+    "ankle-pain-symptom-diary-clinical-case": ["免費腳踝疼痛症狀日誌病例討論 PowerPoint 範本", "腳踝疼痛症狀日誌病例討論"],
+    "ai-caption-timing-review": ["免費AI 字幕時間校對 PowerPoint 範本", "AI 字幕時間校對"],
+    "enamel-jewelry-design-portfolio": ["免費琺瑯珠寶設計作品集 PowerPoint 範本", "琺瑯珠寶設計作品集"],
+    "notification-preferences-product-roadmap": ["免費通知偏好設定產品路線圖 PowerPoint 範本", "通知偏好設定產品路線圖"],
+  },
+  "ja": {
+    "bouldering-gym-business-plan": ["無料のPowerPointテンプレート｜ボルダリングジムの事業計画", "ボルダリングジムの事業計画"],
+    "shared-parking-startup-pitch": ["無料のPowerPointテンプレート｜駐車場シェア事業のピッチ", "駐車場シェア事業のピッチ"],
+    "passenger-ferry-shipyard-profile": ["無料のPowerPointテンプレート｜旅客フェリー造船所の会社紹介", "旅客フェリー造船所の会社紹介"],
+    "soccer-club-sponsorship-marketing-plan": ["無料のPowerPointテンプレート｜サッカークラブのスポンサー獲得計画", "サッカークラブのスポンサー獲得計画"],
+    "neighborhood-seed-library-proposal": ["無料のPowerPointテンプレート｜地域の種子図書館の企画提案", "地域の種子図書館の企画提案"],
+    "accessory-attach-rate-sales-report": ["無料のPowerPointテンプレート｜アクセサリー同時購入率の販売レポート", "アクセサリー同時購入率の販売レポート"],
+    "butterfly-line-symmetry-lesson": ["無料のPowerPointテンプレート｜チョウで学ぶ線対称の授業", "チョウで学ぶ線対称の授業"],
+    "beach-pebble-geology-thesis-defense": ["無料のPowerPointテンプレート｜海岸の礫に関する地質学の学位論文発表", "海岸の礫に関する地質学の学位論文発表"],
+    "ankle-pain-symptom-diary-clinical-case": ["無料のPowerPointテンプレート｜足関節痛の症状日誌を使った症例検討", "足関節痛の症状日誌を使った症例検討"],
+    "ai-caption-timing-review": ["無料のPowerPointテンプレート｜AI字幕の表示タイミング検証", "AI字幕の表示タイミング検証"],
+    "enamel-jewelry-design-portfolio": ["無料のPowerPointテンプレート｜七宝ジュエリー作品集", "七宝ジュエリー作品集"],
+    "notification-preferences-product-roadmap": ["無料のPowerPointテンプレート｜通知設定の製品ロードマップ", "通知設定の製品ロードマップ"],
+  },
+  "ko": {
+    "bouldering-gym-business-plan": ["무료 볼더링 암장 사업 계획서 PowerPoint 템플릿", "볼더링 암장 사업 계획서"],
+    "shared-parking-startup-pitch": ["무료 주차 공간 공유 스타트업 투자 제안서 PowerPoint 템플릿", "주차 공간 공유 스타트업 투자 제안서"],
+    "passenger-ferry-shipyard-profile": ["무료 여객선 조선소 회사 소개서 PowerPoint 템플릿", "여객선 조선소 회사 소개서"],
+    "soccer-club-sponsorship-marketing-plan": ["무료 축구단 후원 마케팅 계획서 PowerPoint 템플릿", "축구단 후원 마케팅 계획서"],
+    "neighborhood-seed-library-proposal": ["무료 지역 씨앗 도서관 사업 제안서 PowerPoint 템플릿", "지역 씨앗 도서관 사업 제안서"],
+    "accessory-attach-rate-sales-report": ["무료 액세서리 동시 구매율 판매 보고서 PowerPoint 템플릿", "액세서리 동시 구매율 판매 보고서"],
+    "butterfly-line-symmetry-lesson": ["무료 나비로 배우는 선대칭 수업 PowerPoint 템플릿", "나비로 배우는 선대칭 수업"],
+    "beach-pebble-geology-thesis-defense": ["무료 해변 자갈 지질학 논문 심사 발표 PowerPoint 템플릿", "해변 자갈 지질학 논문 심사 발표"],
+    "ankle-pain-symptom-diary-clinical-case": ["무료 발목 통증 일지 증례 토론 PowerPoint 템플릿", "발목 통증 일지 증례 토론"],
+    "ai-caption-timing-review": ["무료 AI 자막 타이밍 검토 PowerPoint 템플릿", "AI 자막 타이밍 검토"],
+    "enamel-jewelry-design-portfolio": ["무료 에나멜 주얼리 디자인 포트폴리오 PowerPoint 템플릿", "에나멜 주얼리 디자인 포트폴리오"],
+    "notification-preferences-product-roadmap": ["무료 알림 설정 제품 로드맵 PowerPoint 템플릿", "알림 설정 제품 로드맵"],
+  },
+  "fr": {
+    "bouldering-gym-business-plan": ["Modèle PowerPoint gratuit · Plan d’affaires d’une salle de bloc", "Plan d’affaires d’une salle de bloc"],
+    "shared-parking-startup-pitch": ["Modèle PowerPoint gratuit · Pitch de start-up de stationnement partagé", "Pitch de start-up de stationnement partagé"],
+    "passenger-ferry-shipyard-profile": ["Modèle PowerPoint gratuit · Présentation d’un chantier naval de ferries", "Présentation d’un chantier naval de ferries"],
+    "soccer-club-sponsorship-marketing-plan": ["Modèle PowerPoint gratuit · Plan de sponsoring d’un club de football", "Plan de sponsoring d’un club de football"],
+    "neighborhood-seed-library-proposal": ["Modèle PowerPoint gratuit · Projet de grainothèque de quartier", "Projet de grainothèque de quartier"],
+    "accessory-attach-rate-sales-report": ["Modèle PowerPoint gratuit · Rapport sur le taux de vente associée des accessoires", "Rapport sur le taux de vente associée des accessoires"],
+    "butterfly-line-symmetry-lesson": ["Modèle PowerPoint gratuit · Leçon de symétrie axiale avec un papillon", "Leçon de symétrie axiale avec un papillon"],
+    "beach-pebble-geology-thesis-defense": ["Modèle PowerPoint gratuit · Soutenance de géologie sur les galets de plage", "Soutenance de géologie sur les galets de plage"],
+    "ankle-pain-symptom-diary-clinical-case": ["Modèle PowerPoint gratuit · Cas clinique sur un journal de douleur à la cheville", "Cas clinique sur un journal de douleur à la cheville"],
+    "ai-caption-timing-review": ["Modèle PowerPoint gratuit · Vérification du calage des sous-titres par IA", "Vérification du calage des sous-titres par IA"],
+    "enamel-jewelry-design-portfolio": ["Modèle PowerPoint gratuit · Portfolio de bijoux en émail", "Portfolio de bijoux en émail"],
+    "notification-preferences-product-roadmap": ["Modèle PowerPoint gratuit · Feuille de route des préférences de notification", "Feuille de route des préférences de notification"],
+  },
+  "es": {
+    "bouldering-gym-business-plan": ["Plantilla de PowerPoint gratis · Plan de negocio de un gimnasio de búlder", "Plan de negocio de un gimnasio de búlder"],
+    "shared-parking-startup-pitch": ["Plantilla de PowerPoint gratis · Pitch de una startup de aparcamiento compartido", "Pitch de una startup de aparcamiento compartido"],
+    "passenger-ferry-shipyard-profile": ["Plantilla de PowerPoint gratis · Perfil de un astillero de ferris de pasajeros", "Perfil de un astillero de ferris de pasajeros"],
+    "soccer-club-sponsorship-marketing-plan": ["Plantilla de PowerPoint gratis · Plan de patrocinio para un club de fútbol", "Plan de patrocinio para un club de fútbol"],
+    "neighborhood-seed-library-proposal": ["Plantilla de PowerPoint gratis · Propuesta de biblioteca vecinal de semillas", "Propuesta de biblioteca vecinal de semillas"],
+    "accessory-attach-rate-sales-report": ["Plantilla de PowerPoint gratis · Informe de ventas conjuntas de accesorios", "Informe de ventas conjuntas de accesorios"],
+    "butterfly-line-symmetry-lesson": ["Plantilla de PowerPoint gratis · Clase de simetría axial con mariposas", "Clase de simetría axial con mariposas"],
+    "beach-pebble-geology-thesis-defense": ["Plantilla de PowerPoint gratis · Defensa de tesis de geología sobre cantos de playa", "Defensa de tesis de geología sobre cantos de playa"],
+    "ankle-pain-symptom-diary-clinical-case": ["Plantilla de PowerPoint gratis · Caso clínico con diario de dolor de tobillo", "Caso clínico con diario de dolor de tobillo"],
+    "ai-caption-timing-review": ["Plantilla de PowerPoint gratis · Revisión de la sincronización de subtítulos de IA", "Revisión de la sincronización de subtítulos de IA"],
+    "enamel-jewelry-design-portfolio": ["Plantilla de PowerPoint gratis · Portafolio de diseño de joyas esmaltadas", "Portafolio de diseño de joyas esmaltadas"],
+    "notification-preferences-product-roadmap": ["Plantilla de PowerPoint gratis · Hoja de ruta de las preferencias de notificación", "Hoja de ruta de las preferencias de notificación"],
+  },
+  "ru": {
+    "bouldering-gym-business-plan": ["Бесплатный шаблон PowerPoint · Бизнес-план зала для боулдеринга", "Бизнес-план зала для боулдеринга"],
+    "shared-parking-startup-pitch": ["Бесплатный шаблон PowerPoint · Презентация стартапа по совместному использованию парковки", "Презентация стартапа по совместному использованию парковки"],
+    "passenger-ferry-shipyard-profile": ["Бесплатный шаблон PowerPoint · Презентация верфи пассажирских паромов", "Презентация верфи пассажирских паромов"],
+    "soccer-club-sponsorship-marketing-plan": ["Бесплатный шаблон PowerPoint · План привлечения спонсоров футбольного клуба", "План привлечения спонсоров футбольного клуба"],
+    "neighborhood-seed-library-proposal": ["Бесплатный шаблон PowerPoint · Проект районной библиотеки семян", "Проект районной библиотеки семян"],
+    "accessory-attach-rate-sales-report": ["Бесплатный шаблон PowerPoint · Отчёт о доле покупок с аксессуарами", "Отчёт о доле покупок с аксессуарами"],
+    "butterfly-line-symmetry-lesson": ["Бесплатный шаблон PowerPoint · Урок осевой симметрии на примере бабочки", "Урок осевой симметрии на примере бабочки"],
+    "beach-pebble-geology-thesis-defense": ["Бесплатный шаблон PowerPoint · Защита работы по геологии пляжной гальки", "Защита работы по геологии пляжной гальки"],
+    "ankle-pain-symptom-diary-clinical-case": ["Бесплатный шаблон PowerPoint · Клинический разбор дневника боли в голеностопе", "Клинический разбор дневника боли в голеностопе"],
+    "ai-caption-timing-review": ["Бесплатный шаблон PowerPoint · Проверка синхронизации субтитров ИИ", "Проверка синхронизации субтитров ИИ"],
+    "enamel-jewelry-design-portfolio": ["Бесплатный шаблон PowerPoint · Портфолио украшений с эмалью", "Портфолио украшений с эмалью"],
+    "notification-preferences-product-roadmap": ["Бесплатный шаблон PowerPoint · Дорожная карта настроек уведомлений", "Дорожная карта настроек уведомлений"],
+  },
+};
+
 const localized20261212Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "ice-cream-cart-business-plan": ["免费冰淇淋推车商业计划 PowerPoint 模板", "冰淇淋推车商业计划"],
@@ -2243,7 +2344,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
