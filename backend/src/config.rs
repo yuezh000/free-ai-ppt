@@ -17,6 +17,10 @@ pub struct Config {
     pub waitlist: bool,
     pub blob_read_write_token: Option<String>,
     pub blob_store_id: Option<String>,
+    pub waffo_bridge_url: Option<String>,
+    pub waffo_bridge_token: Option<String>,
+    pub waffo_store_id: Option<String>,
+    pub waffo_test_mode: bool,
 }
 
 impl Config {
@@ -54,6 +58,10 @@ impl Config {
             waitlist: feature_flag("WAITLIST", true)?,
             blob_read_write_token: optional_env("BLOB_READ_WRITE_TOKEN"),
             blob_store_id: optional_env("BLOB_STORE_ID"),
+            waffo_bridge_url: optional_env("WAFFO_BRIDGE_URL"),
+            waffo_bridge_token: optional_env("WAFFO_BRIDGE_TOKEN"),
+            waffo_store_id: optional_env("WAFFO_STORE_ID"),
+            waffo_test_mode: feature_flag("WAFFO_TEST_MODE", false)?,
         })
     }
 }

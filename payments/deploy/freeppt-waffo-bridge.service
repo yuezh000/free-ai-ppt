@@ -1,0 +1,15 @@
+[Unit]
+Description=FreeAIPPT Waffo test payment bridge
+After=docker.service network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+ExecStartPre=-/usr/bin/docker rm -f freeaippt-waffo-test
+ExecStart=/usr/bin/docker run --rm --name freeaippt-waffo-test --env-file /etc/freeppt-waffo.env -p 127.0.0.1:8091:8091 freeaippt-waffo-bridge:test
+ExecStop=/usr/bin/docker stop freeaippt-waffo-test
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
