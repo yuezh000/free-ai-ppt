@@ -52,7 +52,7 @@ test("administrator searches accounts and grants pages through the mocked API",a
   let granted=0;
   await page.route("**/api/v1/admin/users?*",route=>{
     const query=new URL(route.request().url()).searchParams.get("q");
-    const users=query==="member"?[{id:"member",email:"member@example.com",created_at:"2099-01-01T00:00:00Z",granted,used:6}]:[];
+    const users=query==="member"?[{id:"member",email:"member@example.com",created_at:"2099-01-01T00:00:00Z",granted,paid:0,used:6}]:[];
     return route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({users,total:users.length,page:1,page_size:50})});
   });
   await page.route("**/api/v1/admin/users/member/page-grants",async route=>{

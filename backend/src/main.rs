@@ -2,6 +2,7 @@ mod auth;
 mod config;
 mod error;
 mod models;
+mod payments;
 mod slides;
 mod state;
 mod storage;
@@ -84,6 +85,8 @@ fn build_router(state: AppState) -> anyhow::Result<Router> {
         .route("/api/v1/auth/password", post(set_password))
         .route("/api/v1/auth/me", get(get_account))
         .route("/api/v1/account/allowance", get(get_page_allowance))
+        .route("/api/v1/payments/checkout", post(payments::create_checkout))
+        .route("/api/v1/payments/waffo/webhook", post(payments::webhook))
         .route("/api/v1/jobs", get(list_jobs).post(create_job))
         .route("/api/v1/jobs/{id}", get(get_job))
         .route(
@@ -438,6 +441,12 @@ async fn get_account(
     }))
 }
 
+async fn paid_pages(state: &AppState, user_id: &str) -> Result<i64, ApiError> {
+    if !state.config.waffo_test_mode { return Ok(0); }
+    Ok(sqlx::query_scalar("SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test'")
+        .bind(user_id).fetch_one(&state.db).await?)
+}
+
 async fn get_page_allowance(
     State(state): State<AppState>,
     headers: HeaderMap,
@@ -451,7 +460,8 @@ async fn get_page_allowance(
         .bind(&user.id)
         .fetch_one(&state.db)
         .await?;
-    let total = FREE_SLIDES_PER_ACCOUNT + granted;
+    let paid = paid_pages(&state, &user.id).await?;
+    let total = FREE_SLIDES_PER_ACCOUNT + granted + paid;
     Ok(Json(PageAllowance {
         total,
         used,
@@ -520,8 +530,9 @@ async fn create_job(
         .bind(&user.id).fetch_one(&state.db).await?;
     let granted: i64 = sqlx::query_scalar("SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?")
         .bind(&user.id).fetch_one(&state.db).await?;
-    if used_slides + requested_slides > FREE_SLIDES_PER_ACCOUNT + granted {
-        return Err(ApiError::payment_required(format!("{} slides remain; payments are coming soon", (FREE_SLIDES_PER_ACCOUNT+granted-used_slides).max(0))));
+    let paid = paid_pages(&state, &user.id).await?;
+    if used_slides + requested_slides > FREE_SLIDES_PER_ACCOUNT + granted + paid {
+        return Err(ApiError::payment_required(format!("{} slides remain; add page credits to continue", (FREE_SLIDES_PER_ACCOUNT+granted+paid-used_slides).max(0))));
     }
     let template_slug = input
         .template_slug
@@ -661,10 +672,11 @@ async fn list_admin_users(
     let users: Vec<AdminUser> = sqlx::query_as(
         "SELECT u.id,u.email,u.created_at,\
          (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants g WHERE g.user_id=u.id) AS granted,\
+         (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits p WHERE p.user_id=u.id AND p.mode='test') ELSE 0 END) AS paid,\
          (SELECT COALESCE(SUM(requested_slides),0) FROM jobs j WHERE j.user_id=u.id AND j.ready_at IS NOT NULL AND j.status!='failed') AS used \
          FROM users u WHERE ?='' OR instr(lower(u.email),lower(?))>0 \
          ORDER BY u.created_at DESC,u.id DESC LIMIT ? OFFSET ?",
-    ).bind(&q).bind(&q).bind(page_size).bind(offset).fetch_all(&state.db).await?;
+    ).bind(if state.config.waffo_test_mode { 1_i64 } else { 0_i64 }).bind(&q).bind(&q).bind(page_size).bind(offset).fetch_all(&state.db).await?;
     Ok(Json(AdminUsersResponse { users, total, page, page_size }))
 }
 
@@ -874,17 +886,19 @@ async fn submit_job(
         return Err(ApiError::conflict("job has already been submitted"));
     }
     let now = Utc::now().to_rfc3339();
-    let changed = sqlx::query("UPDATE jobs SET ready_at=?,updated_at=? WHERE id=? AND ready_at IS NULL AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?)")
+    let changed = sqlx::query("UPDATE jobs SET ready_at=?,updated_at=? WHERE id=? AND ready_at IS NULL AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?) + (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test') ELSE 0 END)")
         .bind(&now)
         .bind(&now)
         .bind(&id)
         .bind(&job.user_id)
         .bind(FREE_SLIDES_PER_ACCOUNT)
         .bind(&job.user_id)
+        .bind(if state.config.waffo_test_mode { 1_i64 } else { 0_i64 })
+        .bind(&job.user_id)
         .execute(&state.db)
         .await?.rows_affected();
     if changed != 1 {
-        return Err(ApiError::payment_required("free slide allowance exhausted; payments are coming soon"));
+        return Err(ApiError::payment_required("slide allowance exhausted; add page credits to continue"));
     }
     Ok(Json(ApiMessage {
         message: "job queued".into(),
@@ -914,7 +928,7 @@ async fn retry_job(
     let now = Utc::now().to_rfc3339();
     let changed = sqlx::query(
         "UPDATE jobs SET status='pending',ready_at=?,attempts=0,error_message=NULL,agent_id=NULL,claim_token_hash=NULL,lease_until=NULL,completed_at=NULL,upstream_provider=NULL,upstream_workflow_id=NULL,upstream_task_id=NULL,upstream_status=NULL,updated_at=? \
-         WHERE id=? AND user_id=? AND status='failed' AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?)",
+         WHERE id=? AND user_id=? AND status='failed' AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?) + (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test') ELSE 0 END)",
     )
     .bind(&now)
     .bind(&now)
@@ -923,12 +937,14 @@ async fn retry_job(
     .bind(&user.id)
     .bind(FREE_SLIDES_PER_ACCOUNT)
     .bind(&user.id)
+    .bind(if state.config.waffo_test_mode { 1_i64 } else { 0_i64 })
+    .bind(&user.id)
     .execute(&state.db)
     .await?
     .rows_affected();
     if changed != 1 {
         return Err(ApiError::payment_required(
-            "free slide allowance exhausted; payments are coming soon",
+            "slide allowance exhausted; add page credits to continue",
         ));
     }
     Ok(Json(ApiMessage {
@@ -1297,6 +1313,10 @@ mod tests {
     }
 
     async fn test_app_with_waitlist(waitlist: bool) -> (Router, SqlitePool) {
+        test_app_with_options(waitlist, false, None).await
+    }
+
+    async fn test_app_with_options(waitlist: bool, waffo_test_mode: bool, bridge_url: Option<String>) -> (Router, SqlitePool) {
         let db = SqlitePoolOptions::new()
             .max_connections(1)
             .connect("sqlite::memory:")
@@ -1318,6 +1338,10 @@ mod tests {
             waitlist,
             blob_read_write_token: None,
             blob_store_id: None,
+            waffo_bridge_url: bridge_url.clone(),
+            waffo_bridge_token: bridge_url.as_ref().map(|_| "test-bridge-token".to_string()),
+            waffo_store_id: bridge_url.as_ref().map(|_| "STO_3OuvXXhMURSdMLIz6zodEw".to_string()),
+            waffo_test_mode,
         };
         (
             build_router(AppState {
@@ -1366,6 +1390,54 @@ mod tests {
 
     async fn json_body(response: Response) -> Value {
         serde_json::from_slice(&to_bytes(response.into_body(), 1_000_000).await.unwrap()).unwrap()
+    }
+
+    #[tokio::test]
+    async fn test_payment_credits_are_isolated_by_mode() {
+        for enabled in [false, true] {
+            let (app, db) = test_app_with_options(false, enabled, None).await;
+            add_user(&db, "buyer", "buyer@example.com", "buyer-token").await;
+            let now = Utc::now().to_rfc3339();
+            sqlx::query("INSERT INTO waffo_checkout_sessions (id,user_id,package,pages,mode,created_at) VALUES ('checkout','buyer','pages_100',100,'test',?)")
+                .bind(&now).execute(&db).await.unwrap();
+            sqlx::query("INSERT INTO waffo_page_credits (checkout_id,user_id,pages,mode,created_at) VALUES ('checkout','buyer',100,'test',?)")
+                .bind(&now).execute(&db).await.unwrap();
+            let response = app.oneshot(get_auth("/api/v1/account/allowance", "buyer-token")).await.unwrap();
+            assert_eq!(response.status(), StatusCode::OK);
+            assert_eq!(json_body(response).await["total"], if enabled { 110 } else { 10 });
+        }
+    }
+
+    #[tokio::test]
+    async fn verified_test_webhook_credits_pages_once() {
+        let bridge = Router::new().route("/verify-webhook", axum::routing::post(|| async {
+            Json(json!({
+                "eventType":"order.completed", "eventId":"PAY_test_1",
+                "storeId":"STO_3OuvXXhMURSdMLIz6zodEw", "mode":"test",
+                "data": { "orderId":"ORD_test_1", "orderStatus":"completed",
+                    "paymentStatus":"succeeded", "orderMerchantExternalId":"checkout-test-1" }
+            }))
+        }));
+        let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let bridge_url = format!("http://{}", listener.local_addr().unwrap());
+        tokio::spawn(async move { axum::serve(listener, bridge).await.unwrap(); });
+        let (app, db) = test_app_with_options(false, true, Some(bridge_url)).await;
+        add_user(&db, "buyer", "buyer@example.com", "buyer-token").await;
+        sqlx::query("INSERT INTO waffo_checkout_sessions (id,user_id,package,pages,mode,created_at) VALUES ('checkout-test-1','buyer','pages_100',100,'test',?)")
+            .bind(Utc::now().to_rfc3339()).execute(&db).await.unwrap();
+        for _ in 0..2 {
+            let response = app.clone().oneshot(Request::builder()
+                .method("POST").uri("/api/v1/payments/waffo/webhook")
+                .header("x-waffo-signature", "signed-test-event")
+                .header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from("{}")).unwrap()).await.unwrap();
+            assert_eq!(response.status(), StatusCode::OK);
+        }
+        let allowance = app.oneshot(get_auth("/api/v1/account/allowance", "buyer-token")).await.unwrap();
+        assert_eq!(json_body(allowance).await["total"], 110);
+        let count: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM waffo_page_credits WHERE user_id='buyer'")
+            .fetch_one(&db).await.unwrap();
+        assert_eq!(count, 1);
     }
 
     #[tokio::test]

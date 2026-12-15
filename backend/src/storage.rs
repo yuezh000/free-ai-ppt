@@ -363,6 +363,10 @@ mod tests {
             waitlist: false,
             blob_read_write_token: Some(token.clone()),
             blob_store_id: Some(store_id.clone()),
+            waffo_bridge_url: None,
+            waffo_bridge_token: None,
+            waffo_store_id: None,
+            waffo_test_mode: false,
         };
         let reservation_id = Uuid::new_v4().to_string();
         let pathname = format!("smoke-tests/{reservation_id}/hello.txt");
