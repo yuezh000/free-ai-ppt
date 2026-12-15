@@ -9,7 +9,7 @@ import { localizePath, type Locale } from "@/lib/i18n";
 import { templateSeoCopy } from "@/lib/seo-i18n";
 import { SITE_URL } from "@/lib/site";
 import { localizedCategoryName, localizedTemplateName, templateCopy } from "@/lib/template-i18n";
-import { getTemplate, getTemplateCategory, templates } from "@/lib/templates";
+import { businessTemplates, getTemplate, getTemplateCategory, templates } from "@/lib/templates";
 
 const directoryCopy: Record<Locale, { types: string; typeTitle: string; typeLead: string; all: string; count: (value: number) => string }> = {
   en: { types: "12 COMMON PRESENTATION TYPES", typeTitle: "Choose the job your presentation needs to do", typeLead: "Each category contains a focused set of original templates without near-duplicate filler.", all: "ORIGINAL DESIGNS · FREE", count: (value) => `${value} free templates` },
@@ -33,7 +33,7 @@ export function LocalizedTemplates({ locale, slug }: { locale: Locale; slug: str
     <section id="all-free-templates" className="template-library"><div className="template-library-head"><div><span className="eyebrow">{templates.length} {directory.all}</span><h2>{t.libraryTitle}</h2><p>{t.libraryLead}</p></div></div><div className="template-grid">{templates.map((item) => <TemplateCard template={item} locale={locale} key={item.slug} />)}</div></section>
   </main>;
 
-  if (path === "templates/business") return <main><Header locale={locale} /><section className="category-hero"><nav className="breadcrumbs"><Link href={localizePath(locale)}>{t.home}</Link><span>/</span><Link href={localizePath(locale, "/templates")}>{t.nav}</Link><span>/</span><span>{t.business}</span></nav><span className="article-kicker"><LayoutTemplate size={14} /> {t.businessBadge}</span><h1>{t.businessTitle1}<br /><em>{t.businessTitle2}</em></h1><p>{t.businessLead}</p></section><section className="template-library"><div className="template-library-head"><div><span className="eyebrow">{templates.length} · {t.freeUse}</span><h2>{t.choose}</h2></div></div><div className="template-grid">{templates.map((item) => <TemplateCard template={item} locale={locale} key={item.slug} />)}</div></section></main>;
+  if (path === "templates/business") return <main><Header locale={locale} /><section className="category-hero"><nav className="breadcrumbs"><Link href={localizePath(locale)}>{t.home}</Link><span>/</span><Link href={localizePath(locale, "/templates")}>{t.nav}</Link><span>/</span><span>{t.business}</span></nav><span className="article-kicker"><LayoutTemplate size={14} /> {t.businessBadge}</span><h1>{t.businessTitle1}<br /><em>{t.businessTitle2}</em></h1><p>{t.businessLead}</p></section><section className="template-library"><div className="template-library-head"><div><span className="eyebrow">{businessTemplates.length} · {t.freeUse}</span><h2>{t.choose}</h2></div></div><div className="template-grid">{businessTemplates.map((item) => <TemplateCard template={item} locale={locale} key={item.slug} />)}</div></section></main>;
 
   const category = path.startsWith("templates/") ? getTemplateCategory(slug[1]) : undefined;
   if (category) {

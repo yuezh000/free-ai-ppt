@@ -2049,6 +2049,107 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261215Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "piano-tuning-business-plan": ["免费钢琴调律服务商业计划 PowerPoint 模板", "钢琴调律服务商业计划"],
+    "campus-clothing-swap-app-pitch": ["免费校园换衣应用创业路演 PowerPoint 模板", "校园换衣应用创业路演"],
+    "guided-kayak-tour-company-profile": ["免费皮划艇导览公司介绍 PowerPoint 模板", "皮划艇导览公司介绍"],
+    "perfume-discovery-set-marketing-plan": ["免费香水试香套装营销计划 PowerPoint 模板", "香水试香套装营销计划"],
+    "shopfront-mural-project-proposal": ["免费店面壁画项目提案 PowerPoint 模板", "店面壁画项目提案"],
+    "units-per-transaction-sales-report": ["免费零售客单件数销售报告 PowerPoint 模板", "零售客单件数销售报告"],
+    "prepositions-of-place-english-lesson": ["免费英语方位介词课 PowerPoint 模板", "英语方位介词课"],
+    "silent-film-intertitle-thesis-defense": ["免费默片字幕卡研究答辩 PowerPoint 模板", "默片字幕卡研究答辩"],
+    "audiology-listening-history-clinical-case": ["免费听力学问诊病例讨论 PowerPoint 模板", "听力学问诊病例讨论"],
+    "fruit-sorting-computer-vision-brief": ["免费水果分拣计算机视觉方案 PowerPoint 模板", "水果分拣计算机视觉方案"],
+    "stained-glass-window-portfolio": ["免费彩绘玻璃窗作品集 PowerPoint 模板", "彩绘玻璃窗作品集"],
+    "version-history-product-roadmap": ["免费文档版本历史功能路线图 PowerPoint 模板", "文档版本历史功能路线图"],
+  },
+  "zh-TW": {
+    "piano-tuning-business-plan": ["免費鋼琴調音服務營運計畫 PowerPoint 範本", "鋼琴調音服務營運計畫"],
+    "campus-clothing-swap-app-pitch": ["免費校園衣物交換應用程式創業簡報 PowerPoint 範本", "校園衣物交換應用程式創業簡報"],
+    "guided-kayak-tour-company-profile": ["免費獨木舟導覽公司介紹 PowerPoint 範本", "獨木舟導覽公司介紹"],
+    "perfume-discovery-set-marketing-plan": ["免費香水試香組行銷計畫 PowerPoint 範本", "香水試香組行銷計畫"],
+    "shopfront-mural-project-proposal": ["免費店面壁畫專案提案 PowerPoint 範本", "店面壁畫專案提案"],
+    "units-per-transaction-sales-report": ["免費零售平均每筆交易件數報告 PowerPoint 範本", "零售平均每筆交易件數報告"],
+    "prepositions-of-place-english-lesson": ["免費英語地方介系詞教案 PowerPoint 範本", "英語地方介系詞教案"],
+    "silent-film-intertitle-thesis-defense": ["免費默片字幕卡論文口試 PowerPoint 範本", "默片字幕卡論文口試"],
+    "audiology-listening-history-clinical-case": ["免費聽力學問診病例討論 PowerPoint 範本", "聽力學問診病例討論"],
+    "fruit-sorting-computer-vision-brief": ["免費水果分揀電腦視覺方案 PowerPoint 範本", "水果分揀電腦視覺方案"],
+    "stained-glass-window-portfolio": ["免費彩色玻璃窗作品集 PowerPoint 範本", "彩色玻璃窗作品集"],
+    "version-history-product-roadmap": ["免費文件版本紀錄功能藍圖 PowerPoint 範本", "文件版本紀錄功能藍圖"],
+  },
+  ja: {
+    "piano-tuning-business-plan": ["無料のピアノ調律サービスの事業計画用 PowerPoint テンプレート", "ピアノ調律サービスの事業計画"],
+    "campus-clothing-swap-app-pitch": ["無料の学内衣類交換アプリの起業ピッチ用 PowerPoint テンプレート", "学内衣類交換アプリの起業ピッチ"],
+    "guided-kayak-tour-company-profile": ["無料のカヤックツアー会社紹介用 PowerPoint テンプレート", "カヤックツアー会社紹介"],
+    "perfume-discovery-set-marketing-plan": ["無料の香水お試しセットの販促計画用 PowerPoint テンプレート", "香水お試しセットの販促計画"],
+    "shopfront-mural-project-proposal": ["無料の店舗壁画プロジェクト提案用 PowerPoint テンプレート", "店舗壁画プロジェクト提案"],
+    "units-per-transaction-sales-report": ["無料の小売店の客単点数レポート用 PowerPoint テンプレート", "小売店の客単点数レポート"],
+    "prepositions-of-place-english-lesson": ["無料の場所を表す英語の前置詞の授業用 PowerPoint テンプレート", "場所を表す英語の前置詞の授業"],
+    "silent-film-intertitle-thesis-defense": ["無料の無声映画の中間字幕に関する論文発表用 PowerPoint テンプレート", "無声映画の中間字幕に関する論文発表"],
+    "audiology-listening-history-clinical-case": ["無料の聴取状況の問診に関する症例検討用 PowerPoint テンプレート", "聴取状況の問診に関する症例検討"],
+    "fruit-sorting-computer-vision-brief": ["無料の果物選別のための画像認識用 PowerPoint テンプレート", "果物選別のための画像認識"],
+    "stained-glass-window-portfolio": ["無料のステンドグラスの作品集用 PowerPoint テンプレート", "ステンドグラスの作品集"],
+    "version-history-product-roadmap": ["無料の文書の版履歴機能のロードマップ用 PowerPoint テンプレート", "文書の版履歴機能のロードマップ"],
+  },
+  ko: {
+    "piano-tuning-business-plan": ["무료 피아노 조율 서비스 사업 계획 PowerPoint 템플릿", "피아노 조율 서비스 사업 계획"],
+    "campus-clothing-swap-app-pitch": ["무료 교내 의류 교환 앱 창업 피치 PowerPoint 템플릿", "교내 의류 교환 앱 창업 피치"],
+    "guided-kayak-tour-company-profile": ["무료 카약 투어 회사 소개 PowerPoint 템플릿", "카약 투어 회사 소개"],
+    "perfume-discovery-set-marketing-plan": ["무료 향수 체험 세트 마케팅 계획 PowerPoint 템플릿", "향수 체험 세트 마케팅 계획"],
+    "shopfront-mural-project-proposal": ["무료 상점 외벽 벽화 프로젝트 제안 PowerPoint 템플릿", "상점 외벽 벽화 프로젝트 제안"],
+    "units-per-transaction-sales-report": ["무료 거래당 평균 판매 수량 보고서 PowerPoint 템플릿", "거래당 평균 판매 수량 보고서"],
+    "prepositions-of-place-english-lesson": ["무료 장소를 나타내는 영어 전치사 수업 PowerPoint 템플릿", "장소를 나타내는 영어 전치사 수업"],
+    "silent-film-intertitle-thesis-defense": ["무료 무성 영화 중간 자막 논문 심사 PowerPoint 템플릿", "무성 영화 중간 자막 논문 심사"],
+    "audiology-listening-history-clinical-case": ["무료 청취 상황 문진 사례 토의 PowerPoint 템플릿", "청취 상황 문진 사례 토의"],
+    "fruit-sorting-computer-vision-brief": ["무료 과일 선별 컴퓨터 비전 PowerPoint 템플릿", "과일 선별 컴퓨터 비전"],
+    "stained-glass-window-portfolio": ["무료 스테인드글라스 창 작품집 PowerPoint 템플릿", "스테인드글라스 창 작품집"],
+    "version-history-product-roadmap": ["무료 문서 버전 기록 기능 로드맵 PowerPoint 템플릿", "문서 버전 기록 기능 로드맵"],
+  },
+  fr: {
+    "piano-tuning-business-plan": ["Plan d’affaires pour un accordeur de pianos · Modèle PowerPoint gratuit", "Plan d’affaires pour un accordeur de pianos"],
+    "campus-clothing-swap-app-pitch": ["Pitch d’application de troc de vêtements sur le campus · Modèle PowerPoint gratuit", "Pitch d’application de troc de vêtements sur le campus"],
+    "guided-kayak-tour-company-profile": ["Présentation d’une agence de balades en kayak · Modèle PowerPoint gratuit", "Présentation d’une agence de balades en kayak"],
+    "perfume-discovery-set-marketing-plan": ["Plan marketing pour un coffret découverte de parfums · Modèle PowerPoint gratuit", "Plan marketing pour un coffret découverte de parfums"],
+    "shopfront-mural-project-proposal": ["Projet de fresque sur une devanture · Modèle PowerPoint gratuit", "Projet de fresque sur une devanture"],
+    "units-per-transaction-sales-report": ["Rapport sur le nombre d’articles par ticket · Modèle PowerPoint gratuit", "Rapport sur le nombre d’articles par ticket"],
+    "prepositions-of-place-english-lesson": ["Cours d’anglais sur les prépositions de lieu · Modèle PowerPoint gratuit", "Cours d’anglais sur les prépositions de lieu"],
+    "silent-film-intertitle-thesis-defense": ["Soutenance sur les intertitres du cinéma muet · Modèle PowerPoint gratuit", "Soutenance sur les intertitres du cinéma muet"],
+    "audiology-listening-history-clinical-case": ["Cas clinique sur les situations d’écoute en audiologie · Modèle PowerPoint gratuit", "Cas clinique sur les situations d’écoute en audiologie"],
+    "fruit-sorting-computer-vision-brief": ["Vision par ordinateur pour le tri des fruits · Modèle PowerPoint gratuit", "Vision par ordinateur pour le tri des fruits"],
+    "stained-glass-window-portfolio": ["Portfolio de vitraux · Modèle PowerPoint gratuit", "Portfolio de vitraux"],
+    "version-history-product-roadmap": ["Feuille de route de l’historique des versions · Modèle PowerPoint gratuit", "Feuille de route de l’historique des versions"],
+  },
+  es: {
+    "piano-tuning-business-plan": ["Plan de negocio de afinación de pianos · Plantilla de PowerPoint gratis", "Plan de negocio de afinación de pianos"],
+    "campus-clothing-swap-app-pitch": ["Pitch de una aplicación de intercambio de ropa en el campus · Plantilla de PowerPoint gratis", "Pitch de una aplicación de intercambio de ropa en el campus"],
+    "guided-kayak-tour-company-profile": ["Perfil de una empresa de excursiones en kayak · Plantilla de PowerPoint gratis", "Perfil de una empresa de excursiones en kayak"],
+    "perfume-discovery-set-marketing-plan": ["Plan de marketing para un estuche de muestras de perfume · Plantilla de PowerPoint gratis", "Plan de marketing para un estuche de muestras de perfume"],
+    "shopfront-mural-project-proposal": ["Propuesta de mural para un escaparate · Plantilla de PowerPoint gratis", "Propuesta de mural para un escaparate"],
+    "units-per-transaction-sales-report": ["Informe de unidades por transacción · Plantilla de PowerPoint gratis", "Informe de unidades por transacción"],
+    "prepositions-of-place-english-lesson": ["Clase de inglés sobre preposiciones de lugar · Plantilla de PowerPoint gratis", "Clase de inglés sobre preposiciones de lugar"],
+    "silent-film-intertitle-thesis-defense": ["Defensa de tesis sobre los intertítulos del cine mudo · Plantilla de PowerPoint gratis", "Defensa de tesis sobre los intertítulos del cine mudo"],
+    "audiology-listening-history-clinical-case": ["Caso clínico de audiología sobre situaciones de escucha · Plantilla de PowerPoint gratis", "Caso clínico de audiología sobre situaciones de escucha"],
+    "fruit-sorting-computer-vision-brief": ["Visión artificial para clasificar frutas · Plantilla de PowerPoint gratis", "Visión artificial para clasificar frutas"],
+    "stained-glass-window-portfolio": ["Portafolio de vitrales · Plantilla de PowerPoint gratis", "Portafolio de vitrales"],
+    "version-history-product-roadmap": ["Hoja de ruta del historial de versiones · Plantilla de PowerPoint gratis", "Hoja de ruta del historial de versiones"],
+  },
+  ru: {
+    "piano-tuning-business-plan": ["Бизнес-план мастера по настройке фортепиано · Бесплатный шаблон PowerPoint", "Бизнес-план мастера по настройке фортепиано"],
+    "campus-clothing-swap-app-pitch": ["Питч приложения для обмена одеждой в кампусе · Бесплатный шаблон PowerPoint", "Питч приложения для обмена одеждой в кампусе"],
+    "guided-kayak-tour-company-profile": ["Презентация компании по организации туров на каяках · Бесплатный шаблон PowerPoint", "Презентация компании по организации туров на каяках"],
+    "perfume-discovery-set-marketing-plan": ["Маркетинговый план для набора пробников духов · Бесплатный шаблон PowerPoint", "Маркетинговый план для набора пробников духов"],
+    "shopfront-mural-project-proposal": ["Проект росписи витрины · Бесплатный шаблон PowerPoint", "Проект росписи витрины"],
+    "units-per-transaction-sales-report": ["Отчёт о среднем количестве товаров в чеке · Бесплатный шаблон PowerPoint", "Отчёт о среднем количестве товаров в чеке"],
+    "prepositions-of-place-english-lesson": ["Урок английского языка о предлогах места · Бесплатный шаблон PowerPoint", "Урок английского языка о предлогах места"],
+    "silent-film-intertitle-thesis-defense": ["Защита работы об интертитрах немого кино · Бесплатный шаблон PowerPoint", "Защита работы об интертитрах немого кино"],
+    "audiology-listening-history-clinical-case": ["Разбор анамнеза в аудиологии · Бесплатный шаблон PowerPoint", "Разбор анамнеза в аудиологии"],
+    "fruit-sorting-computer-vision-brief": ["Компьютерное зрение для сортировки фруктов · Бесплатный шаблон PowerPoint", "Компьютерное зрение для сортировки фруктов"],
+    "stained-glass-window-portfolio": ["Портфолио витражей · Бесплатный шаблон PowerPoint", "Портфолио витражей"],
+    "version-history-product-roadmap": ["Дорожная карта функции истории версий · Бесплатный шаблон PowerPoint", "Дорожная карта функции истории версий"],
+  },
+};
+
 const localized20261213Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "bouldering-gym-business-plan": ["免费抱石攀岩馆商业计划书 PowerPoint 模板", "抱石攀岩馆商业计划书"],
@@ -2344,7 +2445,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261215Names[locale]?.[template.slug] ?? localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
