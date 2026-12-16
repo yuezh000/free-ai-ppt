@@ -1,3 +1,4 @@
+import { templates20261216 } from "@/lib/templates-2026-12-16";
 import { templates20261215 } from "@/lib/templates-2026-12-15";
 import { templates20261213 } from "@/lib/templates-2026-12-13";
 import { templates20261212 } from "@/lib/templates-2026-12-12";
@@ -356,7 +357,7 @@ const originalTemplates: PptTemplate[] = [
   },
 ];
 
-export const templates: PptTemplate[] = [...originalTemplates, ...dailyTemplates, ...templates20260910, ...templates20260910Round2, ...templates20260911, ...templates20260911Round2, ...templates20260928, ...templates20261019, ...templates20261019Round2, ...templates20261020, ...templates20261021, ...templates20261110, ...templates20261112, ...templates20261113, ...templates20261117, ...templates20261124, ...templates20261125, ...templates20261126, ...templates20261127, ...templates20261128, ...templates20261129, ...templates20261130, ...templates20261201, ...templates20261202, ...templates20261203, ...templates20261205, ...templates20261206, ...templates20261207, ...templates20261208, ...templates20261209, ...templates20261210, ...templates20261211, ...templates20261212, ...templates20261213, ...templates20261215];
+export const templates: PptTemplate[] = [...originalTemplates, ...dailyTemplates, ...templates20260910, ...templates20260910Round2, ...templates20260911, ...templates20260911Round2, ...templates20260928, ...templates20261019, ...templates20261019Round2, ...templates20261020, ...templates20261021, ...templates20261110, ...templates20261112, ...templates20261113, ...templates20261117, ...templates20261124, ...templates20261125, ...templates20261126, ...templates20261127, ...templates20261128, ...templates20261129, ...templates20261130, ...templates20261201, ...templates20261202, ...templates20261203, ...templates20261205, ...templates20261206, ...templates20261207, ...templates20261208, ...templates20261209, ...templates20261210, ...templates20261211, ...templates20261212, ...templates20261213, ...templates20261215, ...templates20261216];
 
 const businessCategories = new Set(["business-plan", "pitch-deck", "company-profile", "marketing", "project-proposal", "sales-report", "product-roadmap"]);
 export const businessTemplates = templates.filter((item) => businessCategories.has(item.categorySlug));

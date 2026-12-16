@@ -2049,6 +2049,107 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261216Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "wholesale-candle-business-plan": ["免费蜡烛批发商业计划 PowerPoint 模板", "蜡烛批发商业计划"],
+    "group-trip-poll-startup-pitch": ["免费团体旅行投票应用路演 PowerPoint 模板", "团体旅行投票应用路演"],
+    "wooden-toy-workshop-company-profile": ["免费木制玩具工坊介绍 PowerPoint 模板", "木制玩具工坊介绍"],
+    "bubble-tea-loyalty-marketing-plan": ["免费珍珠奶茶集点营销计划 PowerPoint 模板", "珍珠奶茶集点营销计划"],
+    "lunchtime-chess-club-project-proposal": ["免费校园午间国际象棋社提案 PowerPoint 模板", "校园午间国际象棋社提案"],
+    "sales-cycle-length-report": ["免费销售周期分析报告 PowerPoint 模板", "销售周期分析报告"],
+    "telling-time-half-past-lesson": ["免费认识钟表与半点读法 PowerPoint 模板", "认识钟表与半点读法"],
+    "landscape-horizon-thesis-defense": ["免费风景画地平线研究答辩 PowerPoint 模板", "风景画地平线研究答辩"],
+    "meal-recall-clinical-case": ["免费膳食回顾病例讨论 PowerPoint 模板", "膳食回顾病例讨论"],
+    "library-chatbot-evaluation": ["免费图书馆 AI 聊天机器人评估 PowerPoint 模板", "图书馆 AI 聊天机器人评估"],
+    "shadow-puppet-design-portfolio": ["免费皮影偶设计作品集 PowerPoint 模板", "皮影偶设计作品集"],
+    "recurring-events-product-roadmap": ["免费日历重复日程功能路线图 PowerPoint 模板", "日历重复日程功能路线图"],
+  },
+  "zh-TW": {
+    "wholesale-candle-business-plan": ["免費蠟燭批發商業計畫 PowerPoint 範本", "蠟燭批發商業計畫"],
+    "group-trip-poll-startup-pitch": ["免費團體旅遊投票應用程式募資簡報 PowerPoint 範本", "團體旅遊投票應用程式募資簡報"],
+    "wooden-toy-workshop-company-profile": ["免費木製玩具工坊介紹 PowerPoint 範本", "木製玩具工坊介紹"],
+    "bubble-tea-loyalty-marketing-plan": ["免費珍珠奶茶集點行銷計畫 PowerPoint 範本", "珍珠奶茶集點行銷計畫"],
+    "lunchtime-chess-club-project-proposal": ["免費校園午間西洋棋社提案 PowerPoint 範本", "校園午間西洋棋社提案"],
+    "sales-cycle-length-report": ["免費銷售週期分析報告 PowerPoint 範本", "銷售週期分析報告"],
+    "telling-time-half-past-lesson": ["免費認識時鐘與半點讀法 PowerPoint 範本", "認識時鐘與半點讀法"],
+    "landscape-horizon-thesis-defense": ["免費風景畫地平線研究口試 PowerPoint 範本", "風景畫地平線研究口試"],
+    "meal-recall-clinical-case": ["免費飲食回憶訪談病例討論 PowerPoint 範本", "飲食回憶訪談病例討論"],
+    "library-chatbot-evaluation": ["免費圖書館 AI 聊天機器人評估 PowerPoint 範本", "圖書館 AI 聊天機器人評估"],
+    "shadow-puppet-design-portfolio": ["免費皮影偶設計作品集 PowerPoint 範本", "皮影偶設計作品集"],
+    "recurring-events-product-roadmap": ["免費行事曆重複活動功能藍圖 PowerPoint 範本", "行事曆重複活動功能藍圖"],
+  },
+  ja: {
+    "wholesale-candle-business-plan": ["キャンドル卸売の事業計画用の無料 PowerPoint テンプレート", "キャンドル卸売の事業計画"],
+    "group-trip-poll-startup-pitch": ["グループ旅行の日程投票アプリのピッチ用の無料 PowerPoint テンプレート", "グループ旅行の日程投票アプリのピッチ"],
+    "wooden-toy-workshop-company-profile": ["木のおもちゃ工房の会社紹介用の無料 PowerPoint テンプレート", "木のおもちゃ工房の会社紹介"],
+    "bubble-tea-loyalty-marketing-plan": ["タピオカティー店のスタンプカード販促計画用の無料 PowerPoint テンプレート", "タピオカティー店のスタンプカード販促計画"],
+    "lunchtime-chess-club-project-proposal": ["昼休みのチェスクラブ設立提案用の無料 PowerPoint テンプレート", "昼休みのチェスクラブ設立提案"],
+    "sales-cycle-length-report": ["営業サイクルの期間分析レポート用の無料 PowerPoint テンプレート", "営業サイクルの期間分析レポート"],
+    "telling-time-half-past-lesson": ["時計の読み方と「何時半」の授業用の無料 PowerPoint テンプレート", "時計の読み方と「何時半」の授業"],
+    "landscape-horizon-thesis-defense": ["風景画の地平線に関する論文発表用の無料 PowerPoint テンプレート", "風景画の地平線に関する論文発表"],
+    "meal-recall-clinical-case": ["食事の聞き取りに関する症例検討用の無料 PowerPoint テンプレート", "食事の聞き取りに関する症例検討"],
+    "library-chatbot-evaluation": ["図書館のAIチャットボット評価用の無料 PowerPoint テンプレート", "図書館のAIチャットボット評価"],
+    "shadow-puppet-design-portfolio": ["影絵人形のデザイン作品集用の無料 PowerPoint テンプレート", "影絵人形のデザイン作品集"],
+    "recurring-events-product-roadmap": ["カレンダーの繰り返し予定機能のロードマップ用の無料 PowerPoint テンプレート", "カレンダーの繰り返し予定機能のロードマップ"],
+  },
+  ko: {
+    "wholesale-candle-business-plan": ["양초 도매 사업 계획 무료 PowerPoint 템플릿", "양초 도매 사업 계획"],
+    "group-trip-poll-startup-pitch": ["단체 여행 투표 앱 투자 유치 발표 무료 PowerPoint 템플릿", "단체 여행 투표 앱 투자 유치 발표"],
+    "wooden-toy-workshop-company-profile": ["나무 장난감 공방 소개 무료 PowerPoint 템플릿", "나무 장난감 공방 소개"],
+    "bubble-tea-loyalty-marketing-plan": ["버블티 적립 카드 마케팅 계획 무료 PowerPoint 템플릿", "버블티 적립 카드 마케팅 계획"],
+    "lunchtime-chess-club-project-proposal": ["점심시간 체스 동아리 제안 무료 PowerPoint 템플릿", "점심시간 체스 동아리 제안"],
+    "sales-cycle-length-report": ["영업 주기 분석 보고서 무료 PowerPoint 템플릿", "영업 주기 분석 보고서"],
+    "telling-time-half-past-lesson": ["시계로 몇 시 반인지 읽는 수업 무료 PowerPoint 템플릿", "시계로 몇 시 반인지 읽는 수업"],
+    "landscape-horizon-thesis-defense": ["풍경화의 지평선 연구 논문 심사 무료 PowerPoint 템플릿", "풍경화의 지평선 연구 논문 심사"],
+    "meal-recall-clinical-case": ["식사 회상 면담 증례 토의 무료 PowerPoint 템플릿", "식사 회상 면담 증례 토의"],
+    "library-chatbot-evaluation": ["도서관 AI 챗봇 평가 무료 PowerPoint 템플릿", "도서관 AI 챗봇 평가"],
+    "shadow-puppet-design-portfolio": ["그림자 인형 디자인 포트폴리오 무료 PowerPoint 템플릿", "그림자 인형 디자인 포트폴리오"],
+    "recurring-events-product-roadmap": ["캘린더 반복 일정 기능 로드맵 무료 PowerPoint 템플릿", "캘린더 반복 일정 기능 로드맵"],
+  },
+  fr: {
+    "wholesale-candle-business-plan": ["Plan d’affaires pour la vente de bougies en gros – Modèle PowerPoint gratuit", "Plan d’affaires pour la vente de bougies en gros"],
+    "group-trip-poll-startup-pitch": ["Pitch d’une application de vote pour les voyages en groupe – Modèle PowerPoint gratuit", "Pitch d’une application de vote pour les voyages en groupe"],
+    "wooden-toy-workshop-company-profile": ["Présentation d’un atelier de jouets en bois – Modèle PowerPoint gratuit", "Présentation d’un atelier de jouets en bois"],
+    "bubble-tea-loyalty-marketing-plan": ["Programme de fidélité pour un bar à thé aux perles – Modèle PowerPoint gratuit", "Programme de fidélité pour un bar à thé aux perles"],
+    "lunchtime-chess-club-project-proposal": ["Projet de club d’échecs à la pause déjeuner – Modèle PowerPoint gratuit", "Projet de club d’échecs à la pause déjeuner"],
+    "sales-cycle-length-report": ["Rapport sur la durée du cycle de vente – Modèle PowerPoint gratuit", "Rapport sur la durée du cycle de vente"],
+    "telling-time-half-past-lesson": ["Apprendre à lire les demi-heures – Modèle PowerPoint gratuit", "Apprendre à lire les demi-heures"],
+    "landscape-horizon-thesis-defense": ["Soutenance sur la ligne d’horizon en peinture – Modèle PowerPoint gratuit", "Soutenance sur la ligne d’horizon en peinture"],
+    "meal-recall-clinical-case": ["Cas clinique sur le rappel alimentaire – Modèle PowerPoint gratuit", "Cas clinique sur le rappel alimentaire"],
+    "library-chatbot-evaluation": ["Évaluation d’un agent conversationnel de bibliothèque – Modèle PowerPoint gratuit", "Évaluation d’un agent conversationnel de bibliothèque"],
+    "shadow-puppet-design-portfolio": ["Portfolio de marionnettes d’ombres – Modèle PowerPoint gratuit", "Portfolio de marionnettes d’ombres"],
+    "recurring-events-product-roadmap": ["Feuille de route des événements récurrents – Modèle PowerPoint gratuit", "Feuille de route des événements récurrents"],
+  },
+  es: {
+    "wholesale-candle-business-plan": ["Plan de negocio de venta de velas al por mayor – Plantilla de PowerPoint gratuita", "Plan de negocio de venta de velas al por mayor"],
+    "group-trip-poll-startup-pitch": ["Presentación de una aplicación de votación para viajes en grupo – Plantilla de PowerPoint gratuita", "Presentación de una aplicación de votación para viajes en grupo"],
+    "wooden-toy-workshop-company-profile": ["Perfil de un taller de juguetes de madera – Plantilla de PowerPoint gratuita", "Perfil de un taller de juguetes de madera"],
+    "bubble-tea-loyalty-marketing-plan": ["Plan de fidelización para una tienda de té de burbujas – Plantilla de PowerPoint gratuita", "Plan de fidelización para una tienda de té de burbujas"],
+    "lunchtime-chess-club-project-proposal": ["Propuesta de club de ajedrez al mediodía – Plantilla de PowerPoint gratuita", "Propuesta de club de ajedrez al mediodía"],
+    "sales-cycle-length-report": ["Informe de duración del ciclo de ventas – Plantilla de PowerPoint gratuita", "Informe de duración del ciclo de ventas"],
+    "telling-time-half-past-lesson": ["Aprender a leer las horas y las medias horas – Plantilla de PowerPoint gratuita", "Aprender a leer las horas y las medias horas"],
+    "landscape-horizon-thesis-defense": ["Defensa de tesis sobre el horizonte en la pintura de paisajes – Plantilla de PowerPoint gratuita", "Defensa de tesis sobre el horizonte en la pintura de paisajes"],
+    "meal-recall-clinical-case": ["Caso clínico sobre el recordatorio alimentario – Plantilla de PowerPoint gratuita", "Caso clínico sobre el recordatorio alimentario"],
+    "library-chatbot-evaluation": ["Evaluación de un chatbot de biblioteca – Plantilla de PowerPoint gratuita", "Evaluación de un chatbot de biblioteca"],
+    "shadow-puppet-design-portfolio": ["Portafolio de títeres de sombras – Plantilla de PowerPoint gratuita", "Portafolio de títeres de sombras"],
+    "recurring-events-product-roadmap": ["Hoja de ruta de eventos recurrentes del calendario – Plantilla de PowerPoint gratuita", "Hoja de ruta de eventos recurrentes del calendario"],
+  },
+  ru: {
+    "wholesale-candle-business-plan": ["Бизнес-план оптовой продажи свечей — бесплатный шаблон PowerPoint", "Бизнес-план оптовой продажи свечей"],
+    "group-trip-poll-startup-pitch": ["Презентация приложения для выбора дат групповой поездки — бесплатный шаблон PowerPoint", "Презентация приложения для выбора дат групповой поездки"],
+    "wooden-toy-workshop-company-profile": ["Знакомство с мастерской деревянных игрушек — бесплатный шаблон PowerPoint", "Знакомство с мастерской деревянных игрушек"],
+    "bubble-tea-loyalty-marketing-plan": ["Программа лояльности для кафе бабл-ти — бесплатный шаблон PowerPoint", "Программа лояльности для кафе бабл-ти"],
+    "lunchtime-chess-club-project-proposal": ["Проект школьного шахматного клуба на большой перемене — бесплатный шаблон PowerPoint", "Проект школьного шахматного клуба на большой перемене"],
+    "sales-cycle-length-report": ["Отчёт о длительности цикла продаж — бесплатный шаблон PowerPoint", "Отчёт о длительности цикла продаж"],
+    "telling-time-half-past-lesson": ["Урок чтения времени по часам с шагом в полчаса — бесплатный шаблон PowerPoint", "Урок чтения времени по часам с шагом в полчаса"],
+    "landscape-horizon-thesis-defense": ["Защита исследования линии горизонта в пейзаже — бесплатный шаблон PowerPoint", "Защита исследования линии горизонта в пейзаже"],
+    "meal-recall-clinical-case": ["Клинический разбор пищевого анамнеза — бесплатный шаблон PowerPoint", "Клинический разбор пищевого анамнеза"],
+    "library-chatbot-evaluation": ["Оценка библиотечного ИИ-чат-бота — бесплатный шаблон PowerPoint", "Оценка библиотечного ИИ-чат-бота"],
+    "shadow-puppet-design-portfolio": ["Портфолио кукол для театра теней — бесплатный шаблон PowerPoint", "Портфолио кукол для театра теней"],
+    "recurring-events-product-roadmap": ["Дорожная карта повторяющихся событий календаря — бесплатный шаблон PowerPoint", "Дорожная карта повторяющихся событий календаря"],
+  },
+};
+
 const localized20261215Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "piano-tuning-business-plan": ["免费钢琴调律服务商业计划 PowerPoint 模板", "钢琴调律服务商业计划"],
@@ -2445,7 +2546,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261215Names[locale]?.[template.slug] ?? localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  const names = localized20261216Names[locale]?.[template.slug] ?? localized20261215Names[locale]?.[template.slug] ?? localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
