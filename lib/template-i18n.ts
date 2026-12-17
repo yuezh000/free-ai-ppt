@@ -2545,7 +2545,72 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
   },
 };
 
+const subjects20261217: Record<string, Record<Exclude<Locale, "en">, string>> = {
+  "event-photo-booth-business-plan": {
+    "zh-CN": "活动拍照亭租赁商业计划", "zh-TW": "活動拍照亭租賃商業計畫", ja: "イベント用フォトブースのレンタル事業計画", ko: "행사 포토부스 대여 사업 계획",
+    fr: "Plan d’affaires de location de bornes photo", es: "Plan de negocio de alquiler de fotomatones", ru: "Бизнес-план аренды фотобудок",
+  },
+  "tennis-court-scheduler-startup-pitch": {
+    "zh-CN": "网球赛事排程应用融资路演", "zh-TW": "網球賽事排程應用募資簡報", ja: "テニス大会日程調整アプリの投資家向けピッチ", ko: "테니스 대회 일정 관리 앱 투자 제안",
+    fr: "Pitch d’une application de planification de tournois de tennis", es: "Pitch de una aplicación para programar torneos de tenis", ru: "Презентация приложения для планирования теннисных турниров",
+  },
+  "aquarium-maintenance-company-profile": {
+    "zh-CN": "水族箱养护公司介绍", "zh-TW": "水族箱維護公司簡介", ja: "水槽メンテナンス会社の紹介", ko: "수족관 관리 업체 소개",
+    fr: "Présentation d’une entreprise d’entretien d’aquariums", es: "Perfil de empresa de mantenimiento de acuarios", ru: "Презентация компании по обслуживанию аквариумов",
+  },
+  "roller-rink-beginner-night-marketing-plan": {
+    "zh-CN": "轮滑场新手之夜营销计划", "zh-TW": "溜冰場新手之夜行銷計畫", ja: "ローラースケート初心者向けイベントの販促計画", ko: "롤러스케이트장 초보자 행사 마케팅 계획",
+    fr: "Plan marketing pour une soirée d’initiation au roller", es: "Plan de marketing para una noche de iniciación al patinaje", ru: "Маркетинговый план вечера для начинающих роллеров",
+  },
+  "ukulele-lending-project-proposal": {
+    "zh-CN": "尤克里里外借项目提案", "zh-TW": "烏克麗麗借用計畫提案", ja: "ウクレレ貸出プロジェクトの提案", ko: "우쿨렐레 대여 사업 제안",
+    fr: "Projet de prêt de ukulélés", es: "Propuesta de préstamo de ukeleles", ru: "Проект проката укулеле",
+  },
+  "sales-quota-attainment-report": {
+    "zh-CN": "销售目标达成率报告", "zh-TW": "銷售目標達成率報告", ja: "販売目標の達成率レポート", ko: "판매 목표 달성률 보고서",
+    fr: "Rapport sur le taux d’atteinte des objectifs de vente", es: "Informe de cumplimiento de la cuota de ventas", ru: "Отчёт о выполнении плана продаж",
+  },
+  "moon-phases-light-and-view-lesson": {
+    "zh-CN": "月相变化科学课", "zh-TW": "月相變化自然科學課", ja: "月の満ち欠けの理科授業", ko: "달의 위상 변화 과학 수업",
+    fr: "Leçon de sciences sur les phases de la Lune", es: "Clase de ciencias sobre las fases de la Luna", ru: "Урок о фазах Луны",
+  },
+  "comic-sound-lettering-thesis-defense": {
+    "zh-CN": "漫画拟声字设计论文答辩", "zh-TW": "漫畫擬聲字設計論文口試", ja: "漫画の描き文字に関する論文審査", ko: "만화 효과음 레터링 논문 심사",
+    fr: "Soutenance sur le lettrage des onomatopées en bande dessinée", es: "Defensa de tesis sobre la rotulación de onomatopeyas en el cómic", ru: "Защита работы об оформлении звуковых эффектов в комиксах",
+  },
+  "smell-change-history-clinical-case": {
+    "zh-CN": "嗅觉变化病史采集教学病例", "zh-TW": "嗅覺變化病史詢問教學病例", ja: "嗅覚の変化を聞き取る問診症例", ko: "후각 변화 병력 청취 교육 증례",
+    fr: "Cas clinique sur l’évolution de l’odorat", es: "Caso clínico sobre cambios en el olfato", ru: "Клинический случай изменения обоняния",
+  },
+  "bird-call-detection-ai-review": {
+    "zh-CN": "鸟鸣检测 AI 评估", "zh-TW": "鳥鳴偵測 AI 評估", ja: "鳥の鳴き声を検出する AI の評価", ko: "새소리 감지 AI 평가",
+    fr: "Évaluation de la détection des chants d’oiseaux par IA", es: "Evaluación de IA para detectar cantos de aves", ru: "Оценка ИИ для обнаружения птичьих голосов",
+  },
+  "snail-mascot-character-design-portfolio": {
+    "zh-CN": "蜗牛吉祥物角色设计作品集", "zh-TW": "蝸牛吉祥物角色設計作品集", ja: "カタツムリのマスコットデザイン作品集", ko: "달팽이 마스코트 디자인 포트폴리오",
+    fr: "Portfolio de création d’une mascotte escargot", es: "Portafolio de diseño de una mascota caracol", ru: "Портфолио дизайна персонажа-улитки",
+  },
+  "save-for-later-cart-product-roadmap": {
+    "zh-CN": "购物车稍后购买功能路线图", "zh-TW": "購物車稍後購買功能藍圖", ja: "カートの「あとで買う」機能のロードマップ", ko: "장바구니 나중에 구매 기능 로드맵",
+    fr: "Feuille de route de la fonction « Garder pour plus tard »", es: "Hoja de ruta de la función «Guardar para después»", ru: "Дорожная карта функции «Отложить на потом»",
+  },
+};
+
+const freeTitle20261217: Record<Exclude<Locale, "en">, (subject: string) => string> = {
+  "zh-CN": subject => `免费${subject} PowerPoint 模板`,
+  "zh-TW": subject => `免費${subject} PowerPoint 範本`,
+  ja: subject => `${subject}用の無料 PowerPoint テンプレート`,
+  ko: subject => `${subject} 무료 PowerPoint 템플릿`,
+  fr: subject => `${subject} – Modèle PowerPoint gratuit`,
+  es: subject => `${subject} – Plantilla de PowerPoint gratuita`,
+  ru: subject => `${subject} — бесплатный шаблон PowerPoint`,
+};
+
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
+  if (locale !== "en" && Object.hasOwn(subjects20261217, template.slug)) {
+    const shortName = subjects20261217[template.slug][locale];
+    return { name: freeTitle20261217[locale](shortName), shortName };
+  }
   const names = localized20261216Names[locale]?.[template.slug] ?? localized20261215Names[locale]?.[template.slug] ?? localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }

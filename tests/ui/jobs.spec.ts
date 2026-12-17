@@ -180,7 +180,9 @@ test("completed task exposes a PPTX download and an HTML viewer",async({page})=>
   await expect(page.getByTestId("queue-job-ready-download-pptx")).toHaveText(/Download PPTX/);
   await expect(page.getByTestId("queue-job-ready-view-html")).toHaveText(/View HTML/);
   await page.getByTestId("queue-job-ready-view-html").click();
+  // The click starts a fetch. Wait for the browser to parse its response and open the link.
+  await expect.poll(() => page.evaluate(() =>
+    (window as typeof window & { __lastOutputLink?: { href: string; target: string; download: string } }).__lastOutputLink
+  )).toEqual({href:"https://blob.test/freeaippt-job-ready.html",target:"_blank",download:""});
   expect(htmlAuthorized).toBe(true);
-  const opened=await page.evaluate(()=>(window as typeof window&{__lastOutputLink?:{href:string;target:string;download:string}}).__lastOutputLink);
-  expect(opened).toEqual({href:"https://blob.test/freeaippt-job-ready.html",target:"_blank",download:""});
 });
