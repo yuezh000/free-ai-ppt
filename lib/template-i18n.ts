@@ -2545,7 +2545,7 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
   },
 };
 
-const subjects20261217: Record<string, Record<Exclude<Locale, "en">, string>> = {
+const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = {
   "event-photo-booth-business-plan": {
     "zh-CN": "活动拍照亭租赁商业计划", "zh-TW": "活動拍照亭租賃商業計畫", ja: "イベント用フォトブースのレンタル事業計画", ko: "행사 포토부스 대여 사업 계획",
     fr: "Plan d’affaires de location de bornes photo", es: "Plan de negocio de alquiler de fotomatones", ru: "Бизнес-план аренды фотобудок",
@@ -2594,9 +2594,57 @@ const subjects20261217: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "购物车稍后购买功能路线图", "zh-TW": "購物車稍後購買功能藍圖", ja: "カートの「あとで買う」機能のロードマップ", ko: "장바구니 나중에 구매 기능 로드맵",
     fr: "Feuille de route de la fonction « Garder pour plus tard »", es: "Hoja de ruta de la función «Guardar para después»", ru: "Дорожная карта функции «Отложить на потом»",
   },
+  "indoor-mini-golf-business-plan": {
+    "zh-CN": "室内迷你高尔夫商业计划", "zh-TW": "室內迷你高爾夫商業計畫", ja: "屋内ミニゴルフ場の事業計画", ko: "실내 미니 골프장 사업 계획",
+    fr: "Plan d’affaires pour un minigolf couvert", es: "Plan de negocio para un minigolf cubierto", ru: "Бизнес-план крытого мини-гольфа",
+  },
+  "airport-lost-luggage-startup-pitch": {
+    "zh-CN": "机场行李找回创业路演", "zh-TW": "機場行李協尋創業簡報", ja: "空港の手荷物捜索サービスの事業提案", ko: "공항 수하물 찾기 스타트업 투자 제안",
+    fr: "Pitch de startup pour retrouver les bagages à l’aéroport", es: "Presentación de una startup de localización de equipaje", ru: "Презентация стартапа по поиску багажа в аэропорту",
+  },
+  "office-relocation-company-profile": {
+    "zh-CN": "办公室搬迁公司介绍", "zh-TW": "辦公室搬遷公司簡介", ja: "オフィス移転会社の紹介", ko: "사무실 이전 업체 소개",
+    fr: "Présentation d’une entreprise de déménagement de bureaux", es: "Perfil de empresa de mudanzas de oficinas", ru: "Презентация компании по переезду офисов",
+  },
+  "kite-festival-workshop-marketing-plan": {
+    "zh-CN": "风筝节亲子工坊营销计划", "zh-TW": "風箏節親子工作坊行銷計畫", ja: "凧まつりの親子教室の集客計画", ko: "연 축제 가족 체험 행사 홍보 계획",
+    fr: "Plan marketing pour un atelier de festival de cerfs-volants", es: "Plan de marketing para un taller en un festival de cometas", ru: "Маркетинговый план мастерской на фестивале воздушных змеев",
+  },
+  "campus-bike-pump-station-proposal": {
+    "zh-CN": "校园自行车打气站项目提案", "zh-TW": "校園自行車打氣站計畫提案", ja: "学内の自転車用空気入れ設置計画", ko: "교내 자전거 공기 주입소 설치 제안",
+    fr: "Projet de station de gonflage pour vélos sur le campus", es: "Proyecto de estación de inflado de bicicletas en el campus", ru: "Проект велонасосной станции в кампусе",
+  },
+  "new-vs-returning-customer-sales-report": {
+    "zh-CN": "新老客户销售额对比报告", "zh-TW": "新舊客戶銷售額比較報告", ja: "新規顧客とリピーターの売上比較", ko: "신규 고객과 재구매 고객 매출 비교 보고서",
+    fr: "Rapport des ventes aux nouveaux clients et aux clients fidèles", es: "Informe de ventas a clientes nuevos y recurrentes", ru: "Отчёт о продажах новым и постоянным клиентам",
+  },
+  "closed-compound-words-english-lesson": {
+    "zh-CN": "英语合成词连写课", "zh-TW": "英文複合字連寫教案", ja: "英語の一語で書く複合語の授業", ko: "붙여 쓰는 영어 합성어 수업",
+    fr: "Leçon d’anglais sur les mots composés soudés", es: "Clase de inglés sobre palabras compuestas sin espacio", ru: "Урок английского о сложных словах со слитным написанием",
+  },
+  "dance-stage-entrances-thesis-defense": {
+    "zh-CN": "舞蹈登场方位研究论文答辩", "zh-TW": "舞蹈出場方位研究論文口試", ja: "舞台への登場位置を扱う舞踊研究の論文審査", ko: "무용수의 무대 등장 방향에 관한 논문 심사",
+    fr: "Soutenance sur les entrées en scène en danse", es: "Defensa de tesis sobre las entradas en escena en danza", ru: "Защита работы о выходах танцовщиков на сцену",
+  },
+  "interpreter-assisted-history-clinical-case": {
+    "zh-CN": "口译协助病史采集教学病例", "zh-TW": "口譯協助病史詢問教學病例", ja: "通訳を介した問診の教育症例", ko: "통역을 통한 병력 청취 교육 사례",
+    fr: "Cas clinique sur l’entretien avec interprète", es: "Caso clínico de anamnesis con intérprete", ru: "Учебный случай сбора анамнеза с переводчиком",
+  },
+  "near-duplicate-photo-ai-review": {
+    "zh-CN": "AI 近重复照片检测评估", "zh-TW": "AI 相似照片偵測評估", ja: "AIによる類似写真検出の評価", ko: "AI 유사 사진 탐지 평가",
+    fr: "Évaluation de la détection de photos quasi identiques par IA", es: "Evaluación de IA para detectar fotos casi duplicadas", ru: "Оценка ИИ для поиска почти одинаковых фотографий",
+  },
+  "pop-up-book-paper-engineering-portfolio": {
+    "zh-CN": "立体书纸艺设计作品集", "zh-TW": "立體書紙藝設計作品集", ja: "飛び出す絵本のデザイン作品集", ko: "팝업북 종이 공예 디자인 포트폴리오",
+    fr: "Portfolio de création de livres animés en papier", es: "Portafolio de diseño de libros desplegables", ru: "Портфолио дизайнера книжек-панорам",
+  },
+  "reader-dark-mode-product-roadmap": {
+    "zh-CN": "阅读应用深色模式产品路线图", "zh-TW": "閱讀應用程式深色模式產品藍圖", ja: "読書アプリのダークモード開発ロードマップ", ko: "독서 앱 다크 모드 제품 로드맵",
+    fr: "Feuille de route du mode sombre d’une liseuse", es: "Hoja de ruta del modo oscuro de una aplicación de lectura", ru: "План внедрения тёмной темы в приложении для чтения",
+  },
 };
 
-const freeTitle20261217: Record<Exclude<Locale, "en">, (subject: string) => string> = {
+const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
   "zh-CN": subject => `免费${subject} PowerPoint 模板`,
   "zh-TW": subject => `免費${subject} PowerPoint 範本`,
   ja: subject => `${subject}用の無料 PowerPoint テンプレート`,
@@ -2607,9 +2655,9 @@ const freeTitle20261217: Record<Exclude<Locale, "en">, (subject: string) => stri
 };
 
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  if (locale !== "en" && Object.hasOwn(subjects20261217, template.slug)) {
-    const shortName = subjects20261217[template.slug][locale];
-    return { name: freeTitle20261217[locale](shortName), shortName };
+  if (locale !== "en" && Object.hasOwn(templateSubjects, template.slug)) {
+    const shortName = templateSubjects[template.slug][locale];
+    return { name: formatFreeTemplateTitle[locale](shortName), shortName };
   }
   const names = localized20261216Names[locale]?.[template.slug] ?? localized20261215Names[locale]?.[template.slug] ?? localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };

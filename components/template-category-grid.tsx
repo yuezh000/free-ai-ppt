@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { localizePath, type Locale } from "@/lib/i18n";
 import { localizedCategoryName } from "@/lib/template-i18n";
@@ -23,10 +22,12 @@ export function TemplateCategoryGrid({ locale = "en" }: { locale?: Locale }) {
       const categoryTemplates = templates.filter((item) => item.categorySlug === category.slug);
       const template = categoryTemplates[categoryTemplates.length - 1];
       if (!template) return null;
-      return <Link data-testid={`template-category-${category.slug}`} href={localizePath(locale, `/templates/${category.slug}`)} className="template-category-card" key={category.slug}>
+      // Load the exported document even when clicked before the directory
+      // finishes hydrating. Client navigation can leave both pages' metadata.
+      return <a data-testid={`template-category-${category.slug}`} href={localizePath(locale, `/templates/${category.slug}`)} className="template-category-card" key={category.slug}>
         <Image src={`/templates/previews/${template.slug}/01.jpg`} alt="" width={480} height={270} />
         <div><small>{t.count(categoryTemplates.length)}</small><h3>{localizedCategoryName(category, locale)}</h3><p>{category.description}</p><span>{t.open}<ArrowRight size={14} /></span></div>
-      </Link>;
+      </a>;
     })}
   </div>;
 }
