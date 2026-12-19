@@ -2642,6 +2642,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "阅读应用深色模式产品路线图", "zh-TW": "閱讀應用程式深色模式產品藍圖", ja: "読書アプリのダークモード開発ロードマップ", ko: "독서 앱 다크 모드 제품 로드맵",
     fr: "Feuille de route du mode sombre d’une liseuse", es: "Hoja de ruta del modo oscuro de una aplicación de lectura", ru: "План внедрения тёмной темы в приложении для чтения",
   },
+  "walk-in-barbershop-business-plan": {
+    "zh-CN": "免预约理发店商业计划", "zh-TW": "免預約理髮店商業計畫", ja: "予約不要の理容店の事業計画", ko: "예약 없이 방문하는 이발소 사업 계획",
+    fr: "Plan d’affaires pour un salon de barbier sans rendez-vous", es: "Plan de negocio para una barbería sin cita", ru: "Бизнес-план барбершопа без предварительной записи",
+  },
+  "restaurant-bill-splitting-app-pitch": {
+    "zh-CN": "餐厅分账应用创业路演", "zh-TW": "餐廳分帳應用程式創業簡報", ja: "飲食店向け割り勘アプリの事業提案", ko: "식당 더치페이 앱 투자 제안",
+    fr: "Pitch d’une application de partage de l’addition au restaurant", es: "Presentación de una aplicación para dividir la cuenta en restaurantes", ru: "Презентация приложения для разделения счёта в ресторане",
+  },
+  "office-plant-leasing-company-profile": {
+    "zh-CN": "办公室绿植租赁公司介绍", "zh-TW": "辦公室植栽租賃公司簡介", ja: "オフィス向け観葉植物レンタル会社の紹介", ko: "사무실 식물 대여 업체 소개",
+    fr: "Présentation d’une entreprise de location de plantes de bureau", es: "Perfil de empresa de alquiler de plantas para oficinas", ru: "Презентация компании по аренде растений для офиса",
+  },
+  "short-film-submissions-marketing-plan": {
+    "zh-CN": "短片电影节征片营销计划", "zh-TW": "短片影展徵件行銷計畫", ja: "短編映画祭の作品募集プロモーション計画", ko: "단편 영화제 출품작 모집 홍보 계획",
+    fr: "Plan de communication pour un appel à courts métrages", es: "Plan de difusión de una convocatoria de cortometrajes", ru: "План продвижения открытого конкурса короткометражных фильмов",
+  },
+  "park-trail-map-redesign-proposal": {
+    "zh-CN": "公园步道地图改版项目提案", "zh-TW": "公園步道地圖改版計畫提案", ja: "公園の散策マップ改訂提案", ko: "공원 산책로 지도 개선 제안",
+    fr: "Projet de refonte de la carte des sentiers d’un parc", es: "Propuesta de rediseño del mapa de senderos de un parque", ru: "Проект обновления карты парковых троп",
+  },
+  "hourly-retail-sales-report": {
+    "zh-CN": "零售门店分时销售报告", "zh-TW": "零售門市分時銷售報告", ja: "小売店の時間帯別売上レポート", ko: "소매점 시간대별 매출 보고서",
+    fr: "Rapport des ventes en magasin par heure", es: "Informe de ventas en tienda por hora", ru: "Отчёт о почасовых продажах в магазине",
+  },
+  "polygon-sorting-math-lesson": {
+    "zh-CN": "多边形分类数学课", "zh-TW": "多邊形分類數學課", ja: "多角形を見分ける算数の授業", ko: "다각형 분류 수학 수업",
+    fr: "Leçon de mathématiques sur le classement des polygones", es: "Clase de matemáticas sobre clasificación de polígonos", ru: "Урок математики о классификации многоугольников",
+  },
+  "poetic-refrain-thesis-defense": {
+    "zh-CN": "诗歌叠句研究论文答辩", "zh-TW": "詩歌疊句研究論文口試", ja: "詩のリフレインに関する論文審査", ko: "시의 후렴구 연구 논문 심사",
+    fr: "Soutenance de mémoire sur le refrain en poésie", es: "Defensa de tesis sobre el estribillo en la poesía", ru: "Защита работы о рефрене в поэзии",
+  },
+  "post-fracture-home-access-clinical-case": {
+    "zh-CN": "骨折后居家出入访谈教学病例", "zh-TW": "骨折後居家出入訪談教學病例", ja: "骨折後の自宅への出入りを聞き取る教育症例", ko: "골절 후 주거지 출입 환경 면담 교육 사례",
+    fr: "Cas clinique sur l’accès au domicile après une fracture", es: "Caso clínico sobre el acceso al domicilio tras una fractura", ru: "Учебный клинический случай о доступе в жильё после перелома",
+  },
+  "text-to-speech-pronunciation-ai-review": {
+    "zh-CN": "AI 语音合成发音评估", "zh-TW": "AI 語音合成發音評估", ja: "AI音声合成の発音評価", ko: "AI 음성 합성 발음 평가",
+    fr: "Évaluation de la prononciation en synthèse vocale par IA", es: "Evaluación de la pronunciación en la síntesis de voz con IA", ru: "Оценка произношения при синтезе речи с помощью ИИ",
+  },
+  "millinery-hat-design-portfolio": {
+    "zh-CN": "帽饰设计作品集", "zh-TW": "帽飾設計作品集", ja: "帽子デザインのポートフォリオ", ko: "모자 디자인 포트폴리오",
+    fr: "Portfolio de création de chapeaux", es: "Portafolio de diseño de sombreros", ru: "Портфолио дизайнера шляп",
+  },
+  "email-undo-send-product-roadmap": {
+    "zh-CN": "邮件撤销发送功能路线图", "zh-TW": "郵件取消傳送功能藍圖", ja: "メール送信取り消し機能のロードマップ", ko: "이메일 발송 취소 기능 로드맵",
+    fr: "Feuille de route pour l’annulation de l’envoi d’un e-mail", es: "Hoja de ruta para deshacer el envío de correos", ru: "План разработки функции отмены отправки писем",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
@@ -2665,6 +2713,6 @@ export function localizedTemplateName(template: PptTemplate, locale: Locale) {
 
 export function localizedCategoryName(category: TemplateCategory, locale: Locale) {
   const templateSlug = `${category.slug}-presentation`;
-  const exceptions: Record<string, string> = { "business-plan": "business-plan-presentation", "pitch-deck": "startup-pitch-deck", "company-profile": "company-profile-presentation", education: "lesson-plan-presentation", medical: "clinical-case-presentation", portfolio: "creative-portfolio-presentation" };
+  const exceptions: Record<string, string> = { "business-plan": "business-plan-presentation", "pitch-deck": "startup-pitch-deck", "company-profile": "company-profile-presentation", marketing: "marketing-plan-presentation", education: "lesson-plan-presentation", medical: "clinical-case-presentation", portfolio: "creative-portfolio-presentation" };
   return localizedNames[locale]?.[exceptions[category.slug] ?? templateSlug]?.[1] ?? category.name;
 }
