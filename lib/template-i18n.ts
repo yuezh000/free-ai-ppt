@@ -2690,6 +2690,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "邮件撤销发送功能路线图", "zh-TW": "郵件取消傳送功能藍圖", ja: "メール送信取り消し機能のロードマップ", ko: "이메일 발송 취소 기능 로드맵",
     fr: "Feuille de route pour l’annulation de l’envoi d’un e-mail", es: "Hoja de ruta para deshacer el envío de correos", ru: "План разработки функции отмены отправки писем",
   },
+  "self-service-car-wash-business-plan": {
+    "zh-CN": "自助洗车场商业计划", "zh-TW": "自助洗車場商業計畫", ja: "セルフ洗車場の事業計画", ko: "셀프 세차장 사업 계획",
+    fr: "Plan d’affaires pour une station de lavage en libre-service", es: "Plan de negocio de un autolavado de autoservicio", ru: "Бизнес-план автомойки самообслуживания",
+  },
+  "umbrella-sharing-startup-pitch": {
+    "zh-CN": "共享雨伞创业路演", "zh-TW": "共享雨傘創業募資簡報", ja: "傘シェアリング事業の投資家向けピッチ", ko: "우산 공유 서비스 투자 제안",
+    fr: "Pitch d’un service de parapluies partagés", es: "Presentación para inversores de un servicio de paraguas compartidos", ru: "Презентация сервиса проката зонтов для инвесторов",
+  },
+  "custom-sneaker-studio-company-profile": {
+    "zh-CN": "球鞋手绘定制工作室介绍", "zh-TW": "手繪球鞋客製工作室簡介", ja: "スニーカーペイント工房の会社紹介", ko: "운동화 커스텀 스튜디오 소개",
+    fr: "Présentation d’un atelier de personnalisation de baskets", es: "Perfil de un estudio de zapatillas personalizadas", ru: "Презентация студии росписи кроссовок",
+  },
+  "popcorn-flavor-vote-marketing-plan": {
+    "zh-CN": "爆米花口味投票营销计划", "zh-TW": "爆米花口味票選行銷計畫", ja: "ポップコーンの味を選ぶ投票キャンペーン企画", ko: "팝콘 맛 투표 마케팅 계획",
+    fr: "Plan marketing pour élire un parfum de pop-corn", es: "Plan de marketing para votar el sabor de las palomitas", ru: "Маркетинговый план голосования за вкус попкорна",
+  },
+  "public-bottle-refill-station-proposal": {
+    "zh-CN": "公共饮水补给站项目提案", "zh-TW": "公共飲水補給站計畫提案", ja: "公共給水スポットの設置提案", ko: "공공 물병 급수대 설치 제안",
+    fr: "Projet de fontaine publique pour remplir les gourdes", es: "Propuesta de fuente pública para rellenar botellas", ru: "Проект установки питьевого фонтанчика для наполнения бутылок",
+  },
+  "price-volume-variance-sales-report": {
+    "zh-CN": "销售收入量价差异分析报告", "zh-TW": "銷售收入量價差異分析報告", ja: "売上高の価格差異・数量差異分析レポート", ko: "매출 가격 및 판매량 차이 분석 보고서",
+    fr: "Rapport sur les effets prix et volume sur les ventes", es: "Informe de ventas por variación de precio y volumen", ru: "Отчёт о влиянии цены и объёма продаж на выручку",
+  },
+  "plane-mirror-reflection-science-lesson": {
+    "zh-CN": "平面镜反射科学课", "zh-TW": "平面鏡反射自然課", ja: "平面鏡による光の反射の授業", ko: "평면거울의 빛 반사 과학 수업",
+    fr: "Cours sur la réflexion de la lumière par un miroir plan", es: "Clase de reflexión de la luz en un espejo plano", ru: "Урок об отражении света от плоского зеркала",
+  },
+  "negative-space-abstract-art-thesis-defense": {
+    "zh-CN": "抽象艺术中的负空间论文答辩", "zh-TW": "抽象藝術中的負空間論文口試", ja: "抽象芸術のネガティブスペースに関する論文発表", ko: "추상 미술의 여백에 관한 논문 심사 발표",
+    fr: "Soutenance sur l’espace négatif en art abstrait", es: "Defensa de tesis sobre el espacio negativo en el arte abstracto", ru: "Защита работы о негативном пространстве в абстрактном искусстве",
+  },
+  "knee-pain-laterality-clinical-case": {
+    "zh-CN": "膝痛侧别记录临床病例讨论", "zh-TW": "膝痛側別紀錄臨床個案討論", ja: "膝痛の左右の記録をめぐる症例検討", ko: "무릎 통증의 좌우 기록에 관한 임상 사례",
+    fr: "Cas clinique sur la latéralité d’une douleur au genou", es: "Caso clínico sobre la lateralidad del dolor de rodilla", ru: "Клинический разбор уточнения стороны боли в колене",
+  },
+  "text-to-image-spatial-prompt-evaluation": {
+    "zh-CN": "文生图 AI 空间关系提示词评测", "zh-TW": "文字生成圖片 AI 空間關係提示詞評測", ja: "画像生成AIの位置関係プロンプト評価", ko: "이미지 생성 AI의 공간 관계 프롬프트 평가",
+    fr: "Évaluation des consignes spatiales en génération d’images par IA", es: "Evaluación de instrucciones espaciales para generar imágenes con IA", ru: "Оценка пространственных подсказок для генерации изображений с помощью ИИ",
+  },
+  "vinyl-record-sleeve-design-portfolio": {
+    "zh-CN": "黑胶唱片封套设计作品集", "zh-TW": "黑膠唱片封套設計作品集", ja: "レコードジャケットデザインの作品集", ko: "바이닐 레코드 재킷 디자인 포트폴리오",
+    fr: "Portfolio de pochettes de disques vinyles", es: "Portafolio de diseño de fundas de vinilo", ru: "Портфолио дизайна конвертов для виниловых пластинок",
+  },
+  "continue-watching-product-roadmap": {
+    "zh-CN": "视频跨设备续播产品路线图", "zh-TW": "影片跨裝置續播產品藍圖", ja: "デバイス間の動画再生引き継ぎロードマップ", ko: "기기 간 동영상 이어보기 제품 로드맵",
+    fr: "Feuille de route pour la reprise de lecture entre appareils", es: "Hoja de ruta para reanudar vídeos en otro dispositivo", ru: "Дорожная карта продолжения просмотра на другом устройстве",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {

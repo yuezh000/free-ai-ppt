@@ -27,7 +27,8 @@ render_template() {
   mkdir -p "$output_dir"
   for page in 1 2 3 4 5 6 7 8; do
     padded="$(printf '%02d' "$page")"
-    pdftoppm -f "$page" -l "$page" -singlefile -jpeg -jpegopt quality=90 -r 144 "$pdf" "$output_dir/$padded"
+    # LibreOffice can round the PDF width slightly above 960 pt, adding a pixel at 144 dpi.
+    pdftoppm -f "$page" -l "$page" -singlefile -jpeg -jpegopt quality=90 -scale-to-x 1920 -scale-to-y 1080 "$pdf" "$output_dir/$padded"
   done
 }
 
