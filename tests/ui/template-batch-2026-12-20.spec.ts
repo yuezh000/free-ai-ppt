@@ -109,9 +109,11 @@ test("December 20 · one deck per category with dated sitemap entries in every l
   expect(dates.size).toBe(expectedInventory.sitemapUrls);
   for (const lang of languages) {
     for (const { slug, categorySlug } of decks) {
-      for (const path of [categorySlug, slug]) {
-        expect(dates.get(origin + directory(lang) + path)).toMatch(/^2026-12-20T/);
-      }
+      const root = origin + directory(lang);
+      expect(dates.get(root + slug)).toMatch(/^2026-12-20T/);
+      // Shared category pages change with the catalog, while detail dates stay fixed.
+      expect(dates.get(root + categorySlug)).toBe(dates.get(root.slice(0, -1)));
+      expect(dates.get(root + categorySlug)! >= dates.get(root + slug)!).toBe(true);
     }
   }
 });

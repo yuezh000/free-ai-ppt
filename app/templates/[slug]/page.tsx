@@ -9,6 +9,7 @@ import { TemplateGallery } from "@/components/template-gallery";
 import { languageAlternates } from "@/lib/i18n";
 import { templateSeoCopy } from "@/lib/seo-i18n";
 import { SITE_URL } from "@/lib/site";
+import { templatePreviewSize } from "@/lib/template-preview";
 import { getTemplate, getTemplateCategory, templateCategories, templates } from "@/lib/templates";
 
 export function generateStaticParams() { return [...templateCategories.map(({ slug }) => ({ slug })), ...templates.map(({ slug }) => ({ slug }))]; }
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const route = `/templates/${template.slug}`;
   const title = `${template.name}: Free Download | FreeAIPPT`;
   const image = `/templates/previews/${template.slug}/01.jpg`;
-  return { title, description: template.description, keywords: [`${template.shortName.toLowerCase()} ppt template free`, `${template.shortName.toLowerCase()} powerpoint template`, "free editable ppt template"], authors: [{ name: "FreeAIPPT", url: SITE_URL }], creator: "FreeAIPPT", publisher: "FreeAIPPT", alternates: { canonical: route, languages: { ...languageAlternates(route), "x-default": route } }, openGraph: { title, description: template.description, type: "website", url: route, siteName: "FreeAIPPT", locale: "en_US", images: [{ url: image, width: 1600, height: 900, alt: `${template.name} cover` }] }, twitter: { card: "summary_large_image", title, description: template.description, images: [image] } };
+  return { title, description: template.description, keywords: [`${template.shortName.toLowerCase()} ppt template free`, `${template.shortName.toLowerCase()} powerpoint template`, "free editable ppt template"], authors: [{ name: "FreeAIPPT", url: SITE_URL }], creator: "FreeAIPPT", publisher: "FreeAIPPT", alternates: { canonical: route, languages: { ...languageAlternates(route), "x-default": route } }, openGraph: { title, description: template.description, type: "website", url: route, siteName: "FreeAIPPT", locale: "en_US", images: [{ url: image, ...templatePreviewSize(template), alt: `${template.name} cover` }] }, twitter: { card: "summary_large_image", title, description: template.description, images: [image] } };
 }
 
 export default async function TemplatePage({ params }: { params: Promise<{ slug: string }> }) {

@@ -2738,6 +2738,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "视频跨设备续播产品路线图", "zh-TW": "影片跨裝置續播產品藍圖", ja: "デバイス間の動画再生引き継ぎロードマップ", ko: "기기 간 동영상 이어보기 제품 로드맵",
     fr: "Feuille de route pour la reprise de lecture entre appareils", es: "Hoja de ruta para reanudar vídeos en otro dispositivo", ru: "Дорожная карта продолжения просмотра на другом устройстве",
   },
+  "wedding-cake-studio-business-plan": {
+    "zh-CN": "婚礼蛋糕工作室商业计划", "zh-TW": "婚禮蛋糕工作室商業計畫", ja: "ウェディングケーキ工房の事業計画", ko: "웨딩 케이크 공방 사업 계획",
+    fr: "Plan d’affaires pour un atelier de gâteaux de mariage", es: "Plan de negocio de un taller de tartas de boda", ru: "Бизнес-план мастерской свадебных тортов",
+  },
+  "live-qa-queue-startup-pitch": {
+    "zh-CN": "线上活动问答排队工具融资路演", "zh-TW": "線上活動問答排隊工具募資簡報", ja: "オンライン質疑応答の順番管理ツールの投資家向けピッチ", ko: "온라인 행사 질의응답 순서 관리 서비스 투자 제안",
+    fr: "Pitch d’un outil de gestion de la parole en ligne", es: "Pitch de una aplicación para gestionar turnos de preguntas en directo", ru: "Презентация стартапа по управлению очередью вопросов в эфире",
+  },
+  "honey-packing-company-profile": {
+    "zh-CN": "蜂蜜分装公司介绍", "zh-TW": "蜂蜜分裝公司簡介", ja: "はちみつ瓶詰め会社の紹介", ko: "꿀 소분 포장 회사 소개",
+    fr: "Présentation d’une entreprise de mise en pot de miel", es: "Perfil de una empresa de envasado de miel", ru: "Презентация компании по фасовке мёда",
+  },
+  "paddleboard-demo-marketing-plan": {
+    "zh-CN": "桨板体验活动营销计划", "zh-TW": "立槳體驗活動行銷計畫", ja: "パドルボードの店頭体験会の販促計画", ko: "패들보드 체험 행사 마케팅 계획",
+    fr: "Plan marketing pour une démonstration de paddles", es: "Plan de marketing para una demostración de tablas de paddle surf", ru: "Маркетинговый план показа сапбордов",
+  },
+  "street-parklet-seating-proposal": {
+    "zh-CN": "街边口袋公园座椅项目提案", "zh-TW": "街邊微型公園座椅專案提案", ja: "パークレットのベンチ設置に向けた調査提案", ko: "도로변 파클렛 벤치 설치 제안",
+    fr: "Projet de placette avec bancs en bord de rue", es: "Propuesta de un espacio de descanso en la calle", ru: "Проект уличной площадки со скамейками",
+  },
+  "open-order-backlog-sales-report": {
+    "zh-CN": "销售未交订单积压报告", "zh-TW": "銷售未交訂單積壓報告", ja: "受注残の営業報告", ko: "미출하 수주 잔량 영업 보고서",
+    fr: "Rapport des ventes sur le carnet de commandes en attente", es: "Informe de ventas sobre pedidos pendientes", ru: "Отчёт о продажах и невыполненных заказах",
+  },
+  "regrouping-ones-and-tens-lesson": {
+    "zh-CN": "个位与十位换算数学课", "zh-TW": "個位與十位的換算數學課", ja: "一の位と十の位の繰り上がり授業", ko: "일의 자리와 십의 자리 묶어 세기 수업",
+    fr: "Leçon sur les échanges entre unités et dizaines", es: "Lección sobre agrupación de unidades y decenas", ru: "Урок математики по группировке единиц в десятки",
+  },
+  "shopfront-symmetry-thesis-defense": {
+    "zh-CN": "店面立面对称性论文答辩", "zh-TW": "店面立面對稱性論文口試", ja: "店舗ファサードの対称性に関する論文発表", ko: "상점 입면 대칭성 논문 심사",
+    fr: "Soutenance sur la symétrie des devantures", es: "Defensa de tesis sobre la simetría de las fachadas comerciales", ru: "Защита работы о симметрии витрин и входов",
+  },
+  "cough-onset-history-clinical-case": {
+    "zh-CN": "咳嗽起病时间问诊病例", "zh-TW": "咳嗽發作時間問診病例", ja: "咳の発症時期を聞き取る症例検討", ko: "기침 시작 시점 문진 증례",
+    fr: "Cas clinique sur la date d’apparition d’une toux", es: "Caso clínico sobre el inicio de la tos", ru: "Клинический разбор времени появления кашля",
+  },
+  "receipt-ocr-decimal-evaluation": {
+    "zh-CN": "小票 OCR 小数点识别评测", "zh-TW": "收據 OCR 小數點辨識評測", ja: "レシートOCRの小数点認識評価", ko: "영수증 OCR 소수점 인식 평가",
+    fr: "Évaluation de la reconnaissance du séparateur décimal sur les tickets par OCR", es: "Evaluación del reconocimiento del separador decimal por OCR en recibos", ru: "Оценка распознавания десятичной точки на чеках методом OCR",
+  },
+  "neon-sign-design-portfolio": {
+    "zh-CN": "霓虹灯招牌设计作品集", "zh-TW": "霓虹燈招牌設計作品集", ja: "ネオンサインのデザイン作品集", ko: "네온 간판 디자인 포트폴리오",
+    fr: "Portfolio de création d’enseignes au néon", es: "Portafolio de diseño de letreros de neón", ru: "Портфолио дизайна неоновых вывесок",
+  },
+  "gift-wrap-checkout-product-roadmap": {
+    "zh-CN": "结账礼品包装功能产品路线图", "zh-TW": "結帳禮品包裝功能產品路線圖", ja: "決済時のギフト包装機能のロードマップ", ko: "결제 시 선물 포장 기능 제품 로드맵",
+    fr: "Feuille de route de l’option cadeau à la commande", es: "Hoja de ruta del envoltorio de regalo al pagar", ru: "План развития функции подарочной упаковки при оформлении заказа",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {

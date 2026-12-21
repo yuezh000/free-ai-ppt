@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { templatePreviewSize } from "@/lib/template-preview";
 import type { PptTemplate } from "@/lib/templates";
 import type { Locale } from "@/lib/i18n";
 import { templateCopy } from "@/lib/template-i18n";
@@ -11,7 +12,7 @@ import { captureConversion, conversionEvents } from "@/lib/analytics";
 function SlidePreview({ template, index, large = false }: { template: PptTemplate; index: number; large?: boolean }) {
   const number = String(index + 1).padStart(2, "0");
   return <div className={`slide-preview ${large ? "large" : ""}`}>
-    <Image className="slide-preview-image" src={`/templates/previews/${template.slug}/${number}.jpg`} alt={`${template.shortName} slide ${index + 1}`} width={1600} height={900} />
+    <Image className="slide-preview-image" src={`/templates/previews/${template.slug}/${number}.jpg`} alt={`${template.shortName} slide ${index + 1}`} {...templatePreviewSize(template)} />
   </div>;
 }
 

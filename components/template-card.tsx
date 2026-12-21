@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Layers3, Sparkles } from "lucide-react";
+import { templatePreviewSize } from "@/lib/template-preview";
 import type { PptTemplate } from "@/lib/templates";
 import { localizePath, type Locale } from "@/lib/i18n";
 import { templateSeoCopy } from "@/lib/seo-i18n";
@@ -17,7 +18,7 @@ export function TemplateCard({ template, locale = "en" }: { template: PptTemplat
     <article className="template-card">
       <a href={route} className="template-card-preview" data-testid={`${testId}-cover-link`}>
         <div className="template-cover">
-          <Image className="template-cover-image" src={`/templates/previews/${template.slug}/01.jpg`} alt={`${name.name} · ${t.preview}`} width={1600} height={900} />
+          <Image className="template-cover-image" src={`/templates/previews/${template.slug}/01.jpg`} alt={`${name.name} · ${t.preview}`} {...templatePreviewSize(template)} />
         </div>
       </a>
       <div className="template-card-copy">
