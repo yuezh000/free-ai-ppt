@@ -2786,6 +2786,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "结账礼品包装功能产品路线图", "zh-TW": "結帳禮品包裝功能產品路線圖", ja: "決済時のギフト包装機能のロードマップ", ko: "결제 시 선물 포장 기능 제품 로드맵",
     fr: "Feuille de route de l’option cadeau à la commande", es: "Hoja de ruta del envoltorio de regalo al pagar", ru: "План развития функции подарочной упаковки при оформлении заказа",
   },
+  "indoor-rowing-studio-business-plan": {
+    "zh-CN": "室内划船健身工作室商业计划", "zh-TW": "室內划船健身工作室商業計畫", ja: "インドアローイングスタジオの事業計画", ko: "실내 조정 스튜디오 사업 계획",
+    fr: "Plan d’affaires pour un studio d’aviron en salle", es: "Plan de negocio de un estudio de remo en sala", ru: "Бизнес-план студии гребли на тренажёрах",
+  },
+  "reading-buddy-app-startup-pitch": {
+    "zh-CN": "结伴阅读应用创业路演", "zh-TW": "結伴閱讀應用程式創業簡報", ja: "読書仲間と使うアプリの起業ピッチ", ko: "독서 친구 앱 창업 피치덱",
+    fr: "Présentation aux investisseurs d’une application de lecture en binôme", es: "Presentación para inversores de una app de lectura en pareja", ru: "Презентация стартапа по совместному чтению",
+  },
+  "modular-sofa-manufacturer-company-profile": {
+    "zh-CN": "模块化沙发制造商简介", "zh-TW": "模組化沙發製造商簡介", ja: "モジュールソファメーカーの会社案内", ko: "모듈형 소파 제조사 소개",
+    fr: "Profil d’un fabricant de canapés modulaires", es: "Perfil de un fabricante de sofás modulares", ru: "Профиль производителя модульных диванов",
+  },
+  "evening-decaf-coffee-marketing-plan": {
+    "zh-CN": "晚间低因咖啡营销计划", "zh-TW": "晚間低咖啡因咖啡行銷計畫", ja: "夜のデカフェ販促計画", ko: "저녁 디카페인 커피 마케팅 계획",
+    fr: "Plan marketing du café décaféiné en soirée", es: "Plan de marketing de café descafeinado para la noche", ru: "План продвижения кофе без кофеина в вечерние часы",
+  },
+  "courtyard-piano-concert-project-proposal": {
+    "zh-CN": "庭院钢琴音乐会项目提案", "zh-TW": "庭院鋼琴音樂會企劃案", ja: "中庭ピアノコンサートの企画書", ko: "야외 안뜰 피아노 공연 기획안",
+    fr: "Projet de récital de piano dans une cour", es: "Propuesta de concierto de piano en un patio", ru: "Проект фортепианного концерта во дворе",
+  },
+  "retail-stockout-sales-report": {
+    "zh-CN": "零售缺货销售报告", "zh-TW": "零售缺貨銷售報告", ja: "小売店の欠品と販売状況の報告", ko: "소매점 품절 및 판매 보고서",
+    fr: "Rapport des ventes en cas de rupture de stock", es: "Informe de ventas ante faltas de existencias", ru: "Отчёт о розничных продажах при отсутствии товара",
+  },
+  "magnetic-poles-prediction-lesson": {
+    "zh-CN": "磁极相吸与相斥科学课", "zh-TW": "磁極相吸與相斥自然課", ja: "磁石の極と引き合う力・反発する力の授業", ko: "자석의 두 극과 인력·척력 과학 수업",
+    fr: "Cours de sciences sur les pôles magnétiques", es: "Clase de ciencias sobre los polos magnéticos", ru: "Урок о полюсах магнитов",
+  },
+  "letter-closings-punctuation-thesis-defense": {
+    "zh-CN": "书信结语标点研究论文答辩", "zh-TW": "書信結語標點研究論文口試", ja: "手紙の結びの句読点に関する論文発表", ko: "편지 맺음말 문장부호 연구 논문 심사",
+    fr: "Soutenance sur la ponctuation des formules finales dans les lettres", es: "Defensa de tesis sobre la puntuación en las despedidas de las cartas", ru: "Защита работы о пунктуации в заключительных формулах писем",
+  },
+  "abdominal-pain-pattern-clinical-case": {
+    "zh-CN": "腹痛变化规律问诊病例", "zh-TW": "腹痛變化規律問診病例", ja: "腹痛の変化を聞き取る症例検討", ko: "복통 양상 문진 증례",
+    fr: "Cas clinique sur l’évolution des douleurs abdominales", es: "Caso clínico sobre los cambios del dolor abdominal", ru: "Клинический разбор характера боли в животе",
+  },
+  "order-cancellation-intent-ai-review": {
+    "zh-CN": "AI 订单取消意图识别评测", "zh-TW": "AI 訂單取消意圖辨識評測", ja: "AIによる注文キャンセルの意図判定の評価", ko: "AI 주문 취소 의도 분류 평가",
+    fr: "Évaluation par IA de l’intention d’annuler une commande", es: "Evaluación de la detección por IA de la intención de cancelar un pedido", ru: "Оценка распознавания намерения отменить заказ с помощью ИИ",
+  },
+  "reversible-stage-cape-costume-portfolio": {
+    "zh-CN": "双面舞台披风服装设计作品集", "zh-TW": "雙面舞台披風服裝設計作品集", ja: "リバーシブルマントの舞台衣装デザイン作品集", ko: "양면 무대 망토 의상 디자인 포트폴리오",
+    fr: "Portfolio de costumes de scène avec cape réversible", es: "Portafolio de vestuario escénico con capa reversible", ru: "Портфолио сценических костюмов с двусторонним плащом",
+  },
+  "photo-crop-tool-product-roadmap": {
+    "zh-CN": "照片裁剪工具产品路线图", "zh-TW": "相片裁切工具產品路線圖", ja: "写真の切り抜き機能の製品ロードマップ", ko: "사진 자르기 도구 제품 로드맵",
+    fr: "Feuille de route de l’outil de recadrage photo", es: "Hoja de ruta de la herramienta de recorte de fotos", ru: "План развития инструмента кадрирования фотографий",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
