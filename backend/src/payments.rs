@@ -71,6 +71,7 @@ pub struct RefundQuote {
     pub paid_at: String,
     pub eligible_until: String,
     pub status: Option<String>,
+    pub refund_id: Option<String>,
 }
 
 fn refund_amount_cents(paid_cents: i64, unused_pages: i64, purchased_pages: i64) -> Option<i64> {
@@ -83,7 +84,7 @@ async fn quotes(conn: &mut sqlx::SqliteConnection, user_id: &str) -> Result<Vec<
     let used: i64 = sqlx::query_scalar("SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed'")
         .bind(user_id).fetch_one(&mut *conn).await?;
     let mut paid_used = (used - crate::slides::FREE_SLIDES_PER_ACCOUNT).max(0);
-    let rows = sqlx::query("SELECT c.checkout_id,c.payment_id,c.pages,c.reserved_pages,c.refunded_pages,c.amount_cents,c.currency,c.paid_at,r.status FROM waffo_page_credits c LEFT JOIN waffo_refund_requests r ON r.checkout_id=c.checkout_id WHERE c.user_id=? AND c.mode='test' ORDER BY c.paid_at,c.checkout_id")
+    let rows = sqlx::query("SELECT c.checkout_id,c.payment_id,c.pages,c.reserved_pages,c.refunded_pages,c.amount_cents,c.currency,c.paid_at,r.status,r.id AS refund_id FROM waffo_page_credits c LEFT JOIN waffo_refund_requests r ON r.checkout_id=c.checkout_id WHERE c.user_id=? AND c.mode='test' ORDER BY c.paid_at,c.checkout_id")
         .bind(user_id).fetch_all(&mut *conn).await?;
     let mut result = Vec::with_capacity(rows.len());
     for row in rows {
@@ -111,6 +112,7 @@ async fn quotes(conn: &mut sqlx::SqliteConnection, user_id: &str) -> Result<Vec<
             paid_at: paid_at.unwrap_or_default(),
             eligible_until,
             status: row.try_get("status")?,
+            refund_id: row.try_get("refund_id")?,
         });
     }
     Ok(result)
@@ -153,7 +155,8 @@ pub async fn refund_purchase(State(state): State<AppState>, Path(checkout_id): P
         .execute(&mut *tx).await?;
     tx.commit().await?;
     let amount = format!("{}.{:02}", quote.amount_cents / 100, quote.amount_cents % 100);
-    let response = reqwest::Client::new().post(format!("{bridge_url}/refund"))
+    let response = reqwest::Client::builder().timeout(std::time::Duration::from_secs(20))
+        .build().map_err(ApiError::internal)?.post(format!("{bridge_url}/refund"))
         .bearer_auth(bridge_token)
         .json(&serde_json::json!({"paymentId":quote.payment_id,"reason":reason,"requestedAmount":{"amount":amount,"currency":"USD"},"refundTicketMerchantExternalId":id}))
         .send().await;
@@ -169,6 +172,59 @@ pub async fn refund_purchase(State(state): State<AppState>, Path(checkout_id): P
     Ok(Json(RefundResult { id, status: status.into(), pages: quote.refundable_pages, amount_cents: quote.amount_cents, currency: "USD".into() }))
 }
 
+#[derive(Deserialize)]
+struct ProviderRefundStatus {
+    status: String,
+    payment_id: Option<String>,
+    amount: Option<String>,
+    currency: Option<String>,
+    refund_id: Option<String>,
+    ticket_id: Option<String>,
+}
+
+pub async fn reconcile_refund(State(state): State<AppState>, Path(id): Path<String>, headers: HeaderMap) -> Result<Json<RefundResult>, ApiError> {
+    require_admin(&headers, &state).await?;
+    let (bridge_url, bridge_token) = bridge(&state)?;
+    let current = sqlx::query("SELECT payment_id,pages,amount_cents,currency,status FROM waffo_refund_requests WHERE id=?")
+        .bind(&id).fetch_optional(&state.db).await?.ok_or_else(ApiError::not_found)?;
+    let result = |status: &str| -> Result<Json<RefundResult>, ApiError> {
+        Ok(Json(RefundResult { id: id.clone(), status: status.into(), pages: current.try_get("pages")?, amount_cents: current.try_get("amount_cents")?, currency: current.try_get("currency")? }))
+    };
+    let status: String = current.try_get("status")?;
+    if status == "succeeded" || status == "failed" { return result(&status); }
+    let response = reqwest::Client::builder().timeout(std::time::Duration::from_secs(20)).build().map_err(ApiError::internal)?
+        .post(format!("{bridge_url}/refund-status")).bearer_auth(bridge_token)
+        .json(&serde_json::json!({"refundTicketMerchantExternalId":id})).send().await.map_err(ApiError::internal)?;
+    if !response.status().is_success() { return Err(ApiError::unavailable("Waffo refund status is unavailable")); }
+    let provider: ProviderRefundStatus = response.json().await.map_err(ApiError::internal)?;
+    if provider.status != "succeeded" && provider.status != "failed" { return result(&status); }
+    let payment_id: String = current.try_get("payment_id")?;
+    if provider.payment_id.as_deref() != Some(payment_id.as_str()) { return Err(ApiError::conflict("provider payment ID mismatch; administrator review required")); }
+    if provider.status == "succeeded" && (provider.amount.as_deref().and_then(usd_cents) != Some(current.try_get("amount_cents")?) || provider.currency.as_deref() != Some("USD") || provider.refund_id.is_none()) {
+        return Err(ApiError::conflict("provider refund amount mismatch; administrator review required"));
+    }
+    let mut tx = state.db.begin().await?;
+    let request = sqlx::query("SELECT checkout_id,pages,status FROM waffo_refund_requests WHERE id=?")
+        .bind(&id).fetch_one(&mut *tx).await?;
+    let refreshed_status: String = request.try_get("status")?;
+    if refreshed_status == "succeeded" || refreshed_status == "failed" { return result(&refreshed_status); }
+    let checkout_id: String = request.try_get("checkout_id")?;
+    let pages: i64 = request.try_get("pages")?;
+    let changed = if provider.status == "succeeded" {
+        sqlx::query("UPDATE waffo_page_credits SET reserved_pages=reserved_pages-?,refunded_pages=refunded_pages+? WHERE checkout_id=? AND reserved_pages>=?")
+            .bind(pages).bind(pages).bind(&checkout_id).bind(pages).execute(&mut *tx).await?.rows_affected()
+    } else {
+        sqlx::query("UPDATE waffo_page_credits SET reserved_pages=reserved_pages-? WHERE checkout_id=? AND reserved_pages>=?")
+            .bind(pages).bind(&checkout_id).bind(pages).execute(&mut *tx).await?.rows_affected()
+    };
+    if changed != 1 { return Err(ApiError::internal("refund credit reservation mismatch")); }
+    sqlx::query("UPDATE waffo_refund_requests SET status=?,provider_refund_id=?,ticket_id=COALESCE(ticket_id,?),updated_at=? WHERE id=?")
+        .bind(&provider.status).bind(&provider.refund_id).bind(&provider.ticket_id).bind(Utc::now().to_rfc3339()).bind(&id)
+        .execute(&mut *tx).await?;
+    tx.commit().await?;
+    result(&provider.status)
+}
+
 async fn refund_webhook(state: &AppState, event: &WaffoEvent) -> Result<(), ApiError> {
     let data = &event.data;
     let payment_id = data.payment_id.as_deref().ok_or_else(|| ApiError::bad_request("refund payment ID missing"))?;
@@ -180,13 +236,14 @@ async fn refund_webhook(state: &AppState, event: &WaffoEvent) -> Result<(), ApiE
     let mut tx = state.db.begin().await?;
     let request_id = data.refund_request_id.as_deref();
     let request = if let Some(id) = request_id {
-        sqlx::query("SELECT checkout_id,payment_id,pages,amount_cents,currency,status FROM waffo_refund_requests WHERE id=?")
+        sqlx::query("SELECT r.checkout_id,r.payment_id,r.pages,r.amount_cents,r.currency,r.status,c.order_id FROM waffo_refund_requests r JOIN waffo_page_credits c ON c.checkout_id=r.checkout_id WHERE r.id=?")
             .bind(id).fetch_optional(&mut *tx).await?
     } else { None };
     let matched = request.as_ref().is_some_and(|row| {
         row.try_get::<String, _>("payment_id").ok().as_deref() == Some(payment_id)
             && row.try_get::<i64, _>("amount_cents").ok() == Some(amount)
             && row.try_get::<String, _>("currency").ok().as_deref() == Some("USD")
+            && row.try_get::<String, _>("order_id").ok().as_deref() == Some(data.order_id.as_str())
     });
     sqlx::query("INSERT OR IGNORE INTO waffo_refund_events (mode,event_id,event_type,request_id,payment_id,order_id,amount_cents,currency,matched,created_at) VALUES ('test',?,?,?,?,?,?,?, ?,?)")
         .bind(&event.event_id).bind(&event.event_type).bind(request_id).bind(payment_id).bind(&data.order_id)

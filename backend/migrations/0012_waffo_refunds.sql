@@ -13,7 +13,7 @@ CREATE TABLE IF NOT EXISTS waffo_refund_requests (
     id TEXT PRIMARY KEY NOT NULL,
     checkout_id TEXT NOT NULL UNIQUE REFERENCES waffo_page_credits(checkout_id),
     user_id TEXT NOT NULL REFERENCES users(id),
-    admin_user_id TEXT NOT NULL REFERENCES users(id),
+    admin_user_id TEXT,
     payment_id TEXT NOT NULL,
     pages INTEGER NOT NULL CHECK (pages > 0),
     amount_cents INTEGER NOT NULL CHECK (amount_cents > 0),

@@ -138,6 +138,7 @@ pub struct AdminUser {
     pub id: String,
     pub email: String,
     pub created_at: String,
+    pub closed_at: Option<String>,
     pub granted: i64,
     pub paid: i64,
     pub used: i64,

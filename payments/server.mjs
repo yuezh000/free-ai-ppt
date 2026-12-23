@@ -1,6 +1,7 @@
 import { createServer } from "node:http";
-import { createHash, sign, timingSafeEqual } from "node:crypto";
+import { timingSafeEqual } from "node:crypto";
 import { WaffoPancake, verifyWebhook } from "@waffo/pancake-ts";
+import { createRefund } from "./refund-client.mjs";
 
 const required = ["WAFFO_MERCHANT_ID", "WAFFO_PRIVATE_KEY", "WAFFO_STORE_ID", "WAFFO_BRIDGE_TOKEN"];
 for (const name of required) if (!process.env[name]) throw new Error(`${name} is required`);
@@ -18,23 +19,6 @@ function send(res, status, value) {
   res.end(JSON.stringify(value));
 }
 
-async function createRefund(body) {
-  const path = "/v1/actions/refund-ticket/create-ticket";
-  const data = JSON.stringify(body);
-  const timestamp = String(Math.floor(Date.now() / 1000));
-  const hash = createHash("sha256").update(data).digest("base64");
-  const canonical = `POST\n${path}\n${timestamp}\n${hash}`;
-  const signature = sign("sha256", Buffer.from(canonical), unquote(process.env.WAFFO_PRIVATE_KEY)).toString("base64");
-  const response = await fetch(`https://api.waffo.ai${path}`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "X-Merchant-Id": unquote(process.env.WAFFO_MERCHANT_ID), "X-Timestamp": timestamp, "X-Signature": signature },
-    body: data,
-    signal: AbortSignal.timeout(15000),
-  });
-  const result = await response.json();
-  if (!response.ok || !result?.data?.ticket?.id) throw new Error(`Waffo refund response ${response.status}: ${JSON.stringify(result?.errors ?? [])}`);
-  return result.data.ticket.id;
-}
 
 async function readJson(req) {
   let data = "";
@@ -79,12 +63,34 @@ createServer(async (req, res) => {
           !/^[0-9a-f-]{36}$/.test(body.refundTicketMerchantExternalId ?? "")) {
         return send(res, 400, { error: "invalid refund request" });
       }
-      const ticketId = await createRefund(body);
+      const ticketId = await createRefund(body, { merchantId: unquote(process.env.WAFFO_MERCHANT_ID), privateKey: unquote(process.env.WAFFO_PRIVATE_KEY) });
       return send(res, 200, { ticket_id: ticketId });
     }
+    if (req.url === "/refund-status") {
+      if (!/^[0-9a-f-]{36}$/.test(body.refundTicketMerchantExternalId ?? "")) return send(res, 400, { error: "invalid refund reference" });
+      const result = await client.graphql.query({
+        query: `query($ref: String!) {
+          refunds(filter: { refundTicketMerchantExternalId: { eq: $ref } }) {
+            id paymentId status pspAmountDetails { amount currency }
+          }
+          refundTickets(filter: { refundTicketMerchantExternalId: { eq: $ref } }) {
+            id paymentId status
+          }
+        }`,
+        variables: { ref: body.refundTicketMerchantExternalId },
+      });
+      if (result.errors?.length || !result.data) return send(res, 503, { error: "refund status unavailable" });
+      const refund = result.data.refunds?.find(item => item.status === "succeeded");
+      if (refund) return send(res, 200, { status: "succeeded", payment_id: refund.paymentId, amount: refund.pspAmountDetails?.amount, currency: refund.pspAmountDetails?.currency, refund_id: refund.id });
+      const ticket = result.data.refundTickets?.[0];
+      if (ticket && ["failed", "rejected", "returned", "cancelled"].includes(ticket.status)) {
+        return send(res, 200, { status: "failed", payment_id: ticket.paymentId, ticket_id: ticket.id });
+      }
+      return send(res, 200, { status: ticket?.status ?? "unknown", payment_id: ticket?.paymentId ?? null, ticket_id: ticket?.id ?? null });
+    }
     return send(res, 404, { error: "not found" });
-  } catch (error) {
-    console.error("Waffo bridge request failed", error);
+  } catch {
+    console.error("Waffo bridge request failed");
     return send(res, 503, { error: "payment service unavailable" });
   }
 }).listen(Number(process.env.WAFFO_BRIDGE_PORT ?? "8091"), process.env.WAFFO_BRIDGE_HOST ?? "127.0.0.1");

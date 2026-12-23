@@ -13,6 +13,9 @@ import { localizePath, translations, type Locale } from "@/lib/i18n";
 import { captureConversion, conversionEvents } from "@/lib/analytics";
 
 type PageName = "home" | "pricing" | "queue" | "resources" | "article";
+const refundPolicyLabels: Record<Locale, string> = {
+  en: "Refund policy", "zh-CN": "退款政策", "zh-TW": "退款政策", ja: "返金ポリシー", ko: "환불 정책", fr: "Politique de remboursement", es: "Política de reembolsos", ru: "Правила возврата",
+};
 
 export function LocalizedSite({ locale, page }: { locale: Locale; page: PageName }) {
   const t = translations[locale];
@@ -28,7 +31,7 @@ export function LocalizedSite({ locale, page }: { locale: Locale; page: PageName
   );
 
   if (page === "pricing") return (
-    <main><Header locale={locale} /><section className="pricing-hero"><span className="pill"><Sparkles size={14} /> {t.pricing.badge}</span><h1>{t.pricing.title1}<br /><em>{t.pricing.title2}</em></h1><p>{t.pricing.lead}</p></section><section className="pricing-grid">{t.pricing.plans.map((plan, index) => <article className={`price-card ${index === 1 ? "featured" : ""}`} key={plan.name}>{index === 1 && <span className="popular">{t.pricing.popular}</span>}<h2>{plan.name}</h2><div className="price"><strong>{plan.price}</strong><span>{plan.unit}</span></div><p>{plan.detail}</p><div className="credit-line"><Check size={17} />{plan.credits}</div><ul>{t.pricing.benefits.map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul>{index===0?<Link data-testid="pricing-plan-0-select" href={`${localizePath(locale)}#generator`} onClick={()=>captureConversion(conversionEvents.pricingPlanSelected,{locale,plan_index:0,plan_name:plan.name})} className="secondary-button">{plan.button}</Link>:<PricingPurchaseButton index={index as 1 | 2 | 3} locale={locale} name={plan.name} price={plan.price} label={plan.button} className={index === 1 ? "primary-button" : "secondary-button"} onComingSoon={() => setOpen(true)} />}</article>)}</section><p className="pricing-note">{isTestPaymentEnabled ? testPaymentNote[locale] : t.pricing.note}</p><PricingNotice locale={locale} open={open} onClose={() => setOpen(false)} /></main>
+    <main><Header locale={locale} /><section className="pricing-hero"><span className="pill"><Sparkles size={14} /> {t.pricing.badge}</span><h1>{t.pricing.title1}<br /><em>{t.pricing.title2}</em></h1><p>{t.pricing.lead}</p></section><section className="pricing-grid">{t.pricing.plans.map((plan, index) => <article className={`price-card ${index === 1 ? "featured" : ""}`} key={plan.name}>{index === 1 && <span className="popular">{t.pricing.popular}</span>}<h2>{plan.name}</h2><div className="price"><strong>{plan.price}</strong><span>{plan.unit}</span></div><p>{plan.detail}</p><div className="credit-line"><Check size={17} />{plan.credits}</div><ul>{t.pricing.benefits.map((item) => <li key={item}><Check size={15} />{item}</li>)}</ul>{index===0?<Link data-testid="pricing-plan-0-select" href={`${localizePath(locale)}#generator`} onClick={()=>captureConversion(conversionEvents.pricingPlanSelected,{locale,plan_index:0,plan_name:plan.name})} className="secondary-button">{plan.button}</Link>:<PricingPurchaseButton index={index as 1 | 2 | 3} locale={locale} name={plan.name} price={plan.price} label={plan.button} className={index === 1 ? "primary-button" : "secondary-button"} onComingSoon={() => setOpen(true)} />}</article>)}</section><p className="pricing-note">{isTestPaymentEnabled ? testPaymentNote[locale] : t.pricing.note} <Link href="/terms.html#refunds" data-testid="pricing-refund-policy">{refundPolicyLabels[locale]}</Link></p><PricingNotice locale={locale} open={open} onClose={() => setOpen(false)} /></main>
   );
 
   if (page === "queue") return (

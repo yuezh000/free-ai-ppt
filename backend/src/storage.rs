@@ -241,10 +241,39 @@ pub async fn head_blob(config: &Config, blob_url: &str) -> Result<BlobMetadata, 
     Ok(metadata)
 }
 
+pub async fn delete_blob(config: &Config, blob_url: &str) -> Result<(), ApiError> {
+    let (token, store_id) = credentials(config)?;
+    validate_blob_url(blob_url, store_id)?;
+    let response = reqwest::Client::new()
+        .post(format!("{BLOB_API_URL}/delete"))
+        .bearer_auth(token)
+        .header("x-vercel-blob-store-id", store_id)
+        .header("x-api-version", BLOB_API_VERSION)
+        .header("content-type", "application/json")
+        .json(&serde_json::json!({"urls":[blob_url]}))
+        .send().await.map_err(ApiError::internal)?;
+    if !response.status().is_success() {
+        return Err(ApiError::internal(format!("Vercel Blob deletion returned {}", response.status())));
+    }
+    Ok(())
+}
+
 pub fn pathname_from_blob_url(config: &Config, blob_url: &str) -> Result<String, ApiError> {
     let (_, store_id) = credentials(config)?;
     let url = validate_blob_url(blob_url, store_id)?;
     Ok(url.path().trim_start_matches('/').to_string())
+}
+
+pub fn blob_url_for_pathname(config: &Config, pathname: &str) -> Result<String, ApiError> {
+    let (_, store_id) = credentials(config)?;
+    let mut url = Url::parse(&format!("https://{store_id}.private.blob.vercel-storage.com/"))
+        .map_err(ApiError::internal)?;
+    {
+        let mut segments = url.path_segments_mut().map_err(|_| ApiError::bad_request("invalid Blob pathname"))?;
+        segments.pop_if_empty();
+        for segment in pathname.split('/') { segments.push(segment); }
+    }
+    Ok(url.to_string())
 }
 
 fn validate_blob_url(value: &str, store_id: &str) -> Result<Url, ApiError> {

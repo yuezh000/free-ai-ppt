@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter, Manrope } from "next/font/google";
 import { PostHogProvider } from "@/components/posthog-provider";
 import { LocaleDetector } from "@/components/locale-detector";
+import { SiteFooter } from "@/components/site-footer";
 import { languageAlternates } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/site";
 import "./globals.css";
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body className={`${inter.variable} ${manrope.variable}`}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd) }} />
         <PostHogProvider><LocaleDetector />{children}</PostHogProvider>
+        <SiteFooter />
       </body>
     </html>
   );

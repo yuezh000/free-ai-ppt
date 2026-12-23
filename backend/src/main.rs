@@ -3,6 +3,7 @@ mod config;
 mod error;
 mod models;
 mod payments;
+mod retention;
 mod slides;
 mod state;
 mod storage;
@@ -58,6 +59,16 @@ async fn main() -> anyhow::Result<()> {
     sqlx::migrate!().run(&db).await?;
     let bind = config.bind;
     let state = AppState { db, config };
+    if let Some(mode) = std::env::args().nth(1) {
+        let apply = match mode.as_str() {
+            "--retention-report" => false,
+            "--retention-apply" => true,
+            _ => anyhow::bail!("unknown command: {mode}"),
+        };
+        let report = retention::run(&state, apply).await?;
+        println!("{}", serde_json::to_string(&report)?);
+        return Ok(());
+    }
     let app = build_router(state)?;
     let listener = tokio::net::TcpListener::bind(bind).await?;
     tracing::info!(%bind, "FreeAIPPT API listening");
@@ -89,6 +100,7 @@ fn build_router(state: AppState) -> anyhow::Result<Router> {
         .route("/api/v1/payments/waffo/webhook", post(payments::webhook))
         .route("/api/v1/admin/users/{id}/payments", get(payments::list_admin_payments))
         .route("/api/v1/admin/payments/{id}/refund", post(payments::refund_purchase))
+        .route("/api/v1/admin/refunds/{id}/reconcile", post(payments::reconcile_refund))
         .route("/api/v1/jobs", get(list_jobs).post(create_job))
         .route("/api/v1/jobs/{id}", get(get_job))
         .route(
@@ -103,6 +115,7 @@ fn build_router(state: AppState) -> anyhow::Result<Router> {
         .route("/api/v1/admin/waitlist", get(list_admin_waitlist))
         .route("/api/v1/admin/users", get(list_admin_users))
         .route("/api/v1/admin/users/{id}/page-grants", post(grant_user_pages))
+        .route("/api/v1/admin/users/{id}/close", post(close_user_account))
         .route("/api/v1/agent/jobs/claim", post(claim_job))
         .route(
             "/api/v1/agent/jobs/{id}/inputs/{file_id}",
@@ -193,7 +206,7 @@ async fn request_code(
     Json(input): Json<RequestCode>,
 ) -> Result<Json<ApiMessage>, ApiError> {
     let email = normalized_email(&input.email)?;
-    let exists: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users WHERE email=?")
+    let exists: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users WHERE email=? AND closed_at IS NULL")
         .bind(&email)
         .fetch_one(&state.db)
         .await?;
@@ -273,7 +286,7 @@ async fn verify_code(
     Json(input): Json<VerifyCode>,
 ) -> Result<Json<AuthSession>, ApiError> {
     let email = normalized_email(&input.email)?;
-    let user = sqlx::query_as::<_, User>("SELECT * FROM users WHERE email=?")
+    let user = sqlx::query_as::<_, User>("SELECT * FROM users WHERE email=? AND closed_at IS NULL")
         .bind(&email)
         .fetch_optional(&state.db)
         .await?
@@ -396,7 +409,7 @@ async fn password_login(
     Json(input): Json<PasswordLogin>,
 ) -> Result<Json<AuthSession>, ApiError> {
     let email = normalized_email(&input.email)?;
-    let user = sqlx::query_as::<_, User>("SELECT * FROM users WHERE email=?")
+    let user = sqlx::query_as::<_, User>("SELECT * FROM users WHERE email=? AND closed_at IS NULL")
         .bind(&email)
         .fetch_optional(&state.db)
         .await?
@@ -672,7 +685,7 @@ async fn list_admin_users(
     let total: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users WHERE ?='' OR instr(lower(email),lower(?))>0")
         .bind(&q).bind(&q).fetch_one(&state.db).await?;
     let users: Vec<AdminUser> = sqlx::query_as(
-        "SELECT u.id,u.email,u.created_at,\
+        "SELECT u.id,u.email,u.created_at,u.closed_at,\
          (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants g WHERE g.user_id=u.id) AS granted,\
          (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages-reserved_pages-refunded_pages),0) FROM waffo_page_credits p WHERE p.user_id=u.id AND p.mode='test') ELSE 0 END) AS paid,\
          (SELECT COALESCE(SUM(requested_slides),0) FROM jobs j WHERE j.user_id=u.id AND j.ready_at IS NOT NULL AND j.status!='failed') AS used \
@@ -696,13 +709,37 @@ async fn grant_user_pages(
     if note.is_some_and(|value| value.len() > 500) {
         return Err(ApiError::bad_request("note must be 500 characters or fewer"));
     }
-    let exists: Option<String> = sqlx::query_scalar("SELECT id FROM users WHERE id=?")
+    let exists: Option<String> = sqlx::query_scalar("SELECT id FROM users WHERE id=? AND closed_at IS NULL")
         .bind(&id).fetch_optional(&state.db).await?;
     if exists.is_none() { return Err(ApiError::not_found()); }
     sqlx::query("INSERT INTO page_credit_grants (id,user_id,admin_user_id,pages,note,created_at) VALUES (?,?,?,?,?,?)")
         .bind(Uuid::new_v4().to_string()).bind(&id).bind(&admin.id).bind(input.pages)
         .bind(note).bind(Utc::now().to_rfc3339()).execute(&state.db).await?;
     Ok(Json(ApiMessage { message: "pages granted".into() }))
+}
+
+#[derive(serde::Deserialize)]
+struct CloseAccountInput { reason: String }
+
+async fn close_user_account(
+    State(state): State<AppState>, Path(id): Path<String>, headers: HeaderMap,
+    Json(input): Json<CloseAccountInput>,
+) -> Result<Json<ApiMessage>, ApiError> {
+    let admin = require_admin(&headers, &state).await?;
+    if admin.id == id { return Err(ApiError::bad_request("cannot close your own administrator account")); }
+    let reason = input.reason.trim();
+    if reason.is_empty() || reason.len() > 500 { return Err(ApiError::bad_request("closure reason must contain 1-500 characters")); }
+    let mut tx = state.db.begin().await?;
+    let now = Utc::now().to_rfc3339();
+    let changed = sqlx::query("UPDATE users SET closed_at=?,close_reason=?,updated_at=? WHERE id=? AND closed_at IS NULL")
+        .bind(&now).bind(reason).bind(&now).bind(&id).execute(&mut *tx).await?.rows_affected();
+    if changed != 1 { return Err(ApiError::conflict("account is already closed or does not exist")); }
+    sqlx::query("UPDATE sessions SET revoked_at=? WHERE user_id=? AND revoked_at IS NULL")
+        .bind(&now).bind(&id).execute(&mut *tx).await?;
+    sqlx::query("UPDATE jobs SET status='failed',error_message='account closed',updated_at=? WHERE user_id=? AND status IN ('pending','processing')")
+        .bind(&now).bind(&id).execute(&mut *tx).await?;
+    tx.commit().await?;
+    Ok(Json(ApiMessage { message: "account closed".into() }))
 }
 
 async fn authorize_input_upload(
@@ -1501,6 +1538,80 @@ mod tests {
         let record: (i64,i64,String) = sqlx::query_as("SELECT reserved_pages,refunded_pages,status FROM waffo_page_credits JOIN waffo_refund_requests USING (checkout_id) WHERE checkout_id='newer'")
             .fetch_one(&db).await.unwrap();
         assert_eq!(record, (0,4,"succeeded".into()));
+        sqlx::query("INSERT INTO waffo_checkout_sessions (id,user_id,package,pages,mode,created_at) VALUES ('third','buyer','pages_10',10,'test',?)")
+            .bind(&now).execute(&db).await.unwrap();
+        sqlx::query("INSERT INTO waffo_page_credits (checkout_id,user_id,pages,mode,created_at,payment_id,order_id,amount_cents,currency,paid_at) VALUES ('third','buyer',10,'test',?,'PAY_third','ORD_third',101,'USD',?)")
+            .bind(&now).bind(Utc::now().to_rfc3339()).execute(&db).await.unwrap();
+        let third = app.clone().oneshot(post_auth("/api/v1/admin/payments/third/refund", json!({"reason":"Refund failed at provider"}), "admin-token")).await.unwrap();
+        assert_eq!(third.status(), StatusCode::OK);
+        let third_id = json_body(third).await["id"].as_str().unwrap().to_string();
+        let failed = json!({"eventType":"refund.failed","eventId":"REF_test_failed","storeId":"STO_3OuvXXhMURSdMLIz6zodEw","mode":"test","data":{
+            "orderId":"ORD_third","paymentId":"PAY_third","refundTicketMerchantExternalId":third_id,"refundStatus":"failed","refundedAmount":"1.01","currency":"USD"}});
+        let response = app.oneshot(Request::builder().method("POST").uri("/api/v1/payments/waffo/webhook")
+            .header("x-waffo-signature", "signed-test-event").header(header::CONTENT_TYPE, "application/json")
+            .body(Body::from(failed.to_string())).unwrap()).await.unwrap();
+        assert_eq!(response.status(), StatusCode::OK);
+        let restored: (i64,i64,String) = sqlx::query_as("SELECT reserved_pages,refunded_pages,status FROM waffo_page_credits JOIN waffo_refund_requests USING (checkout_id) WHERE checkout_id='third'")
+            .fetch_one(&db).await.unwrap();
+        assert_eq!(restored, (0,0,"failed".into()));
+    }
+
+    #[tokio::test]
+    async fn closed_account_loses_access_and_is_purged_after_six_months() {
+        let (app, db) = test_app().await;
+        add_user(&db, "admin", "admin@example.com", "admin-token").await;
+        add_user(&db, "member", "member@example.com", "member-token").await;
+        add_user(&db, "other", "other@example.com", "other-token").await;
+        let now = Utc::now().to_rfc3339();
+        sqlx::query("INSERT INTO page_credit_grants (id,user_id,admin_user_id,pages,created_at) VALUES ('grant','other','member',5,?)")
+            .bind(&now).execute(&db).await.unwrap();
+        let closed = app.clone().oneshot(post_auth("/api/v1/admin/users/member/close", json!({"reason":"Verified email request"}), "admin-token")).await.unwrap();
+        assert_eq!(closed.status(), StatusCode::OK);
+        let rejected = app.oneshot(get_auth("/api/v1/auth/me", "member-token")).await.unwrap();
+        assert_eq!(rejected.status(), StatusCode::UNAUTHORIZED);
+        sqlx::query("UPDATE users SET closed_at='2026-01-01T00:00:00Z' WHERE id='member'").execute(&db).await.unwrap();
+        let state = AppState { db: db.clone(), config: Config {
+            bind: "127.0.0.1:0".parse().unwrap(), database_url:"sqlite::memory:".into(),agent_api_token:"test".into(),
+            frontend_origin:"http://localhost".into(),public_base_url:"http://localhost".into(),lease_seconds:900,max_upload_bytes:100,
+            resend_api_key:"test".into(),resend_from:"test@example.com".into(),auth_pepper:"test".into(),
+            admin_emails: ["admin@example.com".to_string()].into_iter().collect(),waitlist:false,
+            blob_read_write_token:None,blob_store_id:None,waffo_bridge_url:None,waffo_bridge_token:None,waffo_store_id:None,waffo_test_mode:false,
+        }};
+        assert_eq!(retention::run(&state, false).await.unwrap().expired_closed_accounts, 1);
+        assert_eq!(retention::run(&state, true).await.unwrap().expired_closed_accounts, 1);
+        let member: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM users WHERE id='member'").fetch_one(&db).await.unwrap();
+        assert_eq!(member, 0);
+        let other_grant: (i64, Option<String>) = sqlx::query_as("SELECT pages,admin_user_id FROM page_credit_grants WHERE id='grant'").fetch_one(&db).await.unwrap();
+        assert_eq!(other_grant, (5,None));
+    }
+
+    #[tokio::test]
+    async fn administrator_reconciles_a_refund_after_an_uncertain_provider_response() {
+        let bridge = Router::new().route("/refund-status", axum::routing::post(|| async {
+            Json(json!({"status":"succeeded","payment_id":"PAY_test","amount":"0.40","currency":"USD","refund_id":"REF_test","ticket_id":"TKT_test"}))
+        }));
+        let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let bridge_url = format!("http://{}", listener.local_addr().unwrap());
+        tokio::spawn(async move { axum::serve(listener, bridge).await.unwrap(); });
+        let (app, db) = test_app_with_options(false, true, Some(bridge_url)).await;
+        add_user(&db, "admin", "admin@example.com", "admin-token").await;
+        add_user(&db, "buyer", "buyer@example.com", "buyer-token").await;
+        let now = Utc::now().to_rfc3339();
+        sqlx::query("INSERT INTO waffo_checkout_sessions (id,user_id,package,pages,mode,created_at) VALUES ('checkout','buyer','pages_10',10,'test',?)")
+            .bind(&now).execute(&db).await.unwrap();
+        sqlx::query("INSERT INTO waffo_page_credits (checkout_id,user_id,pages,mode,created_at,payment_id,order_id,amount_cents,currency,paid_at,reserved_pages) VALUES ('checkout','buyer',10,'test',?,'PAY_test','ORD_test',100,'USD',?,4)")
+            .bind(&now).bind(&now).execute(&db).await.unwrap();
+        sqlx::query("INSERT INTO waffo_refund_requests (id,checkout_id,user_id,admin_user_id,payment_id,pages,amount_cents,currency,reason,status,created_at,updated_at) VALUES ('refund','checkout','buyer','admin','PAY_test',4,40,'USD','Customer request','needs_review',?,?)")
+            .bind(&now).bind(&now).execute(&db).await.unwrap();
+        let denied = app.clone().oneshot(post_auth("/api/v1/admin/refunds/refund/reconcile", json!({}), "buyer-token")).await.unwrap();
+        assert_eq!(denied.status(), StatusCode::FORBIDDEN);
+        let resolved = app.clone().oneshot(post_auth("/api/v1/admin/refunds/refund/reconcile", json!({}), "admin-token")).await.unwrap();
+        assert_eq!(resolved.status(), StatusCode::OK);
+        assert_eq!(json_body(resolved).await["status"], "succeeded");
+        let repeated = app.oneshot(post_auth("/api/v1/admin/refunds/refund/reconcile", json!({}), "admin-token")).await.unwrap();
+        assert_eq!(repeated.status(), StatusCode::OK);
+        let balance: (i64,i64) = sqlx::query_as("SELECT reserved_pages,refunded_pages FROM waffo_page_credits WHERE checkout_id='checkout'").fetch_one(&db).await.unwrap();
+        assert_eq!(balance, (0,4));
     }
 
     #[tokio::test]

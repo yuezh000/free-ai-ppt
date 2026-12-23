@@ -30,7 +30,7 @@ pub fn require_agent(headers: &HeaderMap, state: &AppState) -> Result<(), ApiErr
 }
 
 pub async fn require_job(headers: &HeaderMap, state: &AppState, id: &str) -> Result<Job, ApiError> {
-    let job = sqlx::query_as::<_, Job>("SELECT * FROM jobs WHERE id = ?")
+    let job = sqlx::query_as::<_, Job>("SELECT j.* FROM jobs j LEFT JOIN users u ON u.id=j.user_id WHERE j.id = ? AND (j.user_id IS NULL OR u.closed_at IS NULL)")
         .bind(id)
         .fetch_optional(&state.db)
         .await?
@@ -64,7 +64,7 @@ pub async fn require_user(headers: &HeaderMap, state: &AppState) -> Result<User,
         .and_then(|v| v.to_str().ok())
         .and_then(|v| v.strip_prefix("Bearer "))
         .ok_or_else(ApiError::unauthorized)?;
-    sqlx::query_as::<_, User>("SELECT u.* FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=? AND s.revoked_at IS NULL AND s.expires_at > ?")
+    sqlx::query_as::<_, User>("SELECT u.* FROM sessions s JOIN users u ON u.id=s.user_id WHERE s.token_hash=? AND s.revoked_at IS NULL AND s.expires_at > ? AND u.closed_at IS NULL")
         .bind(token_hash(supplied)).bind(chrono::Utc::now().to_rfc3339()).fetch_optional(&state.db).await?.ok_or_else(ApiError::unauthorized)
 }
 

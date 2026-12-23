@@ -1,0 +1,19 @@
+[Unit]
+Description=Remove expired FreeAIPPT files and closed account data
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=freeppt
+Group=freeppt
+WorkingDirectory=/var/lib/freeppt
+EnvironmentFile=/etc/freeppt-api.env
+ExecStart=/opt/freeppt/bin/freeppt-api --retention-apply
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+LogNamespace=freeaippt
+ReadWritePaths=/var/lib/freeppt
