@@ -8,7 +8,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = SITE_URL;
-  const catalogUpdated = new Date("2026-12-13");
+  const catalogUpdated = new Date("2026-12-23");
   const english: MetadataRoute.Sitemap = [
     { url: base, lastModified: new Date("2026-09-04"), changeFrequency: "weekly", priority: 1 },
     { url: `${base}/pricing`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.7 },

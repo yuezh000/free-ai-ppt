@@ -14,6 +14,7 @@ export const metadata: Metadata = {
   title: "FreeAIPPT — AI presentations from anything",
   description: "Turn a prompt or document into a polished presentation. Your first 10 slides are free.",
   applicationName: "FreeAIPPT",
+  other: { "waffo-verify": "1252f56085656d1e915951fc92af45f6" },
   authors: [{ name: "FreeAIPPT", url: SITE_URL }],
   creator: "FreeAIPPT",
   publisher: "FreeAIPPT",

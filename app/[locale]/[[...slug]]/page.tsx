@@ -7,6 +7,7 @@ import { isLocale, languageAlternates, locales, localizePath, translations, type
 import { ogLocales, templateSeoCopy } from "@/lib/seo-i18n";
 import { SITE_URL } from "@/lib/site";
 import { localizedCategoryName, localizedTemplateName, templateCopy } from "@/lib/template-i18n";
+import { templatePreviewSize } from "@/lib/template-preview";
 import { getTemplate, getTemplateCategory, templateCategories, templates } from "@/lib/templates";
 
 const paths = [[], ["pricing"], ["queue"], ["resources"], ["blog", "powerpoint-slide-size"], ["templates"], ["templates", "business"], ...templateCategories.map(({ slug }) => ["templates", slug]), ...templates.map(({ slug }) => ["templates", slug])] as string[][];
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       publisher: "FreeAIPPT",
       alternates: { canonical, languages: { ...languageAlternates(route), "x-default": route } },
       robots: { index: true, follow: true },
-      openGraph: { title, description, type: "website", url: canonical, siteName: "FreeAIPPT", locale: ogLocales[locale], alternateLocale: locales.filter((item) => item !== locale).map((item) => ogLocales[item]), images: [{ url: image, width: 1600, height: 900, alt: templateName?.name ?? copy.libraryTitle }] },
+      openGraph: { title, description, type: "website", url: canonical, siteName: "FreeAIPPT", locale: ogLocales[locale], alternateLocale: locales.filter((item) => item !== locale).map((item) => ogLocales[item]), images: [{ url: image, ...templatePreviewSize(template), alt: templateName?.name ?? copy.libraryTitle }] },
       twitter: { card: "summary_large_image", title, description, images: [image] },
     };
   }

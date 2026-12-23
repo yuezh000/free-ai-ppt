@@ -1,3 +1,12 @@
+import { templates20261223 } from "@/lib/templates-2026-12-23";
+import { templates20261222 } from "@/lib/templates-2026-12-22";
+import { templates20261221 } from "@/lib/templates-2026-12-21";
+import { templates20261220 } from "@/lib/templates-2026-12-20";
+import { templates20261219 } from "@/lib/templates-2026-12-19";
+import { templates20261218 } from "@/lib/templates-2026-12-18";
+import { templates20261217 } from "@/lib/templates-2026-12-17";
+import { templates20261216 } from "@/lib/templates-2026-12-16";
+import { templates20261215 } from "@/lib/templates-2026-12-15";
 import { templates20261213 } from "@/lib/templates-2026-12-13";
 import { templates20261212 } from "@/lib/templates-2026-12-12";
 import { templates20261211 } from "@/lib/templates-2026-12-11";
@@ -46,6 +55,7 @@ export type PptTemplate = {
   dark: string;
   soft: string;
   fonts?: string;
+  previewSize?: { width: number; height: number };
   lastModified?: string;
   tags: string[];
   slides: TemplateSlide[];
@@ -355,7 +365,10 @@ const originalTemplates: PptTemplate[] = [
   },
 ];
 
-export const templates: PptTemplate[] = [...originalTemplates, ...dailyTemplates, ...templates20260910, ...templates20260910Round2, ...templates20260911, ...templates20260911Round2, ...templates20260928, ...templates20261019, ...templates20261019Round2, ...templates20261020, ...templates20261021, ...templates20261110, ...templates20261112, ...templates20261113, ...templates20261117, ...templates20261124, ...templates20261125, ...templates20261126, ...templates20261127, ...templates20261128, ...templates20261129, ...templates20261130, ...templates20261201, ...templates20261202, ...templates20261203, ...templates20261205, ...templates20261206, ...templates20261207, ...templates20261208, ...templates20261209, ...templates20261210, ...templates20261211, ...templates20261212, ...templates20261213];
+export const templates: PptTemplate[] = [...originalTemplates, ...dailyTemplates, ...templates20260910, ...templates20260910Round2, ...templates20260911, ...templates20260911Round2, ...templates20260928, ...templates20261019, ...templates20261019Round2, ...templates20261020, ...templates20261021, ...templates20261110, ...templates20261112, ...templates20261113, ...templates20261117, ...templates20261124, ...templates20261125, ...templates20261126, ...templates20261127, ...templates20261128, ...templates20261129, ...templates20261130, ...templates20261201, ...templates20261202, ...templates20261203, ...templates20261205, ...templates20261206, ...templates20261207, ...templates20261208, ...templates20261209, ...templates20261210, ...templates20261211, ...templates20261212, ...templates20261213, ...templates20261215, ...templates20261216, ...templates20261217, ...templates20261218, ...templates20261219, ...templates20261220, ...templates20261221, ...templates20261222, ...templates20261223];
+
+const businessCategories = new Set(["business-plan", "pitch-deck", "company-profile", "marketing", "project-proposal", "sales-report", "product-roadmap"]);
+export const businessTemplates = templates.filter((item) => businessCategories.has(item.categorySlug));
 
 export function getTemplate(slug: string) { return templates.find((template) => template.slug === slug); }
 export function getTemplateCategory(slug: string) { return templateCategories.find((category) => category.slug === slug); }

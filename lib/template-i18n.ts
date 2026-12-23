@@ -2049,6 +2049,208 @@ const localized20261203Names: Partial<Record<Locale, Record<string, [string, str
   }
 };
 
+const localized20261216Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "wholesale-candle-business-plan": ["免费蜡烛批发商业计划 PowerPoint 模板", "蜡烛批发商业计划"],
+    "group-trip-poll-startup-pitch": ["免费团体旅行投票应用路演 PowerPoint 模板", "团体旅行投票应用路演"],
+    "wooden-toy-workshop-company-profile": ["免费木制玩具工坊介绍 PowerPoint 模板", "木制玩具工坊介绍"],
+    "bubble-tea-loyalty-marketing-plan": ["免费珍珠奶茶集点营销计划 PowerPoint 模板", "珍珠奶茶集点营销计划"],
+    "lunchtime-chess-club-project-proposal": ["免费校园午间国际象棋社提案 PowerPoint 模板", "校园午间国际象棋社提案"],
+    "sales-cycle-length-report": ["免费销售周期分析报告 PowerPoint 模板", "销售周期分析报告"],
+    "telling-time-half-past-lesson": ["免费认识钟表与半点读法 PowerPoint 模板", "认识钟表与半点读法"],
+    "landscape-horizon-thesis-defense": ["免费风景画地平线研究答辩 PowerPoint 模板", "风景画地平线研究答辩"],
+    "meal-recall-clinical-case": ["免费膳食回顾病例讨论 PowerPoint 模板", "膳食回顾病例讨论"],
+    "library-chatbot-evaluation": ["免费图书馆 AI 聊天机器人评估 PowerPoint 模板", "图书馆 AI 聊天机器人评估"],
+    "shadow-puppet-design-portfolio": ["免费皮影偶设计作品集 PowerPoint 模板", "皮影偶设计作品集"],
+    "recurring-events-product-roadmap": ["免费日历重复日程功能路线图 PowerPoint 模板", "日历重复日程功能路线图"],
+  },
+  "zh-TW": {
+    "wholesale-candle-business-plan": ["免費蠟燭批發商業計畫 PowerPoint 範本", "蠟燭批發商業計畫"],
+    "group-trip-poll-startup-pitch": ["免費團體旅遊投票應用程式募資簡報 PowerPoint 範本", "團體旅遊投票應用程式募資簡報"],
+    "wooden-toy-workshop-company-profile": ["免費木製玩具工坊介紹 PowerPoint 範本", "木製玩具工坊介紹"],
+    "bubble-tea-loyalty-marketing-plan": ["免費珍珠奶茶集點行銷計畫 PowerPoint 範本", "珍珠奶茶集點行銷計畫"],
+    "lunchtime-chess-club-project-proposal": ["免費校園午間西洋棋社提案 PowerPoint 範本", "校園午間西洋棋社提案"],
+    "sales-cycle-length-report": ["免費銷售週期分析報告 PowerPoint 範本", "銷售週期分析報告"],
+    "telling-time-half-past-lesson": ["免費認識時鐘與半點讀法 PowerPoint 範本", "認識時鐘與半點讀法"],
+    "landscape-horizon-thesis-defense": ["免費風景畫地平線研究口試 PowerPoint 範本", "風景畫地平線研究口試"],
+    "meal-recall-clinical-case": ["免費飲食回憶訪談病例討論 PowerPoint 範本", "飲食回憶訪談病例討論"],
+    "library-chatbot-evaluation": ["免費圖書館 AI 聊天機器人評估 PowerPoint 範本", "圖書館 AI 聊天機器人評估"],
+    "shadow-puppet-design-portfolio": ["免費皮影偶設計作品集 PowerPoint 範本", "皮影偶設計作品集"],
+    "recurring-events-product-roadmap": ["免費行事曆重複活動功能藍圖 PowerPoint 範本", "行事曆重複活動功能藍圖"],
+  },
+  ja: {
+    "wholesale-candle-business-plan": ["キャンドル卸売の事業計画用の無料 PowerPoint テンプレート", "キャンドル卸売の事業計画"],
+    "group-trip-poll-startup-pitch": ["グループ旅行の日程投票アプリのピッチ用の無料 PowerPoint テンプレート", "グループ旅行の日程投票アプリのピッチ"],
+    "wooden-toy-workshop-company-profile": ["木のおもちゃ工房の会社紹介用の無料 PowerPoint テンプレート", "木のおもちゃ工房の会社紹介"],
+    "bubble-tea-loyalty-marketing-plan": ["タピオカティー店のスタンプカード販促計画用の無料 PowerPoint テンプレート", "タピオカティー店のスタンプカード販促計画"],
+    "lunchtime-chess-club-project-proposal": ["昼休みのチェスクラブ設立提案用の無料 PowerPoint テンプレート", "昼休みのチェスクラブ設立提案"],
+    "sales-cycle-length-report": ["営業サイクルの期間分析レポート用の無料 PowerPoint テンプレート", "営業サイクルの期間分析レポート"],
+    "telling-time-half-past-lesson": ["時計の読み方と「何時半」の授業用の無料 PowerPoint テンプレート", "時計の読み方と「何時半」の授業"],
+    "landscape-horizon-thesis-defense": ["風景画の地平線に関する論文発表用の無料 PowerPoint テンプレート", "風景画の地平線に関する論文発表"],
+    "meal-recall-clinical-case": ["食事の聞き取りに関する症例検討用の無料 PowerPoint テンプレート", "食事の聞き取りに関する症例検討"],
+    "library-chatbot-evaluation": ["図書館のAIチャットボット評価用の無料 PowerPoint テンプレート", "図書館のAIチャットボット評価"],
+    "shadow-puppet-design-portfolio": ["影絵人形のデザイン作品集用の無料 PowerPoint テンプレート", "影絵人形のデザイン作品集"],
+    "recurring-events-product-roadmap": ["カレンダーの繰り返し予定機能のロードマップ用の無料 PowerPoint テンプレート", "カレンダーの繰り返し予定機能のロードマップ"],
+  },
+  ko: {
+    "wholesale-candle-business-plan": ["양초 도매 사업 계획 무료 PowerPoint 템플릿", "양초 도매 사업 계획"],
+    "group-trip-poll-startup-pitch": ["단체 여행 투표 앱 투자 유치 발표 무료 PowerPoint 템플릿", "단체 여행 투표 앱 투자 유치 발표"],
+    "wooden-toy-workshop-company-profile": ["나무 장난감 공방 소개 무료 PowerPoint 템플릿", "나무 장난감 공방 소개"],
+    "bubble-tea-loyalty-marketing-plan": ["버블티 적립 카드 마케팅 계획 무료 PowerPoint 템플릿", "버블티 적립 카드 마케팅 계획"],
+    "lunchtime-chess-club-project-proposal": ["점심시간 체스 동아리 제안 무료 PowerPoint 템플릿", "점심시간 체스 동아리 제안"],
+    "sales-cycle-length-report": ["영업 주기 분석 보고서 무료 PowerPoint 템플릿", "영업 주기 분석 보고서"],
+    "telling-time-half-past-lesson": ["시계로 몇 시 반인지 읽는 수업 무료 PowerPoint 템플릿", "시계로 몇 시 반인지 읽는 수업"],
+    "landscape-horizon-thesis-defense": ["풍경화의 지평선 연구 논문 심사 무료 PowerPoint 템플릿", "풍경화의 지평선 연구 논문 심사"],
+    "meal-recall-clinical-case": ["식사 회상 면담 증례 토의 무료 PowerPoint 템플릿", "식사 회상 면담 증례 토의"],
+    "library-chatbot-evaluation": ["도서관 AI 챗봇 평가 무료 PowerPoint 템플릿", "도서관 AI 챗봇 평가"],
+    "shadow-puppet-design-portfolio": ["그림자 인형 디자인 포트폴리오 무료 PowerPoint 템플릿", "그림자 인형 디자인 포트폴리오"],
+    "recurring-events-product-roadmap": ["캘린더 반복 일정 기능 로드맵 무료 PowerPoint 템플릿", "캘린더 반복 일정 기능 로드맵"],
+  },
+  fr: {
+    "wholesale-candle-business-plan": ["Plan d’affaires pour la vente de bougies en gros – Modèle PowerPoint gratuit", "Plan d’affaires pour la vente de bougies en gros"],
+    "group-trip-poll-startup-pitch": ["Pitch d’une application de vote pour les voyages en groupe – Modèle PowerPoint gratuit", "Pitch d’une application de vote pour les voyages en groupe"],
+    "wooden-toy-workshop-company-profile": ["Présentation d’un atelier de jouets en bois – Modèle PowerPoint gratuit", "Présentation d’un atelier de jouets en bois"],
+    "bubble-tea-loyalty-marketing-plan": ["Programme de fidélité pour un bar à thé aux perles – Modèle PowerPoint gratuit", "Programme de fidélité pour un bar à thé aux perles"],
+    "lunchtime-chess-club-project-proposal": ["Projet de club d’échecs à la pause déjeuner – Modèle PowerPoint gratuit", "Projet de club d’échecs à la pause déjeuner"],
+    "sales-cycle-length-report": ["Rapport sur la durée du cycle de vente – Modèle PowerPoint gratuit", "Rapport sur la durée du cycle de vente"],
+    "telling-time-half-past-lesson": ["Apprendre à lire les demi-heures – Modèle PowerPoint gratuit", "Apprendre à lire les demi-heures"],
+    "landscape-horizon-thesis-defense": ["Soutenance sur la ligne d’horizon en peinture – Modèle PowerPoint gratuit", "Soutenance sur la ligne d’horizon en peinture"],
+    "meal-recall-clinical-case": ["Cas clinique sur le rappel alimentaire – Modèle PowerPoint gratuit", "Cas clinique sur le rappel alimentaire"],
+    "library-chatbot-evaluation": ["Évaluation d’un agent conversationnel de bibliothèque – Modèle PowerPoint gratuit", "Évaluation d’un agent conversationnel de bibliothèque"],
+    "shadow-puppet-design-portfolio": ["Portfolio de marionnettes d’ombres – Modèle PowerPoint gratuit", "Portfolio de marionnettes d’ombres"],
+    "recurring-events-product-roadmap": ["Feuille de route des événements récurrents – Modèle PowerPoint gratuit", "Feuille de route des événements récurrents"],
+  },
+  es: {
+    "wholesale-candle-business-plan": ["Plan de negocio de venta de velas al por mayor – Plantilla de PowerPoint gratuita", "Plan de negocio de venta de velas al por mayor"],
+    "group-trip-poll-startup-pitch": ["Presentación de una aplicación de votación para viajes en grupo – Plantilla de PowerPoint gratuita", "Presentación de una aplicación de votación para viajes en grupo"],
+    "wooden-toy-workshop-company-profile": ["Perfil de un taller de juguetes de madera – Plantilla de PowerPoint gratuita", "Perfil de un taller de juguetes de madera"],
+    "bubble-tea-loyalty-marketing-plan": ["Plan de fidelización para una tienda de té de burbujas – Plantilla de PowerPoint gratuita", "Plan de fidelización para una tienda de té de burbujas"],
+    "lunchtime-chess-club-project-proposal": ["Propuesta de club de ajedrez al mediodía – Plantilla de PowerPoint gratuita", "Propuesta de club de ajedrez al mediodía"],
+    "sales-cycle-length-report": ["Informe de duración del ciclo de ventas – Plantilla de PowerPoint gratuita", "Informe de duración del ciclo de ventas"],
+    "telling-time-half-past-lesson": ["Aprender a leer las horas y las medias horas – Plantilla de PowerPoint gratuita", "Aprender a leer las horas y las medias horas"],
+    "landscape-horizon-thesis-defense": ["Defensa de tesis sobre el horizonte en la pintura de paisajes – Plantilla de PowerPoint gratuita", "Defensa de tesis sobre el horizonte en la pintura de paisajes"],
+    "meal-recall-clinical-case": ["Caso clínico sobre el recordatorio alimentario – Plantilla de PowerPoint gratuita", "Caso clínico sobre el recordatorio alimentario"],
+    "library-chatbot-evaluation": ["Evaluación de un chatbot de biblioteca – Plantilla de PowerPoint gratuita", "Evaluación de un chatbot de biblioteca"],
+    "shadow-puppet-design-portfolio": ["Portafolio de títeres de sombras – Plantilla de PowerPoint gratuita", "Portafolio de títeres de sombras"],
+    "recurring-events-product-roadmap": ["Hoja de ruta de eventos recurrentes del calendario – Plantilla de PowerPoint gratuita", "Hoja de ruta de eventos recurrentes del calendario"],
+  },
+  ru: {
+    "wholesale-candle-business-plan": ["Бизнес-план оптовой продажи свечей — бесплатный шаблон PowerPoint", "Бизнес-план оптовой продажи свечей"],
+    "group-trip-poll-startup-pitch": ["Презентация приложения для выбора дат групповой поездки — бесплатный шаблон PowerPoint", "Презентация приложения для выбора дат групповой поездки"],
+    "wooden-toy-workshop-company-profile": ["Знакомство с мастерской деревянных игрушек — бесплатный шаблон PowerPoint", "Знакомство с мастерской деревянных игрушек"],
+    "bubble-tea-loyalty-marketing-plan": ["Программа лояльности для кафе бабл-ти — бесплатный шаблон PowerPoint", "Программа лояльности для кафе бабл-ти"],
+    "lunchtime-chess-club-project-proposal": ["Проект школьного шахматного клуба на большой перемене — бесплатный шаблон PowerPoint", "Проект школьного шахматного клуба на большой перемене"],
+    "sales-cycle-length-report": ["Отчёт о длительности цикла продаж — бесплатный шаблон PowerPoint", "Отчёт о длительности цикла продаж"],
+    "telling-time-half-past-lesson": ["Урок чтения времени по часам с шагом в полчаса — бесплатный шаблон PowerPoint", "Урок чтения времени по часам с шагом в полчаса"],
+    "landscape-horizon-thesis-defense": ["Защита исследования линии горизонта в пейзаже — бесплатный шаблон PowerPoint", "Защита исследования линии горизонта в пейзаже"],
+    "meal-recall-clinical-case": ["Клинический разбор пищевого анамнеза — бесплатный шаблон PowerPoint", "Клинический разбор пищевого анамнеза"],
+    "library-chatbot-evaluation": ["Оценка библиотечного ИИ-чат-бота — бесплатный шаблон PowerPoint", "Оценка библиотечного ИИ-чат-бота"],
+    "shadow-puppet-design-portfolio": ["Портфолио кукол для театра теней — бесплатный шаблон PowerPoint", "Портфолио кукол для театра теней"],
+    "recurring-events-product-roadmap": ["Дорожная карта повторяющихся событий календаря — бесплатный шаблон PowerPoint", "Дорожная карта повторяющихся событий календаря"],
+  },
+};
+
+const localized20261215Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
+  "zh-CN": {
+    "piano-tuning-business-plan": ["免费钢琴调律服务商业计划 PowerPoint 模板", "钢琴调律服务商业计划"],
+    "campus-clothing-swap-app-pitch": ["免费校园换衣应用创业路演 PowerPoint 模板", "校园换衣应用创业路演"],
+    "guided-kayak-tour-company-profile": ["免费皮划艇导览公司介绍 PowerPoint 模板", "皮划艇导览公司介绍"],
+    "perfume-discovery-set-marketing-plan": ["免费香水试香套装营销计划 PowerPoint 模板", "香水试香套装营销计划"],
+    "shopfront-mural-project-proposal": ["免费店面壁画项目提案 PowerPoint 模板", "店面壁画项目提案"],
+    "units-per-transaction-sales-report": ["免费零售客单件数销售报告 PowerPoint 模板", "零售客单件数销售报告"],
+    "prepositions-of-place-english-lesson": ["免费英语方位介词课 PowerPoint 模板", "英语方位介词课"],
+    "silent-film-intertitle-thesis-defense": ["免费默片字幕卡研究答辩 PowerPoint 模板", "默片字幕卡研究答辩"],
+    "audiology-listening-history-clinical-case": ["免费听力学问诊病例讨论 PowerPoint 模板", "听力学问诊病例讨论"],
+    "fruit-sorting-computer-vision-brief": ["免费水果分拣计算机视觉方案 PowerPoint 模板", "水果分拣计算机视觉方案"],
+    "stained-glass-window-portfolio": ["免费彩绘玻璃窗作品集 PowerPoint 模板", "彩绘玻璃窗作品集"],
+    "version-history-product-roadmap": ["免费文档版本历史功能路线图 PowerPoint 模板", "文档版本历史功能路线图"],
+  },
+  "zh-TW": {
+    "piano-tuning-business-plan": ["免費鋼琴調音服務營運計畫 PowerPoint 範本", "鋼琴調音服務營運計畫"],
+    "campus-clothing-swap-app-pitch": ["免費校園衣物交換應用程式創業簡報 PowerPoint 範本", "校園衣物交換應用程式創業簡報"],
+    "guided-kayak-tour-company-profile": ["免費獨木舟導覽公司介紹 PowerPoint 範本", "獨木舟導覽公司介紹"],
+    "perfume-discovery-set-marketing-plan": ["免費香水試香組行銷計畫 PowerPoint 範本", "香水試香組行銷計畫"],
+    "shopfront-mural-project-proposal": ["免費店面壁畫專案提案 PowerPoint 範本", "店面壁畫專案提案"],
+    "units-per-transaction-sales-report": ["免費零售平均每筆交易件數報告 PowerPoint 範本", "零售平均每筆交易件數報告"],
+    "prepositions-of-place-english-lesson": ["免費英語地方介系詞教案 PowerPoint 範本", "英語地方介系詞教案"],
+    "silent-film-intertitle-thesis-defense": ["免費默片字幕卡論文口試 PowerPoint 範本", "默片字幕卡論文口試"],
+    "audiology-listening-history-clinical-case": ["免費聽力學問診病例討論 PowerPoint 範本", "聽力學問診病例討論"],
+    "fruit-sorting-computer-vision-brief": ["免費水果分揀電腦視覺方案 PowerPoint 範本", "水果分揀電腦視覺方案"],
+    "stained-glass-window-portfolio": ["免費彩色玻璃窗作品集 PowerPoint 範本", "彩色玻璃窗作品集"],
+    "version-history-product-roadmap": ["免費文件版本紀錄功能藍圖 PowerPoint 範本", "文件版本紀錄功能藍圖"],
+  },
+  ja: {
+    "piano-tuning-business-plan": ["無料のピアノ調律サービスの事業計画用 PowerPoint テンプレート", "ピアノ調律サービスの事業計画"],
+    "campus-clothing-swap-app-pitch": ["無料の学内衣類交換アプリの起業ピッチ用 PowerPoint テンプレート", "学内衣類交換アプリの起業ピッチ"],
+    "guided-kayak-tour-company-profile": ["無料のカヤックツアー会社紹介用 PowerPoint テンプレート", "カヤックツアー会社紹介"],
+    "perfume-discovery-set-marketing-plan": ["無料の香水お試しセットの販促計画用 PowerPoint テンプレート", "香水お試しセットの販促計画"],
+    "shopfront-mural-project-proposal": ["無料の店舗壁画プロジェクト提案用 PowerPoint テンプレート", "店舗壁画プロジェクト提案"],
+    "units-per-transaction-sales-report": ["無料の小売店の客単点数レポート用 PowerPoint テンプレート", "小売店の客単点数レポート"],
+    "prepositions-of-place-english-lesson": ["無料の場所を表す英語の前置詞の授業用 PowerPoint テンプレート", "場所を表す英語の前置詞の授業"],
+    "silent-film-intertitle-thesis-defense": ["無料の無声映画の中間字幕に関する論文発表用 PowerPoint テンプレート", "無声映画の中間字幕に関する論文発表"],
+    "audiology-listening-history-clinical-case": ["無料の聴取状況の問診に関する症例検討用 PowerPoint テンプレート", "聴取状況の問診に関する症例検討"],
+    "fruit-sorting-computer-vision-brief": ["無料の果物選別のための画像認識用 PowerPoint テンプレート", "果物選別のための画像認識"],
+    "stained-glass-window-portfolio": ["無料のステンドグラスの作品集用 PowerPoint テンプレート", "ステンドグラスの作品集"],
+    "version-history-product-roadmap": ["無料の文書の版履歴機能のロードマップ用 PowerPoint テンプレート", "文書の版履歴機能のロードマップ"],
+  },
+  ko: {
+    "piano-tuning-business-plan": ["무료 피아노 조율 서비스 사업 계획 PowerPoint 템플릿", "피아노 조율 서비스 사업 계획"],
+    "campus-clothing-swap-app-pitch": ["무료 교내 의류 교환 앱 창업 피치 PowerPoint 템플릿", "교내 의류 교환 앱 창업 피치"],
+    "guided-kayak-tour-company-profile": ["무료 카약 투어 회사 소개 PowerPoint 템플릿", "카약 투어 회사 소개"],
+    "perfume-discovery-set-marketing-plan": ["무료 향수 체험 세트 마케팅 계획 PowerPoint 템플릿", "향수 체험 세트 마케팅 계획"],
+    "shopfront-mural-project-proposal": ["무료 상점 외벽 벽화 프로젝트 제안 PowerPoint 템플릿", "상점 외벽 벽화 프로젝트 제안"],
+    "units-per-transaction-sales-report": ["무료 거래당 평균 판매 수량 보고서 PowerPoint 템플릿", "거래당 평균 판매 수량 보고서"],
+    "prepositions-of-place-english-lesson": ["무료 장소를 나타내는 영어 전치사 수업 PowerPoint 템플릿", "장소를 나타내는 영어 전치사 수업"],
+    "silent-film-intertitle-thesis-defense": ["무료 무성 영화 중간 자막 논문 심사 PowerPoint 템플릿", "무성 영화 중간 자막 논문 심사"],
+    "audiology-listening-history-clinical-case": ["무료 청취 상황 문진 사례 토의 PowerPoint 템플릿", "청취 상황 문진 사례 토의"],
+    "fruit-sorting-computer-vision-brief": ["무료 과일 선별 컴퓨터 비전 PowerPoint 템플릿", "과일 선별 컴퓨터 비전"],
+    "stained-glass-window-portfolio": ["무료 스테인드글라스 창 작품집 PowerPoint 템플릿", "스테인드글라스 창 작품집"],
+    "version-history-product-roadmap": ["무료 문서 버전 기록 기능 로드맵 PowerPoint 템플릿", "문서 버전 기록 기능 로드맵"],
+  },
+  fr: {
+    "piano-tuning-business-plan": ["Plan d’affaires pour un accordeur de pianos · Modèle PowerPoint gratuit", "Plan d’affaires pour un accordeur de pianos"],
+    "campus-clothing-swap-app-pitch": ["Pitch d’application de troc de vêtements sur le campus · Modèle PowerPoint gratuit", "Pitch d’application de troc de vêtements sur le campus"],
+    "guided-kayak-tour-company-profile": ["Présentation d’une agence de balades en kayak · Modèle PowerPoint gratuit", "Présentation d’une agence de balades en kayak"],
+    "perfume-discovery-set-marketing-plan": ["Plan marketing pour un coffret découverte de parfums · Modèle PowerPoint gratuit", "Plan marketing pour un coffret découverte de parfums"],
+    "shopfront-mural-project-proposal": ["Projet de fresque sur une devanture · Modèle PowerPoint gratuit", "Projet de fresque sur une devanture"],
+    "units-per-transaction-sales-report": ["Rapport sur le nombre d’articles par ticket · Modèle PowerPoint gratuit", "Rapport sur le nombre d’articles par ticket"],
+    "prepositions-of-place-english-lesson": ["Cours d’anglais sur les prépositions de lieu · Modèle PowerPoint gratuit", "Cours d’anglais sur les prépositions de lieu"],
+    "silent-film-intertitle-thesis-defense": ["Soutenance sur les intertitres du cinéma muet · Modèle PowerPoint gratuit", "Soutenance sur les intertitres du cinéma muet"],
+    "audiology-listening-history-clinical-case": ["Cas clinique sur les situations d’écoute en audiologie · Modèle PowerPoint gratuit", "Cas clinique sur les situations d’écoute en audiologie"],
+    "fruit-sorting-computer-vision-brief": ["Vision par ordinateur pour le tri des fruits · Modèle PowerPoint gratuit", "Vision par ordinateur pour le tri des fruits"],
+    "stained-glass-window-portfolio": ["Portfolio de vitraux · Modèle PowerPoint gratuit", "Portfolio de vitraux"],
+    "version-history-product-roadmap": ["Feuille de route de l’historique des versions · Modèle PowerPoint gratuit", "Feuille de route de l’historique des versions"],
+  },
+  es: {
+    "piano-tuning-business-plan": ["Plan de negocio de afinación de pianos · Plantilla de PowerPoint gratis", "Plan de negocio de afinación de pianos"],
+    "campus-clothing-swap-app-pitch": ["Pitch de una aplicación de intercambio de ropa en el campus · Plantilla de PowerPoint gratis", "Pitch de una aplicación de intercambio de ropa en el campus"],
+    "guided-kayak-tour-company-profile": ["Perfil de una empresa de excursiones en kayak · Plantilla de PowerPoint gratis", "Perfil de una empresa de excursiones en kayak"],
+    "perfume-discovery-set-marketing-plan": ["Plan de marketing para un estuche de muestras de perfume · Plantilla de PowerPoint gratis", "Plan de marketing para un estuche de muestras de perfume"],
+    "shopfront-mural-project-proposal": ["Propuesta de mural para un escaparate · Plantilla de PowerPoint gratis", "Propuesta de mural para un escaparate"],
+    "units-per-transaction-sales-report": ["Informe de unidades por transacción · Plantilla de PowerPoint gratis", "Informe de unidades por transacción"],
+    "prepositions-of-place-english-lesson": ["Clase de inglés sobre preposiciones de lugar · Plantilla de PowerPoint gratis", "Clase de inglés sobre preposiciones de lugar"],
+    "silent-film-intertitle-thesis-defense": ["Defensa de tesis sobre los intertítulos del cine mudo · Plantilla de PowerPoint gratis", "Defensa de tesis sobre los intertítulos del cine mudo"],
+    "audiology-listening-history-clinical-case": ["Caso clínico de audiología sobre situaciones de escucha · Plantilla de PowerPoint gratis", "Caso clínico de audiología sobre situaciones de escucha"],
+    "fruit-sorting-computer-vision-brief": ["Visión artificial para clasificar frutas · Plantilla de PowerPoint gratis", "Visión artificial para clasificar frutas"],
+    "stained-glass-window-portfolio": ["Portafolio de vitrales · Plantilla de PowerPoint gratis", "Portafolio de vitrales"],
+    "version-history-product-roadmap": ["Hoja de ruta del historial de versiones · Plantilla de PowerPoint gratis", "Hoja de ruta del historial de versiones"],
+  },
+  ru: {
+    "piano-tuning-business-plan": ["Бизнес-план мастера по настройке фортепиано · Бесплатный шаблон PowerPoint", "Бизнес-план мастера по настройке фортепиано"],
+    "campus-clothing-swap-app-pitch": ["Питч приложения для обмена одеждой в кампусе · Бесплатный шаблон PowerPoint", "Питч приложения для обмена одеждой в кампусе"],
+    "guided-kayak-tour-company-profile": ["Презентация компании по организации туров на каяках · Бесплатный шаблон PowerPoint", "Презентация компании по организации туров на каяках"],
+    "perfume-discovery-set-marketing-plan": ["Маркетинговый план для набора пробников духов · Бесплатный шаблон PowerPoint", "Маркетинговый план для набора пробников духов"],
+    "shopfront-mural-project-proposal": ["Проект росписи витрины · Бесплатный шаблон PowerPoint", "Проект росписи витрины"],
+    "units-per-transaction-sales-report": ["Отчёт о среднем количестве товаров в чеке · Бесплатный шаблон PowerPoint", "Отчёт о среднем количестве товаров в чеке"],
+    "prepositions-of-place-english-lesson": ["Урок английского языка о предлогах места · Бесплатный шаблон PowerPoint", "Урок английского языка о предлогах места"],
+    "silent-film-intertitle-thesis-defense": ["Защита работы об интертитрах немого кино · Бесплатный шаблон PowerPoint", "Защита работы об интертитрах немого кино"],
+    "audiology-listening-history-clinical-case": ["Разбор анамнеза в аудиологии · Бесплатный шаблон PowerPoint", "Разбор анамнеза в аудиологии"],
+    "fruit-sorting-computer-vision-brief": ["Компьютерное зрение для сортировки фруктов · Бесплатный шаблон PowerPoint", "Компьютерное зрение для сортировки фруктов"],
+    "stained-glass-window-portfolio": ["Портфолио витражей · Бесплатный шаблон PowerPoint", "Портфолио витражей"],
+    "version-history-product-roadmap": ["Дорожная карта функции истории версий · Бесплатный шаблон PowerPoint", "Дорожная карта функции истории версий"],
+  },
+};
+
 const localized20261213Names: Partial<Record<Locale, Record<string, [string, string]>>> = {
   "zh-CN": {
     "bouldering-gym-business-plan": ["免费抱石攀岩馆商业计划书 PowerPoint 模板", "抱石攀岩馆商业计划书"],
@@ -2343,13 +2545,366 @@ const localized20261207Names: Partial<Record<Locale, Record<string, [string, str
   },
 };
 
+const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = {
+  "event-photo-booth-business-plan": {
+    "zh-CN": "活动拍照亭租赁商业计划", "zh-TW": "活動拍照亭租賃商業計畫", ja: "イベント用フォトブースのレンタル事業計画", ko: "행사 포토부스 대여 사업 계획",
+    fr: "Plan d’affaires de location de bornes photo", es: "Plan de negocio de alquiler de fotomatones", ru: "Бизнес-план аренды фотобудок",
+  },
+  "tennis-court-scheduler-startup-pitch": {
+    "zh-CN": "网球赛事排程应用融资路演", "zh-TW": "網球賽事排程應用募資簡報", ja: "テニス大会日程調整アプリの投資家向けピッチ", ko: "테니스 대회 일정 관리 앱 투자 제안",
+    fr: "Pitch d’une application de planification de tournois de tennis", es: "Pitch de una aplicación para programar torneos de tenis", ru: "Презентация приложения для планирования теннисных турниров",
+  },
+  "aquarium-maintenance-company-profile": {
+    "zh-CN": "水族箱养护公司介绍", "zh-TW": "水族箱維護公司簡介", ja: "水槽メンテナンス会社の紹介", ko: "수족관 관리 업체 소개",
+    fr: "Présentation d’une entreprise d’entretien d’aquariums", es: "Perfil de empresa de mantenimiento de acuarios", ru: "Презентация компании по обслуживанию аквариумов",
+  },
+  "roller-rink-beginner-night-marketing-plan": {
+    "zh-CN": "轮滑场新手之夜营销计划", "zh-TW": "溜冰場新手之夜行銷計畫", ja: "ローラースケート初心者向けイベントの販促計画", ko: "롤러스케이트장 초보자 행사 마케팅 계획",
+    fr: "Plan marketing pour une soirée d’initiation au roller", es: "Plan de marketing para una noche de iniciación al patinaje", ru: "Маркетинговый план вечера для начинающих роллеров",
+  },
+  "ukulele-lending-project-proposal": {
+    "zh-CN": "尤克里里外借项目提案", "zh-TW": "烏克麗麗借用計畫提案", ja: "ウクレレ貸出プロジェクトの提案", ko: "우쿨렐레 대여 사업 제안",
+    fr: "Projet de prêt de ukulélés", es: "Propuesta de préstamo de ukeleles", ru: "Проект проката укулеле",
+  },
+  "sales-quota-attainment-report": {
+    "zh-CN": "销售目标达成率报告", "zh-TW": "銷售目標達成率報告", ja: "販売目標の達成率レポート", ko: "판매 목표 달성률 보고서",
+    fr: "Rapport sur le taux d’atteinte des objectifs de vente", es: "Informe de cumplimiento de la cuota de ventas", ru: "Отчёт о выполнении плана продаж",
+  },
+  "moon-phases-light-and-view-lesson": {
+    "zh-CN": "月相变化科学课", "zh-TW": "月相變化自然科學課", ja: "月の満ち欠けの理科授業", ko: "달의 위상 변화 과학 수업",
+    fr: "Leçon de sciences sur les phases de la Lune", es: "Clase de ciencias sobre las fases de la Luna", ru: "Урок о фазах Луны",
+  },
+  "comic-sound-lettering-thesis-defense": {
+    "zh-CN": "漫画拟声字设计论文答辩", "zh-TW": "漫畫擬聲字設計論文口試", ja: "漫画の描き文字に関する論文審査", ko: "만화 효과음 레터링 논문 심사",
+    fr: "Soutenance sur le lettrage des onomatopées en bande dessinée", es: "Defensa de tesis sobre la rotulación de onomatopeyas en el cómic", ru: "Защита работы об оформлении звуковых эффектов в комиксах",
+  },
+  "smell-change-history-clinical-case": {
+    "zh-CN": "嗅觉变化病史采集教学病例", "zh-TW": "嗅覺變化病史詢問教學病例", ja: "嗅覚の変化を聞き取る問診症例", ko: "후각 변화 병력 청취 교육 증례",
+    fr: "Cas clinique sur l’évolution de l’odorat", es: "Caso clínico sobre cambios en el olfato", ru: "Клинический случай изменения обоняния",
+  },
+  "bird-call-detection-ai-review": {
+    "zh-CN": "鸟鸣检测 AI 评估", "zh-TW": "鳥鳴偵測 AI 評估", ja: "鳥の鳴き声を検出する AI の評価", ko: "새소리 감지 AI 평가",
+    fr: "Évaluation de la détection des chants d’oiseaux par IA", es: "Evaluación de IA para detectar cantos de aves", ru: "Оценка ИИ для обнаружения птичьих голосов",
+  },
+  "snail-mascot-character-design-portfolio": {
+    "zh-CN": "蜗牛吉祥物角色设计作品集", "zh-TW": "蝸牛吉祥物角色設計作品集", ja: "カタツムリのマスコットデザイン作品集", ko: "달팽이 마스코트 디자인 포트폴리오",
+    fr: "Portfolio de création d’une mascotte escargot", es: "Portafolio de diseño de una mascota caracol", ru: "Портфолио дизайна персонажа-улитки",
+  },
+  "save-for-later-cart-product-roadmap": {
+    "zh-CN": "购物车稍后购买功能路线图", "zh-TW": "購物車稍後購買功能藍圖", ja: "カートの「あとで買う」機能のロードマップ", ko: "장바구니 나중에 구매 기능 로드맵",
+    fr: "Feuille de route de la fonction « Garder pour plus tard »", es: "Hoja de ruta de la función «Guardar para después»", ru: "Дорожная карта функции «Отложить на потом»",
+  },
+  "indoor-mini-golf-business-plan": {
+    "zh-CN": "室内迷你高尔夫商业计划", "zh-TW": "室內迷你高爾夫商業計畫", ja: "屋内ミニゴルフ場の事業計画", ko: "실내 미니 골프장 사업 계획",
+    fr: "Plan d’affaires pour un minigolf couvert", es: "Plan de negocio para un minigolf cubierto", ru: "Бизнес-план крытого мини-гольфа",
+  },
+  "airport-lost-luggage-startup-pitch": {
+    "zh-CN": "机场行李找回创业路演", "zh-TW": "機場行李協尋創業簡報", ja: "空港の手荷物捜索サービスの事業提案", ko: "공항 수하물 찾기 스타트업 투자 제안",
+    fr: "Pitch de startup pour retrouver les bagages à l’aéroport", es: "Presentación de una startup de localización de equipaje", ru: "Презентация стартапа по поиску багажа в аэропорту",
+  },
+  "office-relocation-company-profile": {
+    "zh-CN": "办公室搬迁公司介绍", "zh-TW": "辦公室搬遷公司簡介", ja: "オフィス移転会社の紹介", ko: "사무실 이전 업체 소개",
+    fr: "Présentation d’une entreprise de déménagement de bureaux", es: "Perfil de empresa de mudanzas de oficinas", ru: "Презентация компании по переезду офисов",
+  },
+  "kite-festival-workshop-marketing-plan": {
+    "zh-CN": "风筝节亲子工坊营销计划", "zh-TW": "風箏節親子工作坊行銷計畫", ja: "凧まつりの親子教室の集客計画", ko: "연 축제 가족 체험 행사 홍보 계획",
+    fr: "Plan marketing pour un atelier de festival de cerfs-volants", es: "Plan de marketing para un taller en un festival de cometas", ru: "Маркетинговый план мастерской на фестивале воздушных змеев",
+  },
+  "campus-bike-pump-station-proposal": {
+    "zh-CN": "校园自行车打气站项目提案", "zh-TW": "校園自行車打氣站計畫提案", ja: "学内の自転車用空気入れ設置計画", ko: "교내 자전거 공기 주입소 설치 제안",
+    fr: "Projet de station de gonflage pour vélos sur le campus", es: "Proyecto de estación de inflado de bicicletas en el campus", ru: "Проект велонасосной станции в кампусе",
+  },
+  "new-vs-returning-customer-sales-report": {
+    "zh-CN": "新老客户销售额对比报告", "zh-TW": "新舊客戶銷售額比較報告", ja: "新規顧客とリピーターの売上比較", ko: "신규 고객과 재구매 고객 매출 비교 보고서",
+    fr: "Rapport des ventes aux nouveaux clients et aux clients fidèles", es: "Informe de ventas a clientes nuevos y recurrentes", ru: "Отчёт о продажах новым и постоянным клиентам",
+  },
+  "closed-compound-words-english-lesson": {
+    "zh-CN": "英语合成词连写课", "zh-TW": "英文複合字連寫教案", ja: "英語の一語で書く複合語の授業", ko: "붙여 쓰는 영어 합성어 수업",
+    fr: "Leçon d’anglais sur les mots composés soudés", es: "Clase de inglés sobre palabras compuestas sin espacio", ru: "Урок английского о сложных словах со слитным написанием",
+  },
+  "dance-stage-entrances-thesis-defense": {
+    "zh-CN": "舞蹈登场方位研究论文答辩", "zh-TW": "舞蹈出場方位研究論文口試", ja: "舞台への登場位置を扱う舞踊研究の論文審査", ko: "무용수의 무대 등장 방향에 관한 논문 심사",
+    fr: "Soutenance sur les entrées en scène en danse", es: "Defensa de tesis sobre las entradas en escena en danza", ru: "Защита работы о выходах танцовщиков на сцену",
+  },
+  "interpreter-assisted-history-clinical-case": {
+    "zh-CN": "口译协助病史采集教学病例", "zh-TW": "口譯協助病史詢問教學病例", ja: "通訳を介した問診の教育症例", ko: "통역을 통한 병력 청취 교육 사례",
+    fr: "Cas clinique sur l’entretien avec interprète", es: "Caso clínico de anamnesis con intérprete", ru: "Учебный случай сбора анамнеза с переводчиком",
+  },
+  "near-duplicate-photo-ai-review": {
+    "zh-CN": "AI 近重复照片检测评估", "zh-TW": "AI 相似照片偵測評估", ja: "AIによる類似写真検出の評価", ko: "AI 유사 사진 탐지 평가",
+    fr: "Évaluation de la détection de photos quasi identiques par IA", es: "Evaluación de IA para detectar fotos casi duplicadas", ru: "Оценка ИИ для поиска почти одинаковых фотографий",
+  },
+  "pop-up-book-paper-engineering-portfolio": {
+    "zh-CN": "立体书纸艺设计作品集", "zh-TW": "立體書紙藝設計作品集", ja: "飛び出す絵本のデザイン作品集", ko: "팝업북 종이 공예 디자인 포트폴리오",
+    fr: "Portfolio de création de livres animés en papier", es: "Portafolio de diseño de libros desplegables", ru: "Портфолио дизайнера книжек-панорам",
+  },
+  "reader-dark-mode-product-roadmap": {
+    "zh-CN": "阅读应用深色模式产品路线图", "zh-TW": "閱讀應用程式深色模式產品藍圖", ja: "読書アプリのダークモード開発ロードマップ", ko: "독서 앱 다크 모드 제품 로드맵",
+    fr: "Feuille de route du mode sombre d’une liseuse", es: "Hoja de ruta del modo oscuro de una aplicación de lectura", ru: "План внедрения тёмной темы в приложении для чтения",
+  },
+  "walk-in-barbershop-business-plan": {
+    "zh-CN": "免预约理发店商业计划", "zh-TW": "免預約理髮店商業計畫", ja: "予約不要の理容店の事業計画", ko: "예약 없이 방문하는 이발소 사업 계획",
+    fr: "Plan d’affaires pour un salon de barbier sans rendez-vous", es: "Plan de negocio para una barbería sin cita", ru: "Бизнес-план барбершопа без предварительной записи",
+  },
+  "restaurant-bill-splitting-app-pitch": {
+    "zh-CN": "餐厅分账应用创业路演", "zh-TW": "餐廳分帳應用程式創業簡報", ja: "飲食店向け割り勘アプリの事業提案", ko: "식당 더치페이 앱 투자 제안",
+    fr: "Pitch d’une application de partage de l’addition au restaurant", es: "Presentación de una aplicación para dividir la cuenta en restaurantes", ru: "Презентация приложения для разделения счёта в ресторане",
+  },
+  "office-plant-leasing-company-profile": {
+    "zh-CN": "办公室绿植租赁公司介绍", "zh-TW": "辦公室植栽租賃公司簡介", ja: "オフィス向け観葉植物レンタル会社の紹介", ko: "사무실 식물 대여 업체 소개",
+    fr: "Présentation d’une entreprise de location de plantes de bureau", es: "Perfil de empresa de alquiler de plantas para oficinas", ru: "Презентация компании по аренде растений для офиса",
+  },
+  "short-film-submissions-marketing-plan": {
+    "zh-CN": "短片电影节征片营销计划", "zh-TW": "短片影展徵件行銷計畫", ja: "短編映画祭の作品募集プロモーション計画", ko: "단편 영화제 출품작 모집 홍보 계획",
+    fr: "Plan de communication pour un appel à courts métrages", es: "Plan de difusión de una convocatoria de cortometrajes", ru: "План продвижения открытого конкурса короткометражных фильмов",
+  },
+  "park-trail-map-redesign-proposal": {
+    "zh-CN": "公园步道地图改版项目提案", "zh-TW": "公園步道地圖改版計畫提案", ja: "公園の散策マップ改訂提案", ko: "공원 산책로 지도 개선 제안",
+    fr: "Projet de refonte de la carte des sentiers d’un parc", es: "Propuesta de rediseño del mapa de senderos de un parque", ru: "Проект обновления карты парковых троп",
+  },
+  "hourly-retail-sales-report": {
+    "zh-CN": "零售门店分时销售报告", "zh-TW": "零售門市分時銷售報告", ja: "小売店の時間帯別売上レポート", ko: "소매점 시간대별 매출 보고서",
+    fr: "Rapport des ventes en magasin par heure", es: "Informe de ventas en tienda por hora", ru: "Отчёт о почасовых продажах в магазине",
+  },
+  "polygon-sorting-math-lesson": {
+    "zh-CN": "多边形分类数学课", "zh-TW": "多邊形分類數學課", ja: "多角形を見分ける算数の授業", ko: "다각형 분류 수학 수업",
+    fr: "Leçon de mathématiques sur le classement des polygones", es: "Clase de matemáticas sobre clasificación de polígonos", ru: "Урок математики о классификации многоугольников",
+  },
+  "poetic-refrain-thesis-defense": {
+    "zh-CN": "诗歌叠句研究论文答辩", "zh-TW": "詩歌疊句研究論文口試", ja: "詩のリフレインに関する論文審査", ko: "시의 후렴구 연구 논문 심사",
+    fr: "Soutenance de mémoire sur le refrain en poésie", es: "Defensa de tesis sobre el estribillo en la poesía", ru: "Защита работы о рефрене в поэзии",
+  },
+  "post-fracture-home-access-clinical-case": {
+    "zh-CN": "骨折后居家出入访谈教学病例", "zh-TW": "骨折後居家出入訪談教學病例", ja: "骨折後の自宅への出入りを聞き取る教育症例", ko: "골절 후 주거지 출입 환경 면담 교육 사례",
+    fr: "Cas clinique sur l’accès au domicile après une fracture", es: "Caso clínico sobre el acceso al domicilio tras una fractura", ru: "Учебный клинический случай о доступе в жильё после перелома",
+  },
+  "text-to-speech-pronunciation-ai-review": {
+    "zh-CN": "AI 语音合成发音评估", "zh-TW": "AI 語音合成發音評估", ja: "AI音声合成の発音評価", ko: "AI 음성 합성 발음 평가",
+    fr: "Évaluation de la prononciation en synthèse vocale par IA", es: "Evaluación de la pronunciación en la síntesis de voz con IA", ru: "Оценка произношения при синтезе речи с помощью ИИ",
+  },
+  "millinery-hat-design-portfolio": {
+    "zh-CN": "帽饰设计作品集", "zh-TW": "帽飾設計作品集", ja: "帽子デザインのポートフォリオ", ko: "모자 디자인 포트폴리오",
+    fr: "Portfolio de création de chapeaux", es: "Portafolio de diseño de sombreros", ru: "Портфолио дизайнера шляп",
+  },
+  "email-undo-send-product-roadmap": {
+    "zh-CN": "邮件撤销发送功能路线图", "zh-TW": "郵件取消傳送功能藍圖", ja: "メール送信取り消し機能のロードマップ", ko: "이메일 발송 취소 기능 로드맵",
+    fr: "Feuille de route pour l’annulation de l’envoi d’un e-mail", es: "Hoja de ruta para deshacer el envío de correos", ru: "План разработки функции отмены отправки писем",
+  },
+  "self-service-car-wash-business-plan": {
+    "zh-CN": "自助洗车场商业计划", "zh-TW": "自助洗車場商業計畫", ja: "セルフ洗車場の事業計画", ko: "셀프 세차장 사업 계획",
+    fr: "Plan d’affaires pour une station de lavage en libre-service", es: "Plan de negocio de un autolavado de autoservicio", ru: "Бизнес-план автомойки самообслуживания",
+  },
+  "umbrella-sharing-startup-pitch": {
+    "zh-CN": "共享雨伞创业路演", "zh-TW": "共享雨傘創業募資簡報", ja: "傘シェアリング事業の投資家向けピッチ", ko: "우산 공유 서비스 투자 제안",
+    fr: "Pitch d’un service de parapluies partagés", es: "Presentación para inversores de un servicio de paraguas compartidos", ru: "Презентация сервиса проката зонтов для инвесторов",
+  },
+  "custom-sneaker-studio-company-profile": {
+    "zh-CN": "球鞋手绘定制工作室介绍", "zh-TW": "手繪球鞋客製工作室簡介", ja: "スニーカーペイント工房の会社紹介", ko: "운동화 커스텀 스튜디오 소개",
+    fr: "Présentation d’un atelier de personnalisation de baskets", es: "Perfil de un estudio de zapatillas personalizadas", ru: "Презентация студии росписи кроссовок",
+  },
+  "popcorn-flavor-vote-marketing-plan": {
+    "zh-CN": "爆米花口味投票营销计划", "zh-TW": "爆米花口味票選行銷計畫", ja: "ポップコーンの味を選ぶ投票キャンペーン企画", ko: "팝콘 맛 투표 마케팅 계획",
+    fr: "Plan marketing pour élire un parfum de pop-corn", es: "Plan de marketing para votar el sabor de las palomitas", ru: "Маркетинговый план голосования за вкус попкорна",
+  },
+  "public-bottle-refill-station-proposal": {
+    "zh-CN": "公共饮水补给站项目提案", "zh-TW": "公共飲水補給站計畫提案", ja: "公共給水スポットの設置提案", ko: "공공 물병 급수대 설치 제안",
+    fr: "Projet de fontaine publique pour remplir les gourdes", es: "Propuesta de fuente pública para rellenar botellas", ru: "Проект установки питьевого фонтанчика для наполнения бутылок",
+  },
+  "price-volume-variance-sales-report": {
+    "zh-CN": "销售收入量价差异分析报告", "zh-TW": "銷售收入量價差異分析報告", ja: "売上高の価格差異・数量差異分析レポート", ko: "매출 가격 및 판매량 차이 분석 보고서",
+    fr: "Rapport sur les effets prix et volume sur les ventes", es: "Informe de ventas por variación de precio y volumen", ru: "Отчёт о влиянии цены и объёма продаж на выручку",
+  },
+  "plane-mirror-reflection-science-lesson": {
+    "zh-CN": "平面镜反射科学课", "zh-TW": "平面鏡反射自然課", ja: "平面鏡による光の反射の授業", ko: "평면거울의 빛 반사 과학 수업",
+    fr: "Cours sur la réflexion de la lumière par un miroir plan", es: "Clase de reflexión de la luz en un espejo plano", ru: "Урок об отражении света от плоского зеркала",
+  },
+  "negative-space-abstract-art-thesis-defense": {
+    "zh-CN": "抽象艺术中的负空间论文答辩", "zh-TW": "抽象藝術中的負空間論文口試", ja: "抽象芸術のネガティブスペースに関する論文発表", ko: "추상 미술의 여백에 관한 논문 심사 발표",
+    fr: "Soutenance sur l’espace négatif en art abstrait", es: "Defensa de tesis sobre el espacio negativo en el arte abstracto", ru: "Защита работы о негативном пространстве в абстрактном искусстве",
+  },
+  "knee-pain-laterality-clinical-case": {
+    "zh-CN": "膝痛侧别记录临床病例讨论", "zh-TW": "膝痛側別紀錄臨床個案討論", ja: "膝痛の左右の記録をめぐる症例検討", ko: "무릎 통증의 좌우 기록에 관한 임상 사례",
+    fr: "Cas clinique sur la latéralité d’une douleur au genou", es: "Caso clínico sobre la lateralidad del dolor de rodilla", ru: "Клинический разбор уточнения стороны боли в колене",
+  },
+  "text-to-image-spatial-prompt-evaluation": {
+    "zh-CN": "文生图 AI 空间关系提示词评测", "zh-TW": "文字生成圖片 AI 空間關係提示詞評測", ja: "画像生成AIの位置関係プロンプト評価", ko: "이미지 생성 AI의 공간 관계 프롬프트 평가",
+    fr: "Évaluation des consignes spatiales en génération d’images par IA", es: "Evaluación de instrucciones espaciales para generar imágenes con IA", ru: "Оценка пространственных подсказок для генерации изображений с помощью ИИ",
+  },
+  "vinyl-record-sleeve-design-portfolio": {
+    "zh-CN": "黑胶唱片封套设计作品集", "zh-TW": "黑膠唱片封套設計作品集", ja: "レコードジャケットデザインの作品集", ko: "바이닐 레코드 재킷 디자인 포트폴리오",
+    fr: "Portfolio de pochettes de disques vinyles", es: "Portafolio de diseño de fundas de vinilo", ru: "Портфолио дизайна конвертов для виниловых пластинок",
+  },
+  "continue-watching-product-roadmap": {
+    "zh-CN": "视频跨设备续播产品路线图", "zh-TW": "影片跨裝置續播產品藍圖", ja: "デバイス間の動画再生引き継ぎロードマップ", ko: "기기 간 동영상 이어보기 제품 로드맵",
+    fr: "Feuille de route pour la reprise de lecture entre appareils", es: "Hoja de ruta para reanudar vídeos en otro dispositivo", ru: "Дорожная карта продолжения просмотра на другом устройстве",
+  },
+  "wedding-cake-studio-business-plan": {
+    "zh-CN": "婚礼蛋糕工作室商业计划", "zh-TW": "婚禮蛋糕工作室商業計畫", ja: "ウェディングケーキ工房の事業計画", ko: "웨딩 케이크 공방 사업 계획",
+    fr: "Plan d’affaires pour un atelier de gâteaux de mariage", es: "Plan de negocio de un taller de tartas de boda", ru: "Бизнес-план мастерской свадебных тортов",
+  },
+  "live-qa-queue-startup-pitch": {
+    "zh-CN": "线上活动问答排队工具融资路演", "zh-TW": "線上活動問答排隊工具募資簡報", ja: "オンライン質疑応答の順番管理ツールの投資家向けピッチ", ko: "온라인 행사 질의응답 순서 관리 서비스 투자 제안",
+    fr: "Pitch d’un outil de gestion de la parole en ligne", es: "Pitch de una aplicación para gestionar turnos de preguntas en directo", ru: "Презентация стартапа по управлению очередью вопросов в эфире",
+  },
+  "honey-packing-company-profile": {
+    "zh-CN": "蜂蜜分装公司介绍", "zh-TW": "蜂蜜分裝公司簡介", ja: "はちみつ瓶詰め会社の紹介", ko: "꿀 소분 포장 회사 소개",
+    fr: "Présentation d’une entreprise de mise en pot de miel", es: "Perfil de una empresa de envasado de miel", ru: "Презентация компании по фасовке мёда",
+  },
+  "paddleboard-demo-marketing-plan": {
+    "zh-CN": "桨板体验活动营销计划", "zh-TW": "立槳體驗活動行銷計畫", ja: "パドルボードの店頭体験会の販促計画", ko: "패들보드 체험 행사 마케팅 계획",
+    fr: "Plan marketing pour une démonstration de paddles", es: "Plan de marketing para una demostración de tablas de paddle surf", ru: "Маркетинговый план показа сапбордов",
+  },
+  "street-parklet-seating-proposal": {
+    "zh-CN": "街边口袋公园座椅项目提案", "zh-TW": "街邊微型公園座椅專案提案", ja: "パークレットのベンチ設置に向けた調査提案", ko: "도로변 파클렛 벤치 설치 제안",
+    fr: "Projet de placette avec bancs en bord de rue", es: "Propuesta de un espacio de descanso en la calle", ru: "Проект уличной площадки со скамейками",
+  },
+  "open-order-backlog-sales-report": {
+    "zh-CN": "销售未交订单积压报告", "zh-TW": "銷售未交訂單積壓報告", ja: "受注残の営業報告", ko: "미출하 수주 잔량 영업 보고서",
+    fr: "Rapport des ventes sur le carnet de commandes en attente", es: "Informe de ventas sobre pedidos pendientes", ru: "Отчёт о продажах и невыполненных заказах",
+  },
+  "regrouping-ones-and-tens-lesson": {
+    "zh-CN": "个位与十位换算数学课", "zh-TW": "個位與十位的換算數學課", ja: "一の位と十の位の繰り上がり授業", ko: "일의 자리와 십의 자리 묶어 세기 수업",
+    fr: "Leçon sur les échanges entre unités et dizaines", es: "Lección sobre agrupación de unidades y decenas", ru: "Урок математики по группировке единиц в десятки",
+  },
+  "shopfront-symmetry-thesis-defense": {
+    "zh-CN": "店面立面对称性论文答辩", "zh-TW": "店面立面對稱性論文口試", ja: "店舗ファサードの対称性に関する論文発表", ko: "상점 입면 대칭성 논문 심사",
+    fr: "Soutenance sur la symétrie des devantures", es: "Defensa de tesis sobre la simetría de las fachadas comerciales", ru: "Защита работы о симметрии витрин и входов",
+  },
+  "cough-onset-history-clinical-case": {
+    "zh-CN": "咳嗽起病时间问诊病例", "zh-TW": "咳嗽發作時間問診病例", ja: "咳の発症時期を聞き取る症例検討", ko: "기침 시작 시점 문진 증례",
+    fr: "Cas clinique sur la date d’apparition d’une toux", es: "Caso clínico sobre el inicio de la tos", ru: "Клинический разбор времени появления кашля",
+  },
+  "receipt-ocr-decimal-evaluation": {
+    "zh-CN": "小票 OCR 小数点识别评测", "zh-TW": "收據 OCR 小數點辨識評測", ja: "レシートOCRの小数点認識評価", ko: "영수증 OCR 소수점 인식 평가",
+    fr: "Évaluation de la reconnaissance du séparateur décimal sur les tickets par OCR", es: "Evaluación del reconocimiento del separador decimal por OCR en recibos", ru: "Оценка распознавания десятичной точки на чеках методом OCR",
+  },
+  "neon-sign-design-portfolio": {
+    "zh-CN": "霓虹灯招牌设计作品集", "zh-TW": "霓虹燈招牌設計作品集", ja: "ネオンサインのデザイン作品集", ko: "네온 간판 디자인 포트폴리오",
+    fr: "Portfolio de création d’enseignes au néon", es: "Portafolio de diseño de letreros de neón", ru: "Портфолио дизайна неоновых вывесок",
+  },
+  "gift-wrap-checkout-product-roadmap": {
+    "zh-CN": "结账礼品包装功能产品路线图", "zh-TW": "結帳禮品包裝功能產品路線圖", ja: "決済時のギフト包装機能のロードマップ", ko: "결제 시 선물 포장 기능 제품 로드맵",
+    fr: "Feuille de route de l’option cadeau à la commande", es: "Hoja de ruta del envoltorio de regalo al pagar", ru: "План развития функции подарочной упаковки при оформлении заказа",
+  },
+  "indoor-rowing-studio-business-plan": {
+    "zh-CN": "室内划船健身工作室商业计划", "zh-TW": "室內划船健身工作室商業計畫", ja: "インドアローイングスタジオの事業計画", ko: "실내 조정 스튜디오 사업 계획",
+    fr: "Plan d’affaires pour un studio d’aviron en salle", es: "Plan de negocio de un estudio de remo en sala", ru: "Бизнес-план студии гребли на тренажёрах",
+  },
+  "reading-buddy-app-startup-pitch": {
+    "zh-CN": "结伴阅读应用创业路演", "zh-TW": "結伴閱讀應用程式創業簡報", ja: "読書仲間と使うアプリの起業ピッチ", ko: "독서 친구 앱 창업 피치덱",
+    fr: "Présentation aux investisseurs d’une application de lecture en binôme", es: "Presentación para inversores de una app de lectura en pareja", ru: "Презентация стартапа по совместному чтению",
+  },
+  "modular-sofa-manufacturer-company-profile": {
+    "zh-CN": "模块化沙发制造商简介", "zh-TW": "模組化沙發製造商簡介", ja: "モジュールソファメーカーの会社案内", ko: "모듈형 소파 제조사 소개",
+    fr: "Profil d’un fabricant de canapés modulaires", es: "Perfil de un fabricante de sofás modulares", ru: "Профиль производителя модульных диванов",
+  },
+  "evening-decaf-coffee-marketing-plan": {
+    "zh-CN": "晚间低因咖啡营销计划", "zh-TW": "晚間低咖啡因咖啡行銷計畫", ja: "夜のデカフェ販促計画", ko: "저녁 디카페인 커피 마케팅 계획",
+    fr: "Plan marketing du café décaféiné en soirée", es: "Plan de marketing de café descafeinado para la noche", ru: "План продвижения кофе без кофеина в вечерние часы",
+  },
+  "courtyard-piano-concert-project-proposal": {
+    "zh-CN": "庭院钢琴音乐会项目提案", "zh-TW": "庭院鋼琴音樂會企劃案", ja: "中庭ピアノコンサートの企画書", ko: "야외 안뜰 피아노 공연 기획안",
+    fr: "Projet de récital de piano dans une cour", es: "Propuesta de concierto de piano en un patio", ru: "Проект фортепианного концерта во дворе",
+  },
+  "retail-stockout-sales-report": {
+    "zh-CN": "零售缺货销售报告", "zh-TW": "零售缺貨銷售報告", ja: "小売店の欠品と販売状況の報告", ko: "소매점 품절 및 판매 보고서",
+    fr: "Rapport des ventes en cas de rupture de stock", es: "Informe de ventas ante faltas de existencias", ru: "Отчёт о розничных продажах при отсутствии товара",
+  },
+  "magnetic-poles-prediction-lesson": {
+    "zh-CN": "磁极相吸与相斥科学课", "zh-TW": "磁極相吸與相斥自然課", ja: "磁石の極と引き合う力・反発する力の授業", ko: "자석의 두 극과 인력·척력 과학 수업",
+    fr: "Cours de sciences sur les pôles magnétiques", es: "Clase de ciencias sobre los polos magnéticos", ru: "Урок о полюсах магнитов",
+  },
+  "letter-closings-punctuation-thesis-defense": {
+    "zh-CN": "书信结语标点研究论文答辩", "zh-TW": "書信結語標點研究論文口試", ja: "手紙の結びの句読点に関する論文発表", ko: "편지 맺음말 문장부호 연구 논문 심사",
+    fr: "Soutenance sur la ponctuation des formules finales dans les lettres", es: "Defensa de tesis sobre la puntuación en las despedidas de las cartas", ru: "Защита работы о пунктуации в заключительных формулах писем",
+  },
+  "abdominal-pain-pattern-clinical-case": {
+    "zh-CN": "腹痛变化规律问诊病例", "zh-TW": "腹痛變化規律問診病例", ja: "腹痛の変化を聞き取る症例検討", ko: "복통 양상 문진 증례",
+    fr: "Cas clinique sur l’évolution des douleurs abdominales", es: "Caso clínico sobre los cambios del dolor abdominal", ru: "Клинический разбор характера боли в животе",
+  },
+  "order-cancellation-intent-ai-review": {
+    "zh-CN": "AI 订单取消意图识别评测", "zh-TW": "AI 訂單取消意圖辨識評測", ja: "AIによる注文キャンセルの意図判定の評価", ko: "AI 주문 취소 의도 분류 평가",
+    fr: "Évaluation par IA de l’intention d’annuler une commande", es: "Evaluación de la detección por IA de la intención de cancelar un pedido", ru: "Оценка распознавания намерения отменить заказ с помощью ИИ",
+  },
+  "reversible-stage-cape-costume-portfolio": {
+    "zh-CN": "双面舞台披风服装设计作品集", "zh-TW": "雙面舞台披風服裝設計作品集", ja: "リバーシブルマントの舞台衣装デザイン作品集", ko: "양면 무대 망토 의상 디자인 포트폴리오",
+    fr: "Portfolio de costumes de scène avec cape réversible", es: "Portafolio de vestuario escénico con capa reversible", ru: "Портфолио сценических костюмов с двусторонним плащом",
+  },
+  "photo-crop-tool-product-roadmap": {
+    "zh-CN": "照片裁剪工具产品路线图", "zh-TW": "相片裁切工具產品路線圖", ja: "写真の切り抜き機能の製品ロードマップ", ko: "사진 자르기 도구 제품 로드맵",
+    fr: "Feuille de route de l’outil de recadrage photo", es: "Hoja de ruta de la herramienta de recorte de fotos", ru: "План развития инструмента кадрирования фотографий",
+  },
+  "oyster-mushroom-farm-business-plan": {
+    "zh-CN": "平菇种植与餐厅供货商业计划", "zh-TW": "蠔菇栽培與餐廳供貨商業計畫", ja: "ヒラタケ農園の飲食店向け販売事業計画", ko: "느타리버섯 농장 식당 납품 사업 계획",
+    fr: "Plan d’affaires pour la culture de pleurotes", es: "Plan de negocio de cultivo de setas de ostra", ru: "Бизнес-план фермы по выращиванию вешенок",
+  },
+  "returned-ticket-waitlist-startup-pitch": {
+    "zh-CN": "退票候补应用创业路演", "zh-TW": "退票候補應用程式募資簡報", ja: "キャンセル待ちチケットアプリの投資家向けピッチ", ko: "취소표 대기 앱 투자 제안",
+    fr: "Pitch d’une application de liste d’attente pour les spectacles", es: "Pitch de una app de lista de espera para entradas devueltas", ru: "Презентация стартапа по перепродаже возвращённых билетов",
+  },
+  "watch-strap-maker-company-profile": {
+    "zh-CN": "定制表带工作室介绍", "zh-TW": "客製錶帶工作室簡介", ja: "オーダーメイド時計ベルト工房の会社紹介", ko: "맞춤 시계줄 공방 소개",
+    fr: "Présentation d’un atelier de bracelets de montre", es: "Presentación de un taller de correas de reloj", ru: "Презентация мастерской часовых ремешков",
+  },
+  "beach-sunglasses-try-on-marketing-plan": {
+    "zh-CN": "海滨太阳镜试戴营销计划", "zh-TW": "海濱太陽眼鏡試戴行銷計畫", ja: "海辺のサングラス試着キャンペーン企画", ko: "해변 선글라스 착용 체험 마케팅 계획",
+    fr: "Plan marketing pour un essayage de lunettes de soleil", es: "Plan de marketing para probar gafas de sol en la playa", ru: "План продвижения примерки солнцезащитных очков",
+  },
+  "pier-fishing-line-collection-proposal": {
+    "zh-CN": "码头废弃钓线收集项目提案", "zh-TW": "碼頭廢棄釣線回收計畫提案", ja: "桟橋での釣り糸回収プロジェクト提案", ko: "부두 폐낚싯줄 수거 사업 제안",
+    fr: "Projet de collecte de fils de pêche sur la jetée", es: "Proyecto de recogida de sedales en el muelle", ru: "Проект сбора использованной лески на причале",
+  },
+  "store-footfall-conversion-sales-report": {
+    "zh-CN": "门店客流转化率销售报告", "zh-TW": "門市來客轉換率銷售報告", ja: "店舗の来店者数と購買率の売上報告", ko: "매장 방문객 구매 전환율 매출 보고서",
+    fr: "Rapport de ventes sur la conversion des visites en magasin", es: "Informe de ventas y conversión de visitas en tienda", ru: "Отчёт о продажах и конверсии посетителей магазина",
+  },
+  "silent-e-vowel-phonics-lesson": {
+    "zh-CN": "英语词尾不发音的 e 自然拼读课", "zh-TW": "英語字尾不發音的 e 自然發音課", ja: "語末のサイレントeを学ぶフォニックス授業", ko: "단어 끝 묵음 e 파닉스 수업",
+    fr: "Leçon de phonétique anglaise sur le e final muet", es: "Clase de fonética sobre la e final muda en inglés", ru: "Урок английской фонетики о немой e в конце слова",
+  },
+  "stone-bridge-arch-count-thesis-defense": {
+    "zh-CN": "石桥立面拱孔计数论文答辩", "zh-TW": "石橋立面拱孔計數論文答辯", ja: "石橋の立面図におけるアーチ数の学位論文発表", ko: "석교 입면도의 아치 수 분석 논문 심사",
+    fr: "Soutenance sur le dénombrement des arches de ponts en pierre", es: "Defensa de tesis sobre el recuento de arcos en puentes de piedra", ru: "Защита диссертации о подсчёте арок каменных мостов",
+  },
+  "neck-pain-work-activity-clinical-case": {
+    "zh-CN": "工作场景下颈痛问诊病例", "zh-TW": "工作情境下頸痛問診病例", ja: "仕事中の首の痛みに関する問診症例", ko: "근무 중 목 통증 문진 증례",
+    fr: "Cas clinique sur les douleurs cervicales au travail", es: "Caso clínico de dolor de cuello en el trabajo", ru: "Клинический разбор боли в шее на работе",
+  },
+  "piano-note-transcription-ai-review": {
+    "zh-CN": "AI 钢琴音符转录评估", "zh-TW": "AI 鋼琴音符轉錄評估", ja: "AIによるピアノ採譜の評価", ko: "AI 피아노 자동 채보 평가",
+    fr: "Évaluation de la transcription de piano par IA", es: "Evaluación de la transcripción de piano con IA", ru: "Оценка распознавания фортепианных нот с помощью ИИ",
+  },
+  "tufted-tiger-rug-design-portfolio": {
+    "zh-CN": "簇绒老虎地毯设计作品集", "zh-TW": "簇絨老虎地毯設計作品集", ja: "トラを描いたタフティングラグの作品集", ko: "호랑이 터프팅 러그 디자인 포트폴리오",
+    fr: "Portfolio de tapis tuftés à motif de tigre", es: "Portafolio de alfombras de tigre con técnica de tufting", ru: "Портфолио тафтинговых ковров с тигром",
+  },
+  "recipe-serving-scaler-product-roadmap": {
+    "zh-CN": "食谱份量换算功能产品路线图", "zh-TW": "食譜份量換算功能產品路線圖", ja: "レシピの人数別分量換算機能のロードマップ", ko: "레시피 인분 조절 기능 제품 로드맵",
+    fr: "Feuille de route du calcul des portions dans une recette", es: "Hoja de ruta para ajustar las raciones de una receta", ru: "Дорожная карта пересчёта ингредиентов по числу порций",
+  },
+};
+
+const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
+  "zh-CN": subject => `免费${subject} PowerPoint 模板`,
+  "zh-TW": subject => `免費${subject} PowerPoint 範本`,
+  ja: subject => `${subject}用の無料 PowerPoint テンプレート`,
+  ko: subject => `${subject} 무료 PowerPoint 템플릿`,
+  fr: subject => `${subject} – Modèle PowerPoint gratuit`,
+  es: subject => `${subject} – Plantilla de PowerPoint gratuita`,
+  ru: subject => `${subject} — бесплатный шаблон PowerPoint`,
+};
+
 export function localizedTemplateName(template: PptTemplate, locale: Locale) {
-  const names = localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
+  if (locale !== "en" && Object.hasOwn(templateSubjects, template.slug)) {
+    const shortName = templateSubjects[template.slug][locale];
+    return { name: formatFreeTemplateTitle[locale](shortName), shortName };
+  }
+  const names = localized20261216Names[locale]?.[template.slug] ?? localized20261215Names[locale]?.[template.slug] ?? localized20261213Names[locale]?.[template.slug] ?? localized20261212Names[locale]?.[template.slug] ?? localized20261211Names[locale]?.[template.slug] ?? localized20261210Names[locale]?.[template.slug] ?? localized20261209Names[locale]?.[template.slug] ?? localized20261208Names[locale]?.[template.slug] ?? localized20261207Names[locale]?.[template.slug] ?? localized20261206Names[locale]?.[template.slug] ?? localized20261205Names[locale]?.[template.slug] ?? localized20261203Names[locale]?.[template.slug] ?? localized20261202Names[locale]?.[template.slug] ?? localized20261201Names[locale]?.[template.slug] ?? localized20261130Names[locale]?.[template.slug] ?? localized20261129Names[locale]?.[template.slug] ?? localized20261128Names[locale]?.[template.slug] ?? localized20261127Names[locale]?.[template.slug] ?? localized20261113Names[locale]?.[template.slug] ?? localized20261112Names[locale]?.[template.slug] ?? localized20261110Names[locale]?.[template.slug] ?? localized20261021Names[locale]?.[template.slug] ?? localized20261020Names[locale]?.[template.slug] ?? localized20261019Round2Names[locale]?.[template.slug] ?? localized20260911Round2Names[locale]?.[template.slug] ?? localized20260911Names[locale]?.[template.slug] ?? localized20260910Round2Names[locale]?.[template.slug] ?? localized20260910Names[locale]?.[template.slug] ?? localizedDailyNames[locale]?.[template.slug] ?? localizedNames[locale]?.[template.slug];
   return { name: names?.[0] ?? template.name, shortName: names?.[1] ?? template.shortName };
 }
 
 export function localizedCategoryName(category: TemplateCategory, locale: Locale) {
   const templateSlug = `${category.slug}-presentation`;
-  const exceptions: Record<string, string> = { "business-plan": "business-plan-presentation", "pitch-deck": "startup-pitch-deck", "company-profile": "company-profile-presentation", education: "lesson-plan-presentation", medical: "clinical-case-presentation", portfolio: "creative-portfolio-presentation" };
+  const exceptions: Record<string, string> = { "business-plan": "business-plan-presentation", "pitch-deck": "startup-pitch-deck", "company-profile": "company-profile-presentation", marketing: "marketing-plan-presentation", education: "lesson-plan-presentation", medical: "clinical-case-presentation", portfolio: "creative-portfolio-presentation" };
   return localizedNames[locale]?.[exceptions[category.slug] ?? templateSlug]?.[1] ?? category.name;
 }
