@@ -1,5 +1,5 @@
 import { createServer } from "node:http";
-import { timingSafeEqual } from "node:crypto";
+import { createHash, sign, timingSafeEqual } from "node:crypto";
 import { WaffoPancake, verifyWebhook } from "@waffo/pancake-ts";
 
 const required = ["WAFFO_MERCHANT_ID", "WAFFO_PRIVATE_KEY", "WAFFO_STORE_ID", "WAFFO_BRIDGE_TOKEN"];
@@ -16,6 +16,24 @@ const token = Buffer.from(process.env.WAFFO_BRIDGE_TOKEN);
 function send(res, status, value) {
   res.writeHead(status, { "content-type": "application/json; charset=utf-8" });
   res.end(JSON.stringify(value));
+}
+
+async function createRefund(body) {
+  const path = "/v1/actions/refund-ticket/create-ticket";
+  const data = JSON.stringify(body);
+  const timestamp = String(Math.floor(Date.now() / 1000));
+  const hash = createHash("sha256").update(data).digest("base64");
+  const canonical = `POST\n${path}\n${timestamp}\n${hash}`;
+  const signature = sign("sha256", Buffer.from(canonical), unquote(process.env.WAFFO_PRIVATE_KEY)).toString("base64");
+  const response = await fetch(`https://api.waffo.ai${path}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "X-Merchant-Id": unquote(process.env.WAFFO_MERCHANT_ID), "X-Timestamp": timestamp, "X-Signature": signature },
+    body: data,
+    signal: AbortSignal.timeout(15000),
+  });
+  const result = await response.json();
+  if (!response.ok || !result?.data?.ticket?.id) throw new Error(`Waffo refund response ${response.status}: ${JSON.stringify(result?.errors ?? [])}`);
+  return result.data.ticket.id;
 }
 
 async function readJson(req) {
@@ -54,6 +72,15 @@ createServer(async (req, res) => {
       catch { return send(res, 401, { error: "invalid signature" }); }
       if (event.mode !== "test" || event.storeId !== process.env.WAFFO_STORE_ID) return send(res, 403, { error: "wrong store" });
       return send(res, 200, event);
+    }
+    if (req.url === "/refund") {
+      if (!/^PAY_[A-Za-z0-9_]+$/.test(body.paymentId ?? "") || typeof body.reason !== "string" || !body.reason.trim() ||
+          !/^[0-9]+\.[0-9]{2}$/.test(body.requestedAmount?.amount ?? "") || body.requestedAmount?.currency !== "USD" ||
+          !/^[0-9a-f-]{36}$/.test(body.refundTicketMerchantExternalId ?? "")) {
+        return send(res, 400, { error: "invalid refund request" });
+      }
+      const ticketId = await createRefund(body);
+      return send(res, 200, { ticket_id: ticketId });
     }
     return send(res, 404, { error: "not found" });
   } catch (error) {

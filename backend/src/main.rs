@@ -87,6 +87,8 @@ fn build_router(state: AppState) -> anyhow::Result<Router> {
         .route("/api/v1/account/allowance", get(get_page_allowance))
         .route("/api/v1/payments/checkout", post(payments::create_checkout))
         .route("/api/v1/payments/waffo/webhook", post(payments::webhook))
+        .route("/api/v1/admin/users/{id}/payments", get(payments::list_admin_payments))
+        .route("/api/v1/admin/payments/{id}/refund", post(payments::refund_purchase))
         .route("/api/v1/jobs", get(list_jobs).post(create_job))
         .route("/api/v1/jobs/{id}", get(get_job))
         .route(
@@ -443,7 +445,7 @@ async fn get_account(
 
 async fn paid_pages(state: &AppState, user_id: &str) -> Result<i64, ApiError> {
     if !state.config.waffo_test_mode { return Ok(0); }
-    Ok(sqlx::query_scalar("SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test'")
+    Ok(sqlx::query_scalar("SELECT COALESCE(SUM(pages-reserved_pages-refunded_pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test'")
         .bind(user_id).fetch_one(&state.db).await?)
 }
 
@@ -672,7 +674,7 @@ async fn list_admin_users(
     let users: Vec<AdminUser> = sqlx::query_as(
         "SELECT u.id,u.email,u.created_at,\
          (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants g WHERE g.user_id=u.id) AS granted,\
-         (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits p WHERE p.user_id=u.id AND p.mode='test') ELSE 0 END) AS paid,\
+         (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages-reserved_pages-refunded_pages),0) FROM waffo_page_credits p WHERE p.user_id=u.id AND p.mode='test') ELSE 0 END) AS paid,\
          (SELECT COALESCE(SUM(requested_slides),0) FROM jobs j WHERE j.user_id=u.id AND j.ready_at IS NOT NULL AND j.status!='failed') AS used \
          FROM users u WHERE ?='' OR instr(lower(u.email),lower(?))>0 \
          ORDER BY u.created_at DESC,u.id DESC LIMIT ? OFFSET ?",
@@ -886,7 +888,7 @@ async fn submit_job(
         return Err(ApiError::conflict("job has already been submitted"));
     }
     let now = Utc::now().to_rfc3339();
-    let changed = sqlx::query("UPDATE jobs SET ready_at=?,updated_at=? WHERE id=? AND ready_at IS NULL AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?) + (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test') ELSE 0 END)")
+    let changed = sqlx::query("UPDATE jobs SET ready_at=?,updated_at=? WHERE id=? AND ready_at IS NULL AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?) + (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages-reserved_pages-refunded_pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test') ELSE 0 END)")
         .bind(&now)
         .bind(&now)
         .bind(&id)
@@ -928,7 +930,7 @@ async fn retry_job(
     let now = Utc::now().to_rfc3339();
     let changed = sqlx::query(
         "UPDATE jobs SET status='pending',ready_at=?,attempts=0,error_message=NULL,agent_id=NULL,claim_token_hash=NULL,lease_until=NULL,completed_at=NULL,upstream_provider=NULL,upstream_workflow_id=NULL,upstream_task_id=NULL,upstream_status=NULL,updated_at=? \
-         WHERE id=? AND user_id=? AND status='failed' AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?) + (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test') ELSE 0 END)",
+         WHERE id=? AND user_id=? AND status='failed' AND (SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed') + requested_slides <= ? + (SELECT COALESCE(SUM(pages),0) FROM page_credit_grants WHERE user_id=?) + (CASE WHEN ?=1 THEN (SELECT COALESCE(SUM(pages-reserved_pages-refunded_pages),0) FROM waffo_page_credits WHERE user_id=? AND mode='test') ELSE 0 END)",
     )
     .bind(&now)
     .bind(&now)
@@ -1415,7 +1417,7 @@ mod tests {
                 "eventType":"order.completed", "eventId":"PAY_test_1",
                 "storeId":"STO_3OuvXXhMURSdMLIz6zodEw", "mode":"test",
                 "data": { "orderId":"ORD_test_1", "orderStatus":"completed",
-                    "paymentStatus":"succeeded", "orderMerchantExternalId":"checkout-test-1" }
+                    "paymentId":"PAY_test_1", "paymentStatus":"succeeded", "paymentTimestamp":"2026-12-23T00:00:00Z", "amount":"8.00", "currency":"USD", "orderMerchantExternalId":"checkout-test-1" }
             }))
         }));
         let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
@@ -1438,6 +1440,67 @@ mod tests {
         let count: i64 = sqlx::query_scalar("SELECT COUNT(*) FROM waffo_page_credits WHERE user_id='buyer'")
             .fetch_one(&db).await.unwrap();
         assert_eq!(count, 1);
+    }
+
+    #[tokio::test]
+    async fn refund_uses_free_then_paid_fifo_and_restores_or_deducts_reserved_credits() {
+        let bridge = Router::new()
+            .route("/refund", axum::routing::post(|| async { Json(json!({"ticket_id":"TKT_test_1"})) }))
+            .route("/verify-webhook", axum::routing::post(|Json(value): Json<Value>| async move {
+                let event: Value = serde_json::from_str(value["body"].as_str().unwrap()).unwrap();
+                Json(event)
+            }));
+        let listener = tokio::net::TcpListener::bind("127.0.0.1:0").await.unwrap();
+        let bridge_url = format!("http://{}", listener.local_addr().unwrap());
+        tokio::spawn(async move { axum::serve(listener, bridge).await.unwrap(); });
+        let (app, db) = test_app_with_options(false, true, Some(bridge_url)).await;
+        add_user(&db, "admin", "admin@example.com", "admin-token").await;
+        add_user(&db, "buyer", "buyer@example.com", "buyer-token").await;
+        let now = Utc::now().to_rfc3339();
+        for (checkout, payment, order, pages, amount, paid_at) in [
+            ("older", "PAY_old", "ORD_old", 100, 800, (Utc::now()-Duration::days(2)).to_rfc3339()),
+            ("newer", "PAY_new", "ORD_new", 10, 100, (Utc::now()-Duration::days(1)).to_rfc3339()),
+        ] {
+            sqlx::query("INSERT INTO waffo_checkout_sessions (id,user_id,package,pages,mode,created_at) VALUES (?,'buyer',?,?,'test',?)")
+                .bind(checkout).bind(if pages==100 { "pages_100" } else { "pages_10" }).bind(pages).bind(&now).execute(&db).await.unwrap();
+            sqlx::query("INSERT INTO waffo_page_credits (checkout_id,user_id,pages,mode,created_at,payment_id,order_id,amount_cents,currency,paid_at) VALUES (?,'buyer',?,'test',?,?,?,?,?,?)")
+                .bind(checkout).bind(pages).bind(&now).bind(payment).bind(order).bind(amount).bind("USD").bind(paid_at).execute(&db).await.unwrap();
+        }
+        sqlx::query("INSERT INTO page_credit_grants (id,user_id,admin_user_id,pages,note,created_at) VALUES ('grant','buyer','admin',20,'support',?)")
+            .bind(&now).execute(&db).await.unwrap();
+        sqlx::query("INSERT INTO jobs (id,public_token_hash,prompt,status,ready_at,created_at,updated_at,user_id,requested_slides) VALUES ('job','hash','test','completed',?,?,?,'buyer',100)")
+            .bind(&now).bind(&now).bind(&now).execute(&db).await.unwrap();
+        sqlx::query("INSERT INTO jobs (id,public_token_hash,prompt,status,ready_at,created_at,updated_at,user_id,requested_slides) VALUES ('job2','hash2','test','completed',?,?,?,'buyer',16)")
+            .bind(&now).bind(&now).bind(&now).execute(&db).await.unwrap();
+        let denied = app.clone().oneshot(get_auth("/api/v1/admin/users/buyer/payments", "buyer-token")).await.unwrap();
+        assert_eq!(denied.status(), StatusCode::FORBIDDEN);
+        let list = app.clone().oneshot(get_auth("/api/v1/admin/users/buyer/payments", "admin-token")).await.unwrap();
+        assert_eq!(list.status(), StatusCode::OK);
+        let quotes = json_body(list).await;
+        assert_eq!(quotes[0]["refundable_pages"], 0);
+        assert_eq!(quotes[1]["used_pages"], 6);
+        assert_eq!(quotes[1]["refundable_pages"], 4);
+        assert_eq!(quotes[1]["amount_cents"], 40);
+        let refund = app.clone().oneshot(post_auth("/api/v1/admin/payments/newer/refund", json!({"reason":"Customer requested refund"}), "admin-token")).await.unwrap();
+        assert_eq!(refund.status(), StatusCode::OK);
+        let refund = json_body(refund).await;
+        assert_eq!(refund["pages"], 4);
+        assert_eq!(refund["amount_cents"], 40);
+        let duplicate = app.clone().oneshot(post_auth("/api/v1/admin/payments/newer/refund", json!({"reason":"Again"}), "admin-token")).await.unwrap();
+        assert_eq!(duplicate.status(), StatusCode::CONFLICT);
+        let allowance = app.clone().oneshot(get_auth("/api/v1/account/allowance", "buyer-token")).await.unwrap();
+        assert_eq!(json_body(allowance).await["total"], 136);
+        let event = json!({"eventType":"refund.succeeded","eventId":"REF_test_1","storeId":"STO_3OuvXXhMURSdMLIz6zodEw","mode":"test","data":{
+            "orderId":"ORD_new","paymentId":"PAY_new","refundTicketMerchantExternalId":refund["id"],"refundStatus":"succeeded","refundedAmount":"0.40","currency":"USD"}});
+        for _ in 0..2 {
+            let response = app.clone().oneshot(Request::builder().method("POST").uri("/api/v1/payments/waffo/webhook")
+                .header("x-waffo-signature", "signed-test-event").header(header::CONTENT_TYPE, "application/json")
+                .body(Body::from(event.to_string())).unwrap()).await.unwrap();
+            assert_eq!(response.status(), StatusCode::OK);
+        }
+        let record: (i64,i64,String) = sqlx::query_as("SELECT reserved_pages,refunded_pages,status FROM waffo_page_credits JOIN waffo_refund_requests USING (checkout_id) WHERE checkout_id='newer'")
+            .fetch_one(&db).await.unwrap();
+        assert_eq!(record, (0,4,"succeeded".into()));
     }
 
     #[tokio::test]

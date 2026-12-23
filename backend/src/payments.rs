@@ -1,6 +1,6 @@
-use crate::{auth::require_user, error::ApiError, state::AppState};
-use axum::{Json, extract::State, http::{HeaderMap, StatusCode}, response::IntoResponse};
-use chrono::Utc;
+use crate::{auth::{require_admin, require_user}, error::ApiError, state::AppState};
+use axum::{Json, extract::{Path, State}, http::{HeaderMap, StatusCode}, response::IntoResponse};
+use chrono::{DateTime, Months, Utc};
 use serde::{Deserialize, Serialize};
 use sqlx::Row;
 use uuid::Uuid;
@@ -36,6 +36,185 @@ struct WaffoOrder {
     payment_status: Option<String>,
     #[serde(rename = "orderMerchantExternalId")]
     checkout_id: Option<String>,
+    #[serde(rename = "paymentId")]
+    payment_id: Option<String>,
+    #[serde(rename = "paymentTimestamp")]
+    payment_timestamp: Option<String>,
+    amount: Option<String>,
+    currency: Option<String>,
+    #[serde(rename = "refundTicketMerchantExternalId")]
+    refund_request_id: Option<String>,
+    #[serde(rename = "refundedAmount")]
+    refunded_amount: Option<String>,
+    #[serde(rename = "refundStatus")]
+    refund_status: Option<String>,
+}
+
+fn usd_cents(value: &str) -> Option<i64> {
+    let (whole, fraction) = value.split_once('.')?;
+    if whole.is_empty() || !whole.bytes().all(|b| b.is_ascii_digit()) || fraction.len() != 2 || !fraction.bytes().all(|b| b.is_ascii_digit()) { return None; }
+    whole.parse::<i64>().ok()?.checked_mul(100)?.checked_add(fraction.parse::<i64>().ok()?)
+}
+
+#[derive(Deserialize)]
+pub struct RefundInput { pub reason: String }
+
+#[derive(Serialize)]
+pub struct RefundQuote {
+    pub checkout_id: String,
+    pub payment_id: String,
+    pub purchased_pages: i64,
+    pub used_pages: i64,
+    pub refundable_pages: i64,
+    pub amount_cents: i64,
+    pub currency: String,
+    pub paid_at: String,
+    pub eligible_until: String,
+    pub status: Option<String>,
+}
+
+fn refund_amount_cents(paid_cents: i64, unused_pages: i64, purchased_pages: i64) -> Option<i64> {
+    if paid_cents <= 0 || unused_pages <= 0 || purchased_pages <= 0 || unused_pages > purchased_pages { return None; }
+    // Round the exact original-order proportion to the nearest cent, half up.
+    paid_cents.checked_mul(unused_pages)?.checked_add(purchased_pages / 2)?.checked_div(purchased_pages)
+}
+
+async fn quotes(conn: &mut sqlx::SqliteConnection, user_id: &str) -> Result<Vec<RefundQuote>, ApiError> {
+    let used: i64 = sqlx::query_scalar("SELECT COALESCE(SUM(requested_slides),0) FROM jobs WHERE user_id=? AND ready_at IS NOT NULL AND status!='failed'")
+        .bind(user_id).fetch_one(&mut *conn).await?;
+    let mut paid_used = (used - crate::slides::FREE_SLIDES_PER_ACCOUNT).max(0);
+    let rows = sqlx::query("SELECT c.checkout_id,c.payment_id,c.pages,c.reserved_pages,c.refunded_pages,c.amount_cents,c.currency,c.paid_at,r.status FROM waffo_page_credits c LEFT JOIN waffo_refund_requests r ON r.checkout_id=c.checkout_id WHERE c.user_id=? AND c.mode='test' ORDER BY c.paid_at,c.checkout_id")
+        .bind(user_id).fetch_all(&mut *conn).await?;
+    let mut result = Vec::with_capacity(rows.len());
+    for row in rows {
+        let pages: i64 = row.try_get("pages")?;
+        let reserved: i64 = row.try_get("reserved_pages")?;
+        let refunded: i64 = row.try_get("refunded_pages")?;
+        let active = pages - reserved - refunded;
+        if active < 0 { return Err(ApiError::internal("invalid page credit balance")); }
+        let consumed = paid_used.min(active);
+        paid_used -= consumed;
+        let paid_at: Option<String> = row.try_get("paid_at")?;
+        let date = paid_at.as_deref().and_then(|value| DateTime::parse_from_rfc3339(value).ok());
+        let eligible_until = date.and_then(|value| value.checked_add_months(Months::new(3))).map(|value| value.to_rfc3339()).unwrap_or_default();
+        let amount_cents: Option<i64> = row.try_get("amount_cents")?;
+        let refundable_pages = if eligible_until.is_empty() || DateTime::parse_from_rfc3339(&eligible_until).is_ok_and(|deadline| Utc::now() > deadline) { 0 } else { active - consumed };
+        let refund_cents = amount_cents.and_then(|amount| refund_amount_cents(amount, refundable_pages, pages)).unwrap_or(0);
+        result.push(RefundQuote {
+            checkout_id: row.try_get("checkout_id")?,
+            payment_id: row.try_get::<Option<String>, _>("payment_id")?.unwrap_or_default(),
+            purchased_pages: pages,
+            used_pages: consumed,
+            refundable_pages: if refund_cents > 0 { refundable_pages } else { 0 },
+            amount_cents: refund_cents,
+            currency: row.try_get::<Option<String>, _>("currency")?.unwrap_or_default(),
+            paid_at: paid_at.unwrap_or_default(),
+            eligible_until,
+            status: row.try_get("status")?,
+        });
+    }
+    Ok(result)
+}
+
+pub async fn list_admin_payments(State(state): State<AppState>, Path(user_id): Path<String>, headers: HeaderMap) -> Result<Json<Vec<RefundQuote>>, ApiError> {
+    require_admin(&headers, &state).await?;
+    let mut conn = state.db.acquire().await?;
+    Ok(Json(quotes(&mut conn, &user_id).await?))
+}
+
+#[derive(Serialize)]
+pub struct RefundResult { pub id: String, pub status: String, pub pages: i64, pub amount_cents: i64, pub currency: String }
+
+pub async fn refund_purchase(State(state): State<AppState>, Path(checkout_id): Path<String>, headers: HeaderMap, Json(input): Json<RefundInput>) -> Result<Json<RefundResult>, ApiError> {
+    let admin = require_admin(&headers, &state).await?;
+    let (bridge_url, bridge_token) = bridge(&state)?;
+    let reason = input.reason.trim();
+    if reason.is_empty() || reason.len() > 500 { return Err(ApiError::bad_request("refund reason must contain 1-500 characters")); }
+    let mut tx = state.db.begin().await?;
+    // Obtain SQLite's writer lock before reading the allowance and reserving pages.
+    sqlx::query("UPDATE users SET updated_at=updated_at WHERE id=?").bind(&admin.id).execute(&mut *tx).await?;
+    let credit = sqlx::query("SELECT user_id,payment_id,currency FROM waffo_page_credits WHERE checkout_id=? AND mode='test'")
+        .bind(&checkout_id).fetch_optional(&mut *tx).await?.ok_or_else(ApiError::not_found)?;
+    let user_id: String = credit.try_get("user_id")?;
+    let payment_id: Option<String> = credit.try_get("payment_id")?;
+    let currency: Option<String> = credit.try_get("currency")?;
+    let quote = quotes(&mut tx, &user_id).await?.into_iter().find(|item| item.checkout_id == checkout_id).ok_or_else(ApiError::not_found)?;
+    if quote.status.is_some() { return Err(ApiError::conflict("refund request already exists for this purchase")); }
+    if quote.refundable_pages <= 0 || quote.amount_cents <= 0 || quote.currency != "USD" || payment_id.as_deref() != Some(quote.payment_id.as_str()) || currency.as_deref() != Some("USD") {
+        return Err(ApiError::conflict("purchase has no verified refundable balance"));
+    }
+    let id = Uuid::new_v4().to_string();
+    let now = Utc::now().to_rfc3339();
+    sqlx::query("UPDATE waffo_page_credits SET reserved_pages=reserved_pages+? WHERE checkout_id=? AND pages-refunded_pages-reserved_pages>=?")
+        .bind(quote.refundable_pages).bind(&checkout_id).bind(quote.refundable_pages).execute(&mut *tx).await?;
+    sqlx::query("INSERT INTO waffo_refund_requests (id,checkout_id,user_id,admin_user_id,payment_id,pages,amount_cents,currency,reason,status,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,?,'submitting',?,?)")
+        .bind(&id).bind(&checkout_id).bind(&user_id).bind(&admin.id).bind(&quote.payment_id)
+        .bind(quote.refundable_pages).bind(quote.amount_cents).bind("USD").bind(reason).bind(&now).bind(&now)
+        .execute(&mut *tx).await?;
+    tx.commit().await?;
+    let amount = format!("{}.{:02}", quote.amount_cents / 100, quote.amount_cents % 100);
+    let response = reqwest::Client::new().post(format!("{bridge_url}/refund"))
+        .bearer_auth(bridge_token)
+        .json(&serde_json::json!({"paymentId":quote.payment_id,"reason":reason,"requestedAmount":{"amount":amount,"currency":"USD"},"refundTicketMerchantExternalId":id}))
+        .send().await;
+    let ticket_id = match response {
+        Ok(response) if response.status().is_success() => response.json::<serde_json::Value>().await.ok()
+            .and_then(|value| value.get("ticket_id").and_then(|item| item.as_str()).map(str::to_string)),
+        _ => None,
+    };
+    let status = if ticket_id.is_some() { "processing" } else { "needs_review" };
+    sqlx::query("UPDATE waffo_refund_requests SET status=?,ticket_id=?,updated_at=? WHERE id=? AND status='submitting'")
+        .bind(status).bind(ticket_id).bind(Utc::now().to_rfc3339()).bind(&id).execute(&state.db).await?;
+    if status == "needs_review" { return Err(ApiError::unavailable("refund outcome needs administrator review; reserved credits are held")); }
+    Ok(Json(RefundResult { id, status: status.into(), pages: quote.refundable_pages, amount_cents: quote.amount_cents, currency: "USD".into() }))
+}
+
+async fn refund_webhook(state: &AppState, event: &WaffoEvent) -> Result<(), ApiError> {
+    let data = &event.data;
+    let payment_id = data.payment_id.as_deref().ok_or_else(|| ApiError::bad_request("refund payment ID missing"))?;
+    let amount = data.refunded_amount.as_deref().or(data.amount.as_deref()).and_then(usd_cents)
+        .filter(|value| *value > 0).ok_or_else(|| ApiError::bad_request("refund amount missing"))?;
+    if data.currency.as_deref() != Some("USD") { return Err(ApiError::bad_request("unsupported refund currency")); }
+    let expected = if event.event_type == "refund.succeeded" { "succeeded" } else { "failed" };
+    if data.refund_status.as_deref() != Some(expected) { return Err(ApiError::bad_request("refund event status mismatch")); }
+    let mut tx = state.db.begin().await?;
+    let request_id = data.refund_request_id.as_deref();
+    let request = if let Some(id) = request_id {
+        sqlx::query("SELECT checkout_id,payment_id,pages,amount_cents,currency,status FROM waffo_refund_requests WHERE id=?")
+            .bind(id).fetch_optional(&mut *tx).await?
+    } else { None };
+    let matched = request.as_ref().is_some_and(|row| {
+        row.try_get::<String, _>("payment_id").ok().as_deref() == Some(payment_id)
+            && row.try_get::<i64, _>("amount_cents").ok() == Some(amount)
+            && row.try_get::<String, _>("currency").ok().as_deref() == Some("USD")
+    });
+    sqlx::query("INSERT OR IGNORE INTO waffo_refund_events (mode,event_id,event_type,request_id,payment_id,order_id,amount_cents,currency,matched,created_at) VALUES ('test',?,?,?,?,?,?,?, ?,?)")
+        .bind(&event.event_id).bind(&event.event_type).bind(request_id).bind(payment_id).bind(&data.order_id)
+        .bind(amount).bind("USD").bind(if matched { 1 } else { 0 }).bind(Utc::now().to_rfc3339())
+        .execute(&mut *tx).await?;
+    if !matched {
+        tracing::error!(payment_id, refund_id=%event.event_id, "unmatched Waffo refund requires manual credit reconciliation");
+        tx.commit().await?;
+        return Ok(());
+    }
+    let request = request.expect("matched request exists");
+    let status: String = request.try_get("status")?;
+    if status == "succeeded" || status == "failed" { tx.commit().await?; return Ok(()); }
+    let checkout_id: String = request.try_get("checkout_id")?;
+    let pages: i64 = request.try_get("pages")?;
+    let changed = if expected == "succeeded" {
+        sqlx::query("UPDATE waffo_page_credits SET reserved_pages=reserved_pages-?,refunded_pages=refunded_pages+? WHERE checkout_id=? AND reserved_pages>=?")
+            .bind(pages).bind(pages).bind(&checkout_id).bind(pages).execute(&mut *tx).await?.rows_affected()
+    } else {
+        sqlx::query("UPDATE waffo_page_credits SET reserved_pages=reserved_pages-? WHERE checkout_id=? AND reserved_pages>=?")
+            .bind(pages).bind(&checkout_id).bind(pages).execute(&mut *tx).await?.rows_affected()
+    };
+    if changed != 1 { return Err(ApiError::internal("refund credit reservation mismatch")); }
+    sqlx::query("UPDATE waffo_refund_requests SET status=?,provider_refund_id=?,updated_at=? WHERE id=?")
+        .bind(expected).bind(&event.event_id).bind(Utc::now().to_rfc3339()).bind(request_id)
+        .execute(&mut *tx).await?;
+    tx.commit().await?;
+    Ok(())
 }
 
 fn bridge(state: &AppState) -> Result<(&str, &str), ApiError> {
@@ -97,10 +276,21 @@ pub async fn webhook(
     if event.mode != "test" || Some(event.store_id.as_str()) != state.config.waffo_store_id.as_deref() {
         return Err(ApiError::forbidden());
     }
+    if event.event_type == "refund.succeeded" || event.event_type == "refund.failed" {
+        refund_webhook(&state, &event).await?;
+        return Ok(StatusCode::OK);
+    }
     if event.event_type != "order.completed" { return Ok(StatusCode::OK); }
     if event.data.order_status.as_deref() != Some("completed") || event.data.payment_status.as_deref() != Some("succeeded") {
         return Err(ApiError::bad_request("incomplete order event"));
     }
+    let payment_id = event.data.payment_id.as_deref().ok_or_else(|| ApiError::bad_request("payment ID missing"))?;
+    if payment_id != event.event_id { return Err(ApiError::bad_request("payment ID mismatch")); }
+    let paid_at = event.data.payment_timestamp.as_deref().ok_or_else(|| ApiError::bad_request("payment timestamp missing"))?;
+    chrono::DateTime::parse_from_rfc3339(paid_at).map_err(|_| ApiError::bad_request("invalid payment timestamp"))?;
+    let amount_cents = event.data.amount.as_deref().and_then(usd_cents).filter(|amount| *amount > 0)
+        .ok_or_else(|| ApiError::bad_request("payment amount missing or invalid"))?;
+    if event.data.currency.as_deref() != Some("USD") { return Err(ApiError::bad_request("unsupported payment currency")); }
     let Some(checkout_id) = event.data.checkout_id.as_deref() else { return Ok(StatusCode::OK); };
     let mut tx = state.db.begin().await?;
     let checkout = sqlx::query("SELECT user_id,pages FROM waffo_checkout_sessions WHERE id=? AND mode='test'")
@@ -112,8 +302,9 @@ pub async fn webhook(
         .bind(&event.event_type).bind(&event.event_id).bind(&event.data.order_id).bind(checkout_id)
         .bind(Utc::now().to_rfc3339()).execute(&mut *tx).await?.rows_affected();
     if inserted == 1 {
-        sqlx::query("INSERT OR IGNORE INTO waffo_page_credits (checkout_id,user_id,pages,mode,created_at) VALUES (?,?,?,'test',?)")
+        sqlx::query("INSERT OR IGNORE INTO waffo_page_credits (checkout_id,user_id,pages,mode,created_at,payment_id,order_id,amount_cents,currency,paid_at) VALUES (?,?,?,'test',?,?,?,?,?,?)")
             .bind(checkout_id).bind(user_id).bind(pages).bind(Utc::now().to_rfc3339())
+            .bind(payment_id).bind(&event.data.order_id).bind(amount_cents).bind("USD").bind(paid_at)
             .execute(&mut *tx).await?;
     }
     tx.commit().await?;
