@@ -1,0 +1,10 @@
+[Unit]
+Description=Check FreeAIPPT retention deadlines every hour
+
+[Timer]
+OnCalendar=hourly
+Persistent=true
+Unit=freeppt-retention.service
+
+[Install]
+WantedBy=timers.target

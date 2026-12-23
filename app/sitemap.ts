@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const english: MetadataRoute.Sitemap = [
     { url: base, lastModified: new Date("2026-09-04"), changeFrequency: "weekly", priority: 1 },
     { url: `${base}/pricing`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.7 },
+    { url: `${base}/terms.html`, lastModified: new Date("2026-12-23"), changeFrequency: "yearly", priority: 0.3 },
+    { url: `${base}/privacy.html`, lastModified: new Date("2026-12-23"), changeFrequency: "yearly", priority: 0.3 },
     { url: `${base}/resources`, lastModified: new Date("2026-09-05"), changeFrequency: "weekly", priority: 0.8 },
     { url: `${base}/blog/powerpoint-slide-size`, lastModified: new Date("2026-09-04"), changeFrequency: "monthly", priority: 0.9 },
     { url: `${base}/blog/word-to-ppt-ai`, lastModified: new Date("2026-09-05"), changeFrequency: "monthly", priority: 0.9 },

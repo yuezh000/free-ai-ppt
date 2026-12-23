@@ -52,7 +52,7 @@ test("administrator searches accounts and grants pages through the mocked API",a
   let granted=0;
   await page.route("**/api/v1/admin/users?*",route=>{
     const query=new URL(route.request().url()).searchParams.get("q");
-    const users=query==="member"?[{id:"member",email:"member@example.com",created_at:"2099-01-01T00:00:00Z",granted,used:6}]:[];
+    const users=query==="member"?[{id:"member",email:"member@example.com",created_at:"2099-01-01T00:00:00Z",granted,paid:0,used:6}]:[];
     return route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({users,total:users.length,page:1,page_size:50})});
   });
   await page.route("**/api/v1/admin/users/member/page-grants",async route=>{
@@ -71,4 +71,35 @@ test("administrator searches accounts and grants pages through the mocked API",a
   await page.getByTestId("admin-grant-submit").click();
   await expect(page.getByTestId("admin-grant-message")).toContainText("Added 7 pages");
   await expect(page.getByTestId("admin-user-member")).toContainText("7");
+});
+
+test("administrator reviews an order and submits a partial refund", async ({page}) => {
+  await page.addInitScript(value => localStorage.setItem("freeppt-auth", JSON.stringify(value)), session);
+  await page.route("**/api/v1/auth/me", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({user:session.user,password_set:true,is_admin:true})}));
+  await page.route("**/api/v1/features", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({task_submission:true,waitlist:false})}));
+  await page.route("**/api/v1/admin/jobs", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({jobs:[]})}));
+  await page.route("**/api/v1/admin/waitlist", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({entries:[]})}));
+  await page.route("**/api/v1/admin/users?*", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({users:[{id:"member",email:"member@example.com",created_at:"2026-12-01T00:00:00Z",granted:0,paid:10,used:6}],total:1,page:1,page_size:50})}));
+  let refunded = false;
+  await page.route("**/api/v1/admin/users/member/payments", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify([{
+    checkout_id:"checkout-1",payment_id:"PAY_test",purchased_pages:10,used_pages:0,refundable_pages:refunded?0:10,
+    amount_cents:100,currency:"USD",paid_at:"2026-12-01T00:00:00Z",eligible_until:"2027-03-01T00:00:00Z",status:refunded?"processing":null,refund_id:refunded?"refund-1":null,
+  }])}));
+  await page.route("**/api/v1/admin/payments/checkout-1/refund", async route => {
+    expect(route.request().headers().authorization).toBe("Bearer admin-token");
+    expect(await route.request().postDataJSON()).toEqual({reason:"Customer request by email"});
+    refunded = true;
+    await route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({id:"refund-1",status:"processing",pages:10,amount_cents:100,currency:"USD"})});
+  });
+  await page.route("**/api/v1/admin/refunds/refund-1/reconcile", route => route.fulfill({status:200,contentType:"application/json",body:JSON.stringify({id:"refund-1",status:"processing",pages:10,amount_cents:100,currency:"USD"})}));
+  await page.goto("/admin");
+  await page.getByTestId("admin-user-member-refunds").click();
+  await expect(page.getByTestId("admin-refund-order-checkout-1")).toContainText("USD 1.00");
+  await page.getByTestId("admin-refund-start-checkout-1").click();
+  await page.getByTestId("admin-refund-reason").fill("Customer request by email");
+  await page.getByTestId("admin-refund-submit").click();
+  await expect(page.getByTestId("admin-refund-message")).toContainText("Awaiting Waffo confirmation");
+  await expect(page.getByTestId("admin-refund-start-checkout-1")).toBeDisabled();
+  await page.getByTestId("admin-refund-reconcile-checkout-1").click();
+  await expect(page.getByTestId("admin-refund-message")).toHaveText("Waffo refund status: processing.");
 });
