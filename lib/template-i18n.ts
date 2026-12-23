@@ -2834,6 +2834,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "照片裁剪工具产品路线图", "zh-TW": "相片裁切工具產品路線圖", ja: "写真の切り抜き機能の製品ロードマップ", ko: "사진 자르기 도구 제품 로드맵",
     fr: "Feuille de route de l’outil de recadrage photo", es: "Hoja de ruta de la herramienta de recorte de fotos", ru: "План развития инструмента кадрирования фотографий",
   },
+  "oyster-mushroom-farm-business-plan": {
+    "zh-CN": "平菇种植与餐厅供货商业计划", "zh-TW": "蠔菇栽培與餐廳供貨商業計畫", ja: "ヒラタケ農園の飲食店向け販売事業計画", ko: "느타리버섯 농장 식당 납품 사업 계획",
+    fr: "Plan d’affaires pour la culture de pleurotes", es: "Plan de negocio de cultivo de setas de ostra", ru: "Бизнес-план фермы по выращиванию вешенок",
+  },
+  "returned-ticket-waitlist-startup-pitch": {
+    "zh-CN": "退票候补应用创业路演", "zh-TW": "退票候補應用程式募資簡報", ja: "キャンセル待ちチケットアプリの投資家向けピッチ", ko: "취소표 대기 앱 투자 제안",
+    fr: "Pitch d’une application de liste d’attente pour les spectacles", es: "Pitch de una app de lista de espera para entradas devueltas", ru: "Презентация стартапа по перепродаже возвращённых билетов",
+  },
+  "watch-strap-maker-company-profile": {
+    "zh-CN": "定制表带工作室介绍", "zh-TW": "客製錶帶工作室簡介", ja: "オーダーメイド時計ベルト工房の会社紹介", ko: "맞춤 시계줄 공방 소개",
+    fr: "Présentation d’un atelier de bracelets de montre", es: "Presentación de un taller de correas de reloj", ru: "Презентация мастерской часовых ремешков",
+  },
+  "beach-sunglasses-try-on-marketing-plan": {
+    "zh-CN": "海滨太阳镜试戴营销计划", "zh-TW": "海濱太陽眼鏡試戴行銷計畫", ja: "海辺のサングラス試着キャンペーン企画", ko: "해변 선글라스 착용 체험 마케팅 계획",
+    fr: "Plan marketing pour un essayage de lunettes de soleil", es: "Plan de marketing para probar gafas de sol en la playa", ru: "План продвижения примерки солнцезащитных очков",
+  },
+  "pier-fishing-line-collection-proposal": {
+    "zh-CN": "码头废弃钓线收集项目提案", "zh-TW": "碼頭廢棄釣線回收計畫提案", ja: "桟橋での釣り糸回収プロジェクト提案", ko: "부두 폐낚싯줄 수거 사업 제안",
+    fr: "Projet de collecte de fils de pêche sur la jetée", es: "Proyecto de recogida de sedales en el muelle", ru: "Проект сбора использованной лески на причале",
+  },
+  "store-footfall-conversion-sales-report": {
+    "zh-CN": "门店客流转化率销售报告", "zh-TW": "門市來客轉換率銷售報告", ja: "店舗の来店者数と購買率の売上報告", ko: "매장 방문객 구매 전환율 매출 보고서",
+    fr: "Rapport de ventes sur la conversion des visites en magasin", es: "Informe de ventas y conversión de visitas en tienda", ru: "Отчёт о продажах и конверсии посетителей магазина",
+  },
+  "silent-e-vowel-phonics-lesson": {
+    "zh-CN": "英语词尾不发音的 e 自然拼读课", "zh-TW": "英語字尾不發音的 e 自然發音課", ja: "語末のサイレントeを学ぶフォニックス授業", ko: "단어 끝 묵음 e 파닉스 수업",
+    fr: "Leçon de phonétique anglaise sur le e final muet", es: "Clase de fonética sobre la e final muda en inglés", ru: "Урок английской фонетики о немой e в конце слова",
+  },
+  "stone-bridge-arch-count-thesis-defense": {
+    "zh-CN": "石桥立面拱孔计数论文答辩", "zh-TW": "石橋立面拱孔計數論文答辯", ja: "石橋の立面図におけるアーチ数の学位論文発表", ko: "석교 입면도의 아치 수 분석 논문 심사",
+    fr: "Soutenance sur le dénombrement des arches de ponts en pierre", es: "Defensa de tesis sobre el recuento de arcos en puentes de piedra", ru: "Защита диссертации о подсчёте арок каменных мостов",
+  },
+  "neck-pain-work-activity-clinical-case": {
+    "zh-CN": "工作场景下颈痛问诊病例", "zh-TW": "工作情境下頸痛問診病例", ja: "仕事中の首の痛みに関する問診症例", ko: "근무 중 목 통증 문진 증례",
+    fr: "Cas clinique sur les douleurs cervicales au travail", es: "Caso clínico de dolor de cuello en el trabajo", ru: "Клинический разбор боли в шее на работе",
+  },
+  "piano-note-transcription-ai-review": {
+    "zh-CN": "AI 钢琴音符转录评估", "zh-TW": "AI 鋼琴音符轉錄評估", ja: "AIによるピアノ採譜の評価", ko: "AI 피아노 자동 채보 평가",
+    fr: "Évaluation de la transcription de piano par IA", es: "Evaluación de la transcripción de piano con IA", ru: "Оценка распознавания фортепианных нот с помощью ИИ",
+  },
+  "tufted-tiger-rug-design-portfolio": {
+    "zh-CN": "簇绒老虎地毯设计作品集", "zh-TW": "簇絨老虎地毯設計作品集", ja: "トラを描いたタフティングラグの作品集", ko: "호랑이 터프팅 러그 디자인 포트폴리오",
+    fr: "Portfolio de tapis tuftés à motif de tigre", es: "Portafolio de alfombras de tigre con técnica de tufting", ru: "Портфолио тафтинговых ковров с тигром",
+  },
+  "recipe-serving-scaler-product-roadmap": {
+    "zh-CN": "食谱份量换算功能产品路线图", "zh-TW": "食譜份量換算功能產品路線圖", ja: "レシピの人数別分量換算機能のロードマップ", ko: "레시피 인분 조절 기능 제품 로드맵",
+    fr: "Feuille de route du calcul des portions dans une recette", es: "Hoja de ruta para ajustar las raciones de una receta", ru: "Дорожная карта пересчёта ингредиентов по числу порций",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
