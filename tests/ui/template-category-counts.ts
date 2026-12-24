@@ -19,5 +19,5 @@ export const expectedInventory = {
   primaryResources: 366,
   indexedResources: 2921,
   templateDetailUrls: 2792,
-  sitemapUrls: 2939,
+  sitemapUrls: 2953,
 };
