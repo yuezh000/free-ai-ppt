@@ -2882,6 +2882,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "食谱份量换算功能产品路线图", "zh-TW": "食譜份量換算功能產品路線圖", ja: "レシピの人数別分量換算機能のロードマップ", ko: "레시피 인분 조절 기능 제품 로드맵",
     fr: "Feuille de route du calcul des portions dans une recette", es: "Hoja de ruta para ajustar las raciones de una receta", ru: "Дорожная карта пересчёта ингредиентов по числу порций",
   },
+  "dance-studio-rental-business-plan": {
+    "zh-CN": "舞蹈排练室出租商业计划", "zh-TW": "舞蹈排練室出租商業計畫", ja: "ダンススタジオのレンタル事業計画", ko: "댄스 연습실 대여 사업 계획",
+    fr: "Plan d’affaires pour la location d’un studio de danse", es: "Plan de negocio de alquiler de un estudio de danza", ru: "Бизнес-план аренды танцевальной студии",
+  },
+  "dog-walker-key-handoff-startup-pitch": {
+    "zh-CN": "遛狗服务钥匙交接应用融资路演", "zh-TW": "遛狗服務鑰匙交接應用程式募資簡報", ja: "犬の散歩代行向け鍵受け渡しアプリの資金調達ピッチ", ko: "반려견 산책 대행 열쇠 인계 앱 투자 제안서",
+    fr: "Présentation aux investisseurs d’une application de remise de clés pour promeneurs de chiens", es: "Presentación de una aplicación de entrega de llaves para paseadores de perros", ru: "Презентация приложения для передачи ключей при выгуле собак",
+  },
+  "custom-chocolate-medallion-company-profile": {
+    "zh-CN": "定制巧克力徽章企业介绍", "zh-TW": "客製巧克力徽章企業簡介", ja: "オーダーメイドのチョコレートメダル工房の会社紹介", ko: "맞춤 초콜릿 메달 공방 회사 소개",
+    fr: "Présentation d’un atelier de médaillons en chocolat sur mesure", es: "Perfil de un taller de medallones de chocolate personalizados", ru: "Презентация мастерской шоколадных медальонов на заказ",
+  },
+  "winter-mitten-trade-in-marketing-plan": {
+    "zh-CN": "冬季连指手套以旧换新营销计划", "zh-TW": "冬季連指手套舊換新行銷計畫", ja: "冬のミトン下取りキャンペーン企画", ko: "겨울 벙어리장갑 보상 판매 마케팅 계획",
+    fr: "Plan marketing de reprise de moufles en hiver", es: "Plan de marketing para el canje de manoplas de invierno", ru: "План зимней акции по обмену варежек",
+  },
+  "bike-in-outdoor-cinema-project-proposal": {
+    "zh-CN": "骑行露天电影之夜项目提案", "zh-TW": "單車露天電影之夜專案提案", ja: "自転車で集まる野外上映会の企画提案", ko: "자전거 야외 영화 상영회 기획 제안서",
+    fr: "Projet de cinéma en plein air à vélo", es: "Propuesta de cine al aire libre en bicicleta", ru: "Проект велокинотеатра под открытым небом",
+  },
+  "planter-size-mix-sales-report": {
+    "zh-CN": "花盆各尺寸销量占比报告", "zh-TW": "花盆各尺寸銷量占比報告", ja: "植木鉢のサイズ別販売構成レポート", ko: "화분 크기별 판매 비중 보고서",
+    fr: "Rapport sur les ventes de pots de fleurs par taille", es: "Informe de ventas de macetas por tamaño", ru: "Отчёт о долях продаж цветочных горшков по размерам",
+  },
+  "same-area-different-perimeters-lesson": {
+    "zh-CN": "同面积不同周长数学课", "zh-TW": "同面積不同周長數學課", ja: "面積が同じで周りの長さが異なる長方形の授業", ko: "넓이가 같고 둘레가 다른 직사각형 수업",
+    fr: "Leçon sur les périmètres de rectangles de même aire", es: "Clase sobre perímetros de rectángulos de igual área", ru: "Урок о разных периметрах фигур одинаковой площади",
+  },
+  "river-map-label-placement-thesis-defense": {
+    "zh-CN": "河流地图地名标注位置论文答辩", "zh-TW": "河流地圖地名標註位置論文答辯", ja: "河川地図の地名配置に関する学位論文発表", ko: "하천 지도의 지명 배치에 관한 논문 심사",
+    fr: "Soutenance sur le placement des noms de lieux sur une carte fluviale", es: "Defensa de tesis sobre la ubicación de topónimos en mapas fluviales", ru: "Защита диссертации о размещении названий на картах рек",
+  },
+  "adhesive-reaction-history-clinical-case": {
+    "zh-CN": "疑似医用胶带反应问诊病例", "zh-TW": "疑似醫療膠帶反應問診病例", ja: "医療用テープによる反応が疑われる問診症例", ko: "의료용 테이프 반응이 의심되는 문진 사례",
+    fr: "Cas clinique sur une réaction présumée au ruban adhésif médical", es: "Caso clínico de posible reacción a la cinta adhesiva médica", ru: "Клинический разбор возможной реакции на медицинский пластырь",
+  },
+  "robot-grasp-point-ai-evaluation": {
+    "zh-CN": "机器人抓取点 AI 评估", "zh-TW": "機器人抓取點 AI 評估", ja: "AIによるロボットの把持点予測の評価", ko: "로봇 파지점 예측 AI 평가",
+    fr: "Évaluation des points de préhension prédits par IA en robotique", es: "Evaluación de puntos de agarre robótico predichos por IA", ru: "Оценка прогнозирования точки захвата робота с помощью ИИ",
+  },
+  "cut-paper-pelican-collage-portfolio": {
+    "zh-CN": "鹈鹕剪纸拼贴作品集", "zh-TW": "鵜鶘剪紙拼貼作品集", ja: "ペリカンの切り紙コラージュ作品集", ko: "펠리컨 종이 오리기 콜라주 포트폴리오",
+    fr: "Portfolio de collages de pélicans en papier découpé", es: "Portafolio de collages de pelícanos en papel recortado", ru: "Портфолио бумажных коллажей с пеликанами",
+  },
+  "eyedropper-color-picker-product-roadmap": {
+    "zh-CN": "吸管取色工具产品路线图", "zh-TW": "滴管取色工具產品藍圖", ja: "スポイト式カラーピッカーの製品ロードマップ", ko: "스포이트 색상 선택 도구 제품 로드맵",
+    fr: "Feuille de route de la pipette de couleur", es: "Hoja de ruta del cuentagotas de color", ru: "Дорожная карта инструмента «Пипетка»",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {

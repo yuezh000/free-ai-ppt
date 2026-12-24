@@ -69,6 +69,11 @@
   .template-detail>.breadcrumbs{display:block;white-space:normal;line-height:1.6;margin-bottom:28px}
   .template-detail>.breadcrumbs>span:not(:last-child){margin-inline:.65em}
 }
+/* Keep control sizes in sync with the active template header breakpoint.
+   The global transition otherwise interpolates desktop padding on phones. */
+main:has(>.template-detail,>.template-library)>.site-header :is(a,button){
+  transition-property:color,background-color,border-color,box-shadow;
+}
 /* Fit the existing language and account controls alongside the brand. */
 @media(max-width:600px){
   main:has(>.template-detail,>.template-library)>.site-header .auth-trigger{max-width:none;font-size:13px;padding-inline:9px}
