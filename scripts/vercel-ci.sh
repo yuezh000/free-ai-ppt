@@ -15,4 +15,6 @@ fi
 
 export NO_COLOR=1
 export npm_config_loglevel=error
-exec npx --yes vercel@65.15.0 "$@" --token "${token}"
+export VERCEL_TOKEN="${token}"
+unset token
+exec npx --yes vercel@65.15.0 "$@"
