@@ -1,0 +1,410 @@
+[
+  {
+    "slug": "t-shirt-screen-printing-business-plan",
+    "shortName": "T-Shirt Print Shop Plan",
+    "name": "Free T-Shirt Screen Printing Business Plan PowerPoint Template",
+    "category": "Business Plan",
+    "categorySlug": "business-plan",
+    "description": "Plan a T-shirt screen printing shop with a two-color job quote, setup fees, a reusable screen policy and a cost check for repeat orders.",
+    "longDescription": "A small print shop wants campus clubs to come back for the same design. Work through a sunset print that uses a separate screen for each ink. Compare a first run with a repeat, budget space to retain approved screens and see what changes when the artwork moves. Replace the fictional prices with shop costs and confirm storage terms before quoting.",
+    "accent": "FF674D",
+    "dark": "162842",
+    "soft": "FFF2D8",
+    "fonts": "Liberation Sans",
+    "tags": [
+      "Screen printing",
+      "Setup pricing",
+      "Repeat orders",
+      "Business plan"
+    ],
+    "bestFor": [
+      "Apparel printers",
+      "Small print studios",
+      "Merchandise workshops"
+    ],
+    "slides": [
+      {"eyebrow":"Screen printing business plan","title":"The second run","body":"A T-shirt print shop for clubs that want the same design again next term."},
+      {"eyebrow":"Club orders","title":"Why pay for setup again?","body":"A club orders sunset shirts each term. The art stays the same. Can the shop keep the screens and offer a lower repeat price?","items":[["First run","Build screens"],["Repeat run","Reuse screens"]]},
+      {"eyebrow":"Print service","title":"A screen for each ink","body":"The sun prints in gold and the waves in coral. Quote a separate setup fee for each screen, then charge for each finished shirt.","items":[["Gold setup","$25*"],["Coral setup","$25*"],["Per shirt","$12*"]]},
+      {"eyebrow":"First quote","title":"Price a club order","body":"A club wants 10* shirts. Add both setup fees to the shirt charge. This quote excludes delivery and tax.","items":[["Shirts","$120*"],["Setup","$50*"],["Invoice","$170*"]]},
+      {"eyebrow":"Repeat order","title":"What can the shop keep?","body":"On the same 10* shirts, waive setup. Allow $8* per shirt for blanks, ink and labor. The balance must cover storage and other overhead.","items":[["Invoice","$120*"],["Direct costs","$80*"],["Before overhead","$40*"]]},
+      {"eyebrow":"Rack plan","title":"Reserve a shelf for repeats","body":"Give each club a pair of slots for a term. Ask for a renewal before freeing the screens. A full rack sets the limit on repeat offers.","items":[["Rack","8* slots"],["Per club","2* screens"],["Capacity","4* clubs"]]},
+      {"eyebrow":"Artwork change","title":"The sun moves up","body":"A higher sun needs a new screen in this offer. Keep the old waves, confirm the revised proof and add a single setup fee to the repeat quote.","items":[["New screen","$25*"],["Revised quote","$145*"]]},
+      {"eyebrow":"Owner decision","title":"Test the repeat offer","body":"Ask the owner to reserve the rack for a term. Compare storage costs with the balance on confirmed repeats before expanding.","items":[["Owner","Reserve rack"],["Sales","Invite clubs"]]}
+    ]
+  },
+  {
+    "slug": "truck-loading-sequence-startup-pitch",
+    "shortName": "Truck Loading App Pitch",
+    "name": "Free Truck Loading App Startup Pitch Deck PowerPoint Template",
+    "category": "Startup Pitch Deck",
+    "categorySlug": "pitch-deck",
+    "description": "Pitch a truck loading app for touring crews. Demonstrate a reverse load order, test case moves on arrival and present a paid pilot to investors.",
+    "longDescription": "The crew needs the riser case before anything else can go on stage. Show investors how a tour manager turns the setup list into a proposed order for a single line of cases. Use a first-pull check to explain the pilot, per-tour price, human review and funding request. The diagram represents sequence only. Crew leads retain all loading decisions.",
+    "accent": "A7F75F",
+    "dark": "131A26",
+    "soft": "DEEAFE",
+    "fonts": "Liberation Sans and Liberation Mono",
+    "tags": [
+      "Stage logistics",
+      "Load order",
+      "Touring crews",
+      "Startup pitch"
+    ],
+    "bestFor": [
+      "Logistics founders",
+      "Production managers",
+      "Seed investors"
+    ],
+    "slides": [
+      {"eyebrow":"Stage logistics pitch","title":"First off the truck","body":"An app for crews who need the riser case first at the next venue."},
+      {"eyebrow":"Setup delay","title":"The riser is buried","body":"In this single row, the lamps and cables block the door. The crew has to move both cases before it can start the stage build.","items":[["First needed","Riser"],["Extra moves","2* cases"]]},
+      {"eyebrow":"Product demo","title":"Read the list backwards","body":"Enter the setup order. The app reverses it so the riser goes in last and comes out first.","items":[["Setup","Riser first"],["Loading","Riser last"]]},
+      {"eyebrow":"Pilot measure","title":"Count clean unloads","body":"A clean unload starts with the requested case. Log a miss if anyone moves a different case to get to it.","items":[["Tour stops","8*"],["Clean starts","6*"],["Misses","2*"]]},
+      {"eyebrow":"Tour license","title":"Sell a pass for the run","body":"A production manager pays once for the tour. Changes to tomorrow’s setup list travel with the crew.","items":[["Buyer","Tour office"],["Per tour","$180*"]]},
+      {"eyebrow":"Venue trial","title":"Replay the next stop","body":"Recruit a touring company for a paid trial. Agree on the first case at rehearsal, record the unload and ask the manager to renew.","items":[["Rehearsal","Set the order"],["Arrival","Log first pull"],["Wrap","Ask to renew"]]},
+      {"eyebrow":"Crew override","title":"Leave the order open","body":"A changed truck can invalidate the plan. Show the old sequence as pending and have the crew lead review it before reuse.","items":[["Trigger","Truck swap"],["Owner","Crew lead"]]},
+      {"eyebrow":"Funding request","title":"Back the road test","body":"Fund the mobile prototype and venue support. Bring the unload log and a paid renewal decision to the next investor meeting.","items":[["Pilot ask","$18,000*"],["Proof","Renewal"]]}
+    ]
+  },
+  {
+    "slug": "acoustic-guitar-maker-company-profile",
+    "shortName": "Acoustic Guitar Workshop",
+    "name": "Free Acoustic Guitar Maker Company Profile PowerPoint Template",
+    "category": "Company Profile",
+    "categorySlug": "company-profile",
+    "description": "Introduce a guitar workshop to dealers with editable soundboards, rosette inlays, a pattern proof and a small custom instrument order.",
+    "longDescription": "Follow a guitar maker and an inlay artist through a dealer commission. A row of diamond pieces becomes a decorative ring around a soundhole. Compare a narrow border with a broad band, record the sample the dealer selected and check the join before accepting a batch. All soundboards, strings and inlay pieces are editable shapes.",
+    "accent": "98411D",
+    "dark": "321E22",
+    "soft": "FFF2DC",
+    "fonts": "Liberation Serif and Liberation Sans",
+    "tags": [
+      "Luthier",
+      "Acoustic guitar",
+      "Wood inlay",
+      "Company profile"
+    ],
+    "bestFor": [
+      "Guitar makers",
+      "Instrument dealers",
+      "Craft workshop introductions"
+    ],
+    "slides": [
+      {"eyebrow":"Guitar maker profile","title":"Around the soundhole","body":"An acoustic workshop making small runs of guitars with a dealer’s own wood inlay."},
+      {"eyebrow":"Dealer brief","title":"A family resemblance","body":"A shop wants its instruments to look related on the wall. The dealer asks us to carry one diamond pattern across light and dark tops.","items":[["Shared detail","Diamond ring"],["Variable","Top color"]]},
+      {"eyebrow":"Custom work","title":"Choose the band","body":"We fit a narrow border for a quiet detail or a broad rosette for a stronger mark. The dealer can compare both on the same wood.","items":[["Narrow","Fine outline"],["Broad","Full diamonds"]]},
+      {"eyebrow":"Pattern proof","title":"See it from the counter","body":"In this sample review, the dealer picks the ring with fewer, larger diamonds. Mark the approved sample before ordering the inlay.","items":[["Fine sample","24* diamonds"],["Selected","12* diamonds"]]},
+      {"eyebrow":"Workshop team","title":"From strip to circle","body":"Our inlay artist lays out the repeat in a straight strip. The guitar maker checks how the pattern closes around the opening.","items":[["Inlay artist","Build repeat"],["Guitar maker","Test the join"]]},
+      {"eyebrow":"Dealer order","title":"Start with a pair","body":"We prepare a light sample and a dark sample with matching rings. The shop signs off on both before we schedule a batch.","items":[["Maple tone","Review sample"],["Walnut tone","Review sample"]]},
+      {"eyebrow":"Join inspection","title":"Look at the last gap","body":"On the test ring, the last space is too wide. We flag the sample and reset the spacing before fitting the top.","items":[["Trial","Open gap"],["Revision","Even spacing"]]},
+      {"eyebrow":"Commission","title":"Bring a pattern idea","body":"Send a sketch and your preferred wood tones. Our workshop will return a rosette proof and a quote for the first pair.","items":[["Dealer","Send sketch"],["Studio","Prepare proof"]]}
+    ]
+  },
+  {
+    "slug": "pear-juice-sampling-marketing-plan",
+    "shortName": "Pear Juice Sampling Plan",
+    "name": "Free Juice Sampling Marketing Plan PowerPoint Template",
+    "category": "Marketing Plan",
+    "categorySlug": "marketing",
+    "description": "Plan an in-store pear juice tasting. Connect sample cups to same-visit purchases, assign a campaign budget and compare trial and repeat demand.",
+    "longDescription": "Build a grocery sampling campaign around a simple question. Did shoppers who took a taste leave with a bottle? Use a pear-shaped card to follow a sample from the tasting table to checkout, set aside the event budget and plan a separate return visit study. The example keeps later purchases out of the same-visit count.",
+    "accent": "C7EB44",
+    "dark": "203C23",
+    "soft": "FFF9CC",
+    "fonts": "Liberation Sans and Liberation Serif",
+    "tags": [
+      "Juice sampling",
+      "Grocery promotion",
+      "Trial conversion",
+      "Marketing plan"
+    ],
+    "bestFor": [
+      "Orchard brands",
+      "Grocery buyers",
+      "In-store promotion teams"
+    ],
+    "slides": [
+      {"eyebrow":"In-store marketing plan","title":"A sip of pear","body":"Invite grocery shoppers to try the orchard’s pear juice on their way to the shelf."},
+      {"eyebrow":"Shopper insight","title":"Will it taste too sweet?","body":"A shopper pauses by an unfamiliar bottle. Put a tasting table on the way to the drinks aisle so the shopper can try it first.","items":[["Audience","Grocery shoppers"],["Question","How sweet?"]]},
+      {"eyebrow":"Campaign offer","title":"Taste here, find it there","body":"Offer a taste and a pear card to each visitor. The same pear marks the shelf. Ask buyers to hand in the card with the bottle at checkout.","items":[["Table","Take a card"],["Shelf","Find the juice"],["Till","Return card"]]},
+      {"eyebrow":"Trial conversion","title":"Did a taste lead to a sale?","body":"Give each taster a single card. Divide cards returned with a purchase by cards issued during the event. Count each buyer once.","items":[["Issued","40* cards"],["With purchase","10* cards"],["Tracked share","25*%"]]},
+      {"eyebrow":"Event budget","title":"Price the tasting table","body":"Reserve the host fee first. Put juice, cups and cards in a supply allowance. Ask the store to confirm the space is free.","items":[["Host","$90*"],["Supplies","$50*"],["Budget","$140*"]]},
+      {"eyebrow":"Store calendar","title":"Make Saturday easy to find","body":"Use the store newsletter for the invitation. Set up the table before lunch and collect the cards when the shift ends.","items":[["Thursday","Store email"],["Saturday","Tasting"],["Close","Count cards"]]},
+      {"eyebrow":"Measurement limit","title":"A sale can go unmarked","body":"A shopper might buy without returning a card. Report the tracked share as a partial count. A later visit needs a separate study.","items":[["Known","Marked sales"],["Unknown","Repeat demand"]]},
+      {"eyebrow":"Buyer sign-off","title":"Book the tasting","body":"Ask the buyer to reserve a table near the drinks aisle and approve the spend. Agree on a date to review the checkout tally.","items":[["Store buyer","Hold the spot"],["Brand lead","Confirm budget"]]}
+    ]
+  },
+  {
+    "slug": "school-pollinator-watch-project-proposal",
+    "shortName": "School Pollinator Watch",
+    "name": "Free School Pollinator Garden Project Proposal PowerPoint Template",
+    "category": "Project Proposal",
+    "categorySlug": "project-proposal",
+    "description": "Propose a pollinator watch station in a school garden. Move the viewing frame, test the sightline and present the materials budget and rota.",
+    "longDescription": "A class wants to watch flower visitors from the path. Pitch a removable frame that helps students look at the same patch of flowers. Compare two trial positions, budget a sign and frame, and show which staff member checks the view before each class. The trial measures visibility and makes no claims about pollinator populations.",
+    "accent": "FFBD27",
+    "dark": "192D43",
+    "soft": "D0F2F0",
+    "fonts": "Liberation Sans",
+    "tags": [
+      "School garden",
+      "Pollinator watch",
+      "Observation station",
+      "Project proposal"
+    ],
+    "bestFor": [
+      "School garden clubs",
+      "Parent committees",
+      "Outdoor learning coordinators"
+    ],
+    "slides": [
+      {"eyebrow":"School garden proposal","title":"A window for bee watching","body":"Give the class a shared view of a flower bed from the garden path."},
+      {"eyebrow":"Current problem","title":"Which flower do you mean?","body":"From the bend in the path, one group points to the near bloom and another watches the far bed. Their notes refer to different places.","items":[["Near bed","Gold bloom"],["Far bed","Blue bloom"]]},
+      {"eyebrow":"Proposed station","title":"Frame a single patch","body":"Place a removable frame beside the path. Label the gold flower on a sign. Use the existing bed and leave the path clear.","items":[["Viewing frame","One patch"],["Identification sign","Gold bloom"]]},
+      {"eyebrow":"Sightline trial","title":"Try both positions","body":"Ask each group to point to the gold flower. Count groups that choose it on their first try at each position.","items":[["At the bend","2* of 5*"],["Straight path","4* of 5*"]]},
+      {"eyebrow":"Materials request","title":"Reuse the garden stand","body":"Borrow the stand from the garden club. Request funds for the frame and sign after checking both quotes.","items":[["Frame","$45*"],["Sign","$15*"],["Total","$60*"]]},
+      {"eyebrow":"Pilot schedule","title":"Run a class visit","body":"The club marks the view. A teacher leads the visit and students sketch what they see. Review their notes before the next booking.","items":[["Before","Check frame"],["Visit","Sketch patch"],["After","Review notes"]]},
+      {"eyebrow":"Obstructed view","title":"When leaves fill the frame","body":"A tall leaf can hide the target. Pause the activity, ask the garden lead to move the frame and repeat the sightline trial.","items":[["Before","Hidden bloom"],["After move","Clear view"]]},
+      {"eyebrow":"School decision","title":"Approve a trial morning","body":"Ask the school for the materials budget and a teacher host. Book a walk along the straight path to confirm the site.","items":[["Sponsor","Release funds"],["Teacher","Set a date"]]}
+    ]
+  },
+  {
+    "slug": "customer-concentration-sales-report",
+    "shortName": "Customer Concentration",
+    "name": "Free Customer Concentration Sales Report PowerPoint Template",
+    "category": "Sales Report",
+    "categorySlug": "sales-report",
+    "description": "Report monthly sales concentration for a wholesale bakery. Calculate the largest customer’s revenue share and test the effect of a smaller order.",
+    "longDescription": "A bagel bakery supplies several cafés. Compare monthly invoices, group branches under the same buyer and calculate the share of wholesale sales tied to the largest account. A smaller order shows how much revenue is exposed. Edit the numbers and the matching bagel counters together when you replace this fictional ledger.",
+    "accent": "8744D9",
+    "dark": "221538",
+    "soft": "F3E8FF",
+    "fonts": "Liberation Sans and Liberation Mono",
+    "tags": [
+      "Customer concentration",
+      "Top account share",
+      "Wholesale sales",
+      "Monthly report"
+    ],
+    "bestFor": [
+      "Wholesale account managers",
+      "Bakery owners",
+      "Sales planning meetings"
+    ],
+    "slides": [
+      {"eyebrow":"Wholesale sales report","title":"One café, how much?","body":"A bagel bakery reviews the share of monthly revenue that depends on its largest buyer."},
+      {"eyebrow":"Account scope","title":"Group invoices by buyer","body":"Dock Café orders for both counters on a single account. Group its invoices together. Each bagel represents $100* in wholesale sales.","items":[["Dock east","$300*"],["Dock west","$200*"],["Dock total","$500*"]]},
+      {"eyebrow":"Top account share","title":"Half of May sales","body":"Divide Dock’s May invoices by all wholesale sales that month. Each bagel represents $100* in sales. Gold marks Dock and purple marks other buyers.","items":[["Dock","$500*"],["All buyers","$1,000*"],["Dock share","50*%"]]},
+      {"eyebrow":"Monthly evidence","title":"The mix changed in June","body":"Wholesale revenue held steady. Dock bought more and the other cafés together bought less. The bakery now depends more on a single buyer.","items":[["Dock","$600*"],["Other cafés","$400*"],["Dock share","60*%"]]},
+      {"eyebrow":"Order scenario","title":"What if Dock buys less?","body":"Reduce Dock’s June order by $200* and leave other sales unchanged. The empty spaces show the revenue gap in this scenario.","items":[["Dock","$400*"],["Other cafés","$400*"],["Total","$800*"]]},
+      {"eyebrow":"Account plan","title":"Test a second route","body":"Offer a sample box to independent cafés on the west route. Record trial invoices separately and review the largest buyer’s share at month end.","items":[["Week start","Deliver samples"],["Month end","Review share"]]},
+      {"eyebrow":"Reporting risk","title":"Watch for a new name","body":"If Dock West appears under a new billing name, check the account record. Hold the comparison until the buyer is confirmed.","items":[["Flag","New payer"],["Check","Account owner"]]},
+      {"eyebrow":"Sales decision","title":"Agree on a review date","body":"Ask the sales lead to approve the sample route. Bring the verified account list and a fresh concentration report to the next review.","items":[["Sales lead","Approve route"],["Analyst","Verify buyers"]]}
+    ]
+  },
+  {
+    "slug": "direct-speech-quotation-marks-lesson",
+    "shortName": "Direct Speech Lesson",
+    "name": "Free Direct Speech and Quotation Marks Lesson Plan PowerPoint Template",
+    "category": "Lesson Plan",
+    "categorySlug": "education",
+    "description": "Teach quotation marks and dialogue commas in American English. Move the speaker tag, punctuate a mouse’s question and try a short exit task.",
+    "longDescription": "Follow a mouse and a sleepy cat through a lesson on direct speech. Students separate the words they hear from the words that name the speaker. Then they compare a statement with a question and move the tag to the beginning of the sentence. Editable examples and an exit task give the teacher a way to check each choice.",
+    "accent": "CE2F3D",
+    "dark": "2C214B",
+    "soft": "FFE180",
+    "fonts": "Liberation Serif and Liberation Sans",
+    "tags": [
+      "Direct speech",
+      "Quotation marks",
+      "American English",
+      "Lesson plan"
+    ],
+    "bestFor": [
+      "Elementary English teachers",
+      "Dialogue writing practice",
+      "Grammar workshops"
+    ],
+    "slides": [
+      {"eyebrow":"American English lesson","title":"Who said that?","body":"Give a tiny mouse a big voice. Learn where the quotation marks and commas belong."},
+      {"eyebrow":"Listen first","title":"A noise by the door","body":"A mouse sees a sleeping cat. Read the line aloud. Which words does the mouse say, and where do the quotation marks belong?","items":[["Unmarked line","Tiptoe, said Moss."],["Speaker","Moss the mouse"]]},
+      {"eyebrow":"Spoken words","title":"Quote what Moss says","body":"Put the spoken word inside quotation marks. Leave the tag that names the speaker outside. The comma comes before the closing mark.","items":[["Speech","“Tiptoe,”"],["Tag","said Moss."]]},
+      {"eyebrow":"Compare examples","title":"Where does the tag go?","body":"Read both sentences. When the tag comes first, put a comma after the tag. The period at the end of the speech stays inside.","items":[["Speech first","“Tiptoe,” said Moss."],["Tag first","Moss said, “Tiptoe.”"]]},
+      {"eyebrow":"Teacher model","title":"Try a longer line","body":"Say the warning in Moss’s voice. Pause, then read the speaker tag in your own voice. Join the pieces and check the comma.","items":[["Moss’s voice","“Mind the tail,”"],["Your voice","said Moss."]]},
+      {"eyebrow":"Partner practice","title":"Move the speaker tag","body":"Tell a partner what Moss says. Write the line with the tag first. Swap papers and check that the spoken words have a mark at each end.","items":[["Tag","Moss said,"],["Speech","“Go softly.”"]]},
+      {"eyebrow":"Question check","title":"What if the cat wakes up?","body":"The cat asks a question. Keep the question mark inside the quotation marks. It takes the place of the comma before the tag.","items":[["Speech","“Who’s there?”"],["Tag","asked Cat."]]},
+      {"eyebrow":"Exit task","title":"Give Moss the last word","body":"Write Moss’s reply with the tag last. Underline the spoken words and circle the comma. Read your line to a partner.","items":[["Reply","Just me"],["Tag","said Moss."]]}
+    ]
+  },
+  {
+    "slug": "film-screen-direction-thesis-defense",
+    "shortName": "Screen Direction Study",
+    "name": "Free Film Screen Direction Thesis Defense PowerPoint Template",
+    "category": "Thesis Defense",
+    "categorySlug": "thesis-defense",
+    "description": "Defend a film editing study with paired sailboat shots, a screen direction coding rule, a sample tally and a test for ambiguous cuts.",
+    "longDescription": "Use fictional sailboat shots to explain a continuity study at a film thesis defense. Track the hull from its starting mark to its ending mark in each shot. Compare motion across the cut, distinguish a still boat from a reversal and ask the committee how to treat an unreadable take. The sample tally illustrates the method and makes no claim about audience response.",
+    "accent": "E8442B",
+    "dark": "131C28",
+    "soft": "F7F0E2",
+    "fonts": "Liberation Serif, Liberation Sans and Liberation Mono",
+    "tags": [
+      "Film studies",
+      "Screen direction",
+      "Continuity editing",
+      "Thesis defense"
+    ],
+    "bestFor": [
+      "Film students",
+      "Editing seminars",
+      "Media research committees"
+    ],
+    "slides": [
+      {"eyebrow":"Film studies thesis defense","title":"Across the cut","body":"A screen direction study using a sailboat, a fixed camera and a change of shot."},
+      {"eyebrow":"Research question","title":"Does the crossing continue?","body":"The boat moves to the right before the cut. Does the next shot keep that direction? I compare motion on the screen, independent of the boat’s course at sea.","items":[["Unit","Adjacent shots"],["Measure","Horizontal motion"]]},
+      {"eyebrow":"Coding rule","title":"Track the hull","body":"Mark the hull’s center at the start and end of each shot. Matching directions count as continuous.","items":[["First shot","Rightward"],["Next shot","Rightward"]]},
+      {"eyebrow":"Illustrative tally","title":"Separate the three codes","body":"This invented set keeps unclear pairs in the total. A reversal requires visible movement in opposite directions on either side of the cut.","items":[["Same","5* pairs"],["Reversed","2* pairs"],["Unclear","1* pair"]]},
+      {"eyebrow":"Counterexample","title":"The return trip","body":"The first shot moves right and the next moves left. Record a reversal even if the sail color stays the same.","items":[["Before cut","Rightward"],["After cut","Leftward"]]},
+      {"eyebrow":"Review plan","title":"Compare independent readings","body":"Give each reader unmarked shot pairs. Compare the codes only after both logs are complete. Replay disputed cuts together.","items":[["Reader A","Mark motion"],["Reader B","Mark motion"],["Review","Compare logs"]]},
+      {"eyebrow":"Study limit","title":"A still hull is ambiguous","body":"When the hull stays centered, the sail alone cannot establish movement across the frame. Keep the pair unclear. The code says nothing about viewer confusion.","items":[["First shot","Rightward"],["Still hull","Unclear"]]},
+      {"eyebrow":"Committee question","title":"Where would you draw the line?","body":"Consider a hull that barely shifts between frames. What minimum movement would you require before coding the next sample?","items":[["Decision","Set a threshold"],["Next test","Recoded pairs"]]}
+    ]
+  },
+  {
+    "slug": "pain-rating-context-clinical-case",
+    "shortName": "Pain Rating History",
+    "name": "Free Pain Rating Clinical Case PowerPoint Template",
+    "category": "Clinical Case",
+    "categorySlug": "medical",
+    "description": "Discuss a fictional pain history with separate ratings for now and last night, an undated note and an editable handoff for clinical teaching.",
+    "longDescription": "A fictional patient describes shoulder discomfort using two different time frames. Present the original question beside each answer and ask the class which entries can be compared. An undated score stays unresolved in the handoff. This teaching exercise concerns documentation only and offers no diagnosis, severity interpretation or treatment guidance.",
+    "accent": "165F70",
+    "dark": "142F3E",
+    "soft": "E2F3EF",
+    "fonts": "Liberation Sans and Liberation Serif",
+    "tags": [
+      "Pain rating",
+      "Patient history",
+      "Clinical documentation",
+      "Case conference"
+    ],
+    "bestFor": [
+      "Clinical interview classes",
+      "Documentation seminars",
+      "Case handoff practice"
+    ],
+    "slides": [
+      {"eyebrow":"Fictional clinical case","title":"When was that rating?","body":"A teaching conversation about shoulder discomfort and the time behind a patient’s answer."},
+      {"eyebrow":"Presenting concern","title":"A question with no time","body":"A patient mentions shoulder discomfort. The intake note records a pain rating, but the question that prompted it is missing.","items":[["Note","6* out of 10*"],["Time frame","Unknown"]]},
+      {"eyebrow":"Interview","title":"Ask about this moment","body":"“How would you rate the discomfort while we talk?” The patient replies, “Right now, sitting here, I’d give it 3* out of 10*.”","items":[["Context","Seated now"],["Reported","3* out of 10*"]]},
+      {"eyebrow":"Patient account","title":"A different question","body":"“What was the strongest discomfort you remember last night?” The patient recalls a higher number while reaching for a book.","items":[["Context","Last night’s peak"],["Reported","7* out of 10*"]]},
+      {"eyebrow":"Documentation method","title":"Keep the prompt attached","body":"Write the time and activity beside each answer. The current rating and the recalled peak refer to different questions.","items":[["Now","Seated"],["Last night","Reaching"]]},
+      {"eyebrow":"Handoff plan","title":"Read the entries back","body":"Ask the patient to check the wording. Carry both descriptions into the handoff and leave a separate place for the missing detail.","items":[["Patient","Check wording"],["Presenter","Keep both entries"]]},
+      {"eyebrow":"Unresolved note","title":"No trend from this note","body":"The original entry has no time or activity. Neither later answer tells us what the original question was. Leave that comparison open.","items":[["Original","6* out of 10*"],["Comparison","Unresolved"]]},
+      {"eyebrow":"Teaching discussion","title":"How would you hand it over?","body":"Read the two attributed answers to the group. Ask a colleague to name the detail they would need before comparing the older entry.","items":[["Include","Patient’s words"],["Clarify","Original prompt"]]}
+    ]
+  },
+  {
+    "slug": "ai-background-removal-evaluation",
+    "shortName": "AI Background Removal",
+    "name": "Free AI Background Removal Evaluation PowerPoint Template",
+    "category": "AI & Technology",
+    "categorySlug": "artificial-intelligence",
+    "description": "Evaluate an AI background remover with editable rabbit silhouettes, whisker checks, edge defects, a sample review log and a release decision.",
+    "longDescription": "Show an imaging team how to review a cutout before it goes into a catalog. Put the same white rabbit on contrasting backgrounds, check its whiskers and inspect the edge of the ears for leftover color. Define a passing cutout, track unreadable inputs separately and give editors the final release decision. No model was tested to produce the example counts.",
+    "accent": "00E4C1",
+    "dark": "131526",
+    "soft": "E9E8FF",
+    "fonts": "Liberation Sans and Liberation Mono",
+    "tags": [
+      "Image segmentation",
+      "Background removal",
+      "Edge quality",
+      "AI evaluation"
+    ],
+    "bestFor": [
+      "Image tool teams",
+      "Catalog editors",
+      "Computer vision reviews"
+    ],
+    "slides": [
+      {"eyebrow":"Image model evaluation","title":"Keep the whiskers","body":"Check how an AI background remover handles fine details around a rabbit’s face."},
+      {"eyebrow":"Editing problem","title":"An easy detail to lose","body":"A cutout can keep both ears and still lose the whiskers. Compare the result with the source drawing before judging the edge.","items":[["Source","Whiskers visible"],["Output","Whiskers lost"]]},
+      {"eyebrow":"Review method","title":"Switch the backdrop","body":"Place the same cutout on violet and mint. Trace the outside of the ears on each background. A strip of the old color counts as a defect.","items":[["Violet","Clean edge"],["Mint","Clean edge"]]},
+      {"eyebrow":"Sample results","title":"Score each cutout once","body":"In this fictional review, a pass keeps all visible whiskers and leaves no old color. A cutout with either defect counts once under rework.","items":[["Reviewed","12*"],["Pass","9*"],["Rework","3*"]]},
+      {"eyebrow":"Defect inspection","title":"Look behind the ear","body":"The pink line belongs to the old background. Compare the marked edge with the corrected version before returning the cutout to the editor.","items":[["Flag","Pink fringe"],["Correction","Clear edge"]]},
+      {"eyebrow":"Test plan","title":"Split the review work","body":"A reviewer marks the source details. An editor checks both backdrops. The release owner reads the exception log before approving a batch.","items":[["Reviewer","Mark details"],["Editor","Test colors"],["Owner","Read log"]]},
+      {"eyebrow":"Unscorable input","title":"What if the source is cropped?","body":"If the source already cuts through the whiskers, the reviewer cannot judge their full length. Set that input aside and request another image.","items":[["Status","Unscored"],["Action","Replace input"]]},
+      {"eyebrow":"Release decision","title":"Send defects back","body":"Ask the editor to recheck every flagged edge. Release only the approved cutouts and keep unresolved sources out of the catalog.","items":[["Approved","To catalog"],["Flagged","To editor"]]}
+    ]
+  },
+  {
+    "slug": "hot-air-balloon-embroidery-portfolio",
+    "shortName": "Embroidered Patch Portfolio",
+    "name": "Free Embroidered Patch Design Portfolio PowerPoint Template",
+    "category": "Creative Portfolio",
+    "categorySlug": "portfolio",
+    "description": "Show an embroidery commission from a hot air balloon sketch to stitched patches for a cap and bag. Compare border colors and approve the proof.",
+    "longDescription": "A balloon festival needs a patch that works at two sizes. Present the artist’s sketch, show how stitched panels build the balloon and compare a detailed basket with a simpler cap version. The editable patch, cap and tote illustrate a design review. The drawings are for presentations. The embroidery shop prepares its own machine files.",
+    "accent": "FF9660",
+    "dark": "3C174A",
+    "soft": "FFF1E6",
+    "fonts": "Liberation Serif and Liberation Sans",
+    "tags": [
+      "Patch design",
+      "Embroidery",
+      "Festival merchandise",
+      "Creative portfolio"
+    ],
+    "bestFor": [
+      "Embroidery artists",
+      "Textile designers",
+      "Festival merchandise pitches"
+    ],
+    "slides": [
+      {"eyebrow":"Embroidery portfolio","title":"Up with the sun","body":"A festival balloon in thread, made for a canvas tote and the front of a cap."},
+      {"eyebrow":"Artist brief","title":"A souvenir for the launch field","body":"I design patches for small events. For this sunrise launch, I wanted the balloon to feel full even on the curved front of a cap.","items":[["Client","Balloon festival"],["My role","Patch designer"]]},
+      {"eyebrow":"Selected work","title":"Two sizes, one silhouette","body":"The tote patch has room for a striped basket. For the cap, I kept the rounded envelope and simplified the basket to a solid shape.","items":[["Tote","Striped basket"],["Cap","Solid basket"]]},
+      {"eyebrow":"Thread proof","title":"Find the edge in daylight","body":"On the cream canvas sample, a pale rim fades into the cloth. The plum rim holds the outline around the cloud. I chose plum for the tote.","items":[["First proof","Cream rim"],["Final proof","Plum rim"]]},
+      {"eyebrow":"Making process","title":"Build the balloon in thread","body":"I draw the outer contour, divide the envelope into curved panels and turn the stitch direction with each band of color.","items":[["Drawing","Contour"],["Color","Panels"],["Thread","Stitch lines"]]},
+      {"eyebrow":"Placement plan","title":"Test the patch on fabric","body":"Center the large patch above the tote pocket. Pin the small one between the seams of the cap before asking the maker for samples.","items":[["Canvas tote","Above pocket"],["Cap","Between seams"]]},
+      {"eyebrow":"Size constraint","title":"The basket closes up","body":"At cap size, the stripes touch. I removed them and left a gap above the basket.","items":[["Trial","Crowded lines"],["Revision","Open gap"]]},
+      {"eyebrow":"New commissions","title":"Send a cloth sample","body":"Share the fabric, placement and event theme. I’ll return a color study and a size proof for approval with the embroidery shop.","items":[["From you","Fabric and size"],["From me","Patch proof"]]}
+    ]
+  },
+  {
+    "slug": "whiteboard-voting-product-roadmap",
+    "shortName": "Whiteboard Voting Roadmap",
+    "name": "Free Whiteboard Voting Product Roadmap PowerPoint Template",
+    "category": "Product Roadmap",
+    "categorySlug": "product-roadmap",
+    "description": "Plan a dot voting feature for a shared whiteboard. Define private voting, a reveal step, pilot checks, release stages and a tie decision.",
+    "longDescription": "A workshop host wants people to vote on ideas before seeing the running totals. Use editable sticky notes and vote dots to demonstrate the move from an open board to a closed result. Set a pilot measure, plan the release order and show how tied cards and late votes behave. Replace the fictional pilot with your own product evidence.",
+    "accent": "4944D5",
+    "dark": "212348",
+    "soft": "F1F0FE",
+    "fonts": "Liberation Sans",
+    "tags": [
+      "Whiteboard SaaS",
+      "Dot voting",
+      "Workshop tools",
+      "Product roadmap"
+    ],
+    "bestFor": [
+      "Collaboration product teams",
+      "Workshop facilitators",
+      "Software release reviews"
+    ],
+    "slides": [
+      {"eyebrow":"Collaboration product roadmap","title":"Vote before the reveal","body":"A voting round for teams choosing the next idea on a shared whiteboard."},
+      {"eyebrow":"Workshop problem","title":"The running total is public","body":"On the current board, everyone can see where the early dots land. The host wants each participant to choose before the totals appear.","items":[["Today","Visible votes"],["Request","Hidden totals"]]},
+      {"eyebrow":"Release scope","title":"A round has two views","body":"While voting is open, participants see their own dot. Once the host closes the round, everyone sees the count on each note.","items":[["Open","My choice"],["Closed","All votes"]]},
+      {"eyebrow":"Pilot evidence","title":"Can hosts finish a round?","body":"Count pilot sessions that reach the shared result without help. Keep unfinished sessions in the total and ask the hosts where they stopped.","items":[["Started","10*"],["Unaided","8*"],["Unfinished","2*"]]},
+      {"eyebrow":"Interaction rule","title":"Move the same dot","body":"Give each person a single vote. Selecting a new note moves that vote until the host closes the round. Ignore late changes.","items":[["Before close","Move vote"],["After close","Lock result"]]},
+      {"eyebrow":"Release sequence","title":"Start with the host","body":"Prototype the close control. Invite a pilot team after the shared count matches the saved votes. Expand only after reviewing incomplete rounds.","items":[["Now","Host controls"],["Next","Team pilot"],["Later","Wider access"]]},
+      {"eyebrow":"Tie handling","title":"Two ideas share the lead","body":"A tie stays on the board. Show both counts and let the host open another round. Never select a winner using the order of the notes.","items":[["Garden","3* votes"],["Kitchen","3* votes"]]},
+      {"eyebrow":"Product decision","title":"Invite the pilot team","body":"Approve the host prototype and nominate a workshop. Bring the completion log and tied rounds to the release review.","items":[["Design","Test close"],["Product","Book pilot"]]}
+    ]
+  }
+]

@@ -2930,6 +2930,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "吸管取色工具产品路线图", "zh-TW": "滴管取色工具產品藍圖", ja: "スポイト式カラーピッカーの製品ロードマップ", ko: "스포이트 색상 선택 도구 제품 로드맵",
     fr: "Feuille de route de la pipette de couleur", es: "Hoja de ruta del cuentagotas de color", ru: "Дорожная карта инструмента «Пипетка»",
   },
+  "t-shirt-screen-printing-business-plan": {
+    "zh-CN": "T 恤丝网印刷店商业计划书", "zh-TW": "T 恤網版印刷店商業計畫書", ja: "Tシャツのシルクスクリーン印刷店の事業計画", ko: "티셔츠 실크스크린 인쇄소 사업계획서",
+    fr: "Plan d’affaires d’un atelier de sérigraphie sur t-shirts", es: "Plan de negocio de serigrafía de camisetas", ru: "Бизнес-план мастерской шелкографии на футболках",
+  },
+  "truck-loading-sequence-startup-pitch": {
+    "zh-CN": "货车装载排序应用融资路演", "zh-TW": "貨車裝載順序規劃應用募資簡報", ja: "トラック積み込み順アプリの資金調達ピッチ", ko: "트럭 적재 순서 앱 투자 유치 자료",
+    fr: "Pitch d’une application de chargement de camions", es: "Presentación para inversores de una app de carga de camiones", ru: "Презентация стартапа по планированию загрузки грузовиков",
+  },
+  "acoustic-guitar-maker-company-profile": {
+    "zh-CN": "原声吉他工坊企业介绍", "zh-TW": "木吉他工坊企業介紹", ja: "アコースティックギター工房の会社紹介", ko: "어쿠스틱 기타 공방 소개서",
+    fr: "Présentation d’un atelier de guitares acoustiques", es: "Perfil de un taller de guitarras acústicas", ru: "Презентация мастерской акустических гитар",
+  },
+  "pear-juice-sampling-marketing-plan": {
+    "zh-CN": "梨汁试饮营销方案", "zh-TW": "梨汁試飲行銷企劃", ja: "洋梨ジュースの試飲販促計画", ko: "배 주스 시음 마케팅 계획",
+    fr: "Plan marketing de dégustation de jus de poire", es: "Plan de marketing para degustar zumo de pera", ru: "Маркетинговый план дегустации грушевого сока",
+  },
+  "school-pollinator-watch-project-proposal": {
+    "zh-CN": "校园花园传粉昆虫观察站项目提案", "zh-TW": "校園花園授粉昆蟲觀察站計畫提案", ja: "学校の花壇での訪花昆虫観察企画", ko: "학교 정원 꽃가루 매개 곤충 관찰소 제안서",
+    fr: "Projet d’observation des pollinisateurs à l’école", es: "Proyecto de observación de polinizadores en la escuela", ru: "Проект наблюдения за опылителями в школьном саду",
+  },
+  "customer-concentration-sales-report": {
+    "zh-CN": "客户销售额集中度分析报告", "zh-TW": "客戶銷售額集中度分析報告", ja: "主要顧客への売上集中度レポート", ko: "고객별 매출 집중도 보고서",
+    fr: "Rapport sur la concentration des ventes par client", es: "Informe de concentración de ventas por cliente", ru: "Отчёт о концентрации продаж по клиентам",
+  },
+  "direct-speech-quotation-marks-lesson": {
+    "zh-CN": "英语直接引语与引号教案", "zh-TW": "英語直接引語與引號教案", ja: "英語の直接話法と引用符の授業案", ko: "영어 직접 화법과 따옴표 수업안",
+    fr: "Leçon sur le discours direct et les guillemets en anglais", es: "Lección de estilo directo y comillas en inglés", ru: "Урок о прямой речи и кавычках в английском языке",
+  },
+  "film-screen-direction-thesis-defense": {
+    "zh-CN": "电影画面运动方向研究论文答辩", "zh-TW": "電影畫面運動方向研究論文口試", ja: "映画の画面内の移動方向に関する論文審査", ko: "영화 화면 속 이동 방향 연구 논문 심사",
+    fr: "Soutenance sur le sens du mouvement à l’écran", es: "Defensa de tesis sobre la dirección del movimiento en pantalla", ru: "Защита работы о направлении движения в кадре",
+  },
+  "pain-rating-context-clinical-case": {
+    "zh-CN": "疼痛评分问诊病例讨论", "zh-TW": "疼痛評分問診病例討論", ja: "痛みの評価時点を確認する症例検討", ko: "통증 점수 문진 증례 토의",
+    fr: "Cas clinique sur le contexte d’évaluation de la douleur", es: "Caso clínico sobre el contexto de la puntuación del dolor", ru: "Клинический разбор оценки боли при опросе пациента",
+  },
+  "ai-background-removal-evaluation": {
+    "zh-CN": "AI 抠图效果评估", "zh-TW": "AI 去背效果評估", ja: "AI背景除去の品質評価", ko: "AI 배경 제거 품질 평가",
+    fr: "Évaluation du détourage par IA", es: "Evaluación de la eliminación de fondos con IA", ru: "Оценка качества удаления фона с помощью ИИ",
+  },
+  "hot-air-balloon-embroidery-portfolio": {
+    "zh-CN": "热气球刺绣布章设计作品集", "zh-TW": "熱氣球刺繡布章設計作品集", ja: "熱気球の刺繍ワッペン作品集", ko: "열기구 자수 패치 디자인 포트폴리오",
+    fr: "Portfolio d’écussons brodés à motif de montgolfière", es: "Portafolio de parches bordados de globos aerostáticos", ru: "Портфолио вышитых нашивок с воздушным шаром",
+  },
+  "whiteboard-voting-product-roadmap": {
+    "zh-CN": "在线白板投票功能产品路线图", "zh-TW": "線上白板投票功能產品藍圖", ja: "オンラインホワイトボードの投票機能ロードマップ", ko: "온라인 화이트보드 투표 기능 로드맵",
+    fr: "Feuille de route du vote sur tableau blanc en ligne", es: "Hoja de ruta de votación en pizarra digital", ru: "Дорожная карта голосования на онлайн-доске",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
