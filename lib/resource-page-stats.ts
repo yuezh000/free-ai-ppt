@@ -69,8 +69,8 @@ export function getResourcePageStats(): ResourcePageStats {
   const primaryResourcePages = breakdown.reduce((sum, item) => sum + item.primary, 0);
   const localizedResourcePages = breakdown.reduce((sum, item) => sum + item.localized, 0);
   const indexedResourceUrls = primaryResourcePages + localizedResourcePages;
-  // Home and pricing are indexed for every language; legal pages are bilingual.
-  const utilityUrls = 2 * languageCount + 2;
+  // Home, pricing, terms, and privacy are indexed in every language.
+  const utilityUrls = 4 * languageCount;
 
   return {
     primaryResourcePages,

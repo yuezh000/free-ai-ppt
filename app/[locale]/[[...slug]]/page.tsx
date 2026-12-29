@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { DocumentLocale } from "@/components/document-locale";
+import { LegalPage } from "@/components/legal-page";
 import { LocalizedSite } from "@/components/localized-site";
 import { LocalizedTemplates } from "@/components/localized-templates";
 import { isLocale, languageAlternates, locales, localizePath, translations, type Locale } from "@/lib/i18n";
+import { legalMetadata } from "@/lib/legal-metadata";
 import { ogLocales, templateSeoCopy } from "@/lib/seo-i18n";
 import { SITE_URL } from "@/lib/site";
 import { localizedCategoryName, localizedTemplateName, templateCopy } from "@/lib/template-i18n";
 import { templatePreviewSize } from "@/lib/template-preview";
 import { getTemplate, getTemplateCategory, templateCategories, templates } from "@/lib/templates";
 
-const paths = [[], ["pricing"], ["queue"], ["resources"], ["blog", "powerpoint-slide-size"], ["templates"], ["templates", "business"], ...templateCategories.map(({ slug }) => ["templates", slug]), ...templates.map(({ slug }) => ["templates", slug])] as string[][];
+const paths = [[], ["pricing"], ["terms"], ["privacy"], ["queue"], ["resources"], ["blog", "powerpoint-slide-size"], ["templates"], ["templates", "business"], ...templateCategories.map(({ slug }) => ["templates", slug]), ...templates.map(({ slug }) => ["templates", slug])] as string[][];
 
 function pageFromSlug(slug: string[] | undefined) {
   const path = (slug ?? []).join("/");
@@ -29,6 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   if (!isLocale(rawLocale) || rawLocale === "en") return {};
   const locale: Locale = rawLocale;
   const path = (slug ?? []).join("/");
+  if (path === "terms" || path === "privacy") return legalMetadata(path, locale);
   if (path === "templates" || path === "templates/business" || path.startsWith("templates/")) {
     const copy = templateCopy(locale);
     const seo = templateSeoCopy(locale);
@@ -77,6 +80,7 @@ export default async function LocalePage({ params }: { params: Promise<{ locale:
   const { locale, slug } = await params;
   if (!isLocale(locale) || locale === "en") notFound();
   const path = (slug ?? []).join("/");
+  if (path === "terms" || path === "privacy") return <><DocumentLocale locale={locale} /><LegalPage kind={path} locale={locale} /></>;
   if (path === "templates" || path === "templates/business" || (path.startsWith("templates/") && (getTemplate((slug ?? [])[1]) || getTemplateCategory((slug ?? [])[1])))) return <><DocumentLocale locale={locale} /><LocalizedTemplates locale={locale} slug={slug ?? []} /></>;
   const page = pageFromSlug(slug);
   if (!page) notFound();

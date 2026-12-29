@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/terms.html",
+      "destination": "/terms"
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/privacy"
+    },
+    {
       "source": "/api/:path*",
       "destination": "https://api.freeaippt.space/api/:path*"
     }
