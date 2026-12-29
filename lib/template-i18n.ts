@@ -2978,6 +2978,54 @@ const templateSubjects: Record<string, Record<Exclude<Locale, "en">, string>> = 
     "zh-CN": "在线白板投票功能产品路线图", "zh-TW": "線上白板投票功能產品藍圖", ja: "オンラインホワイトボードの投票機能ロードマップ", ko: "온라인 화이트보드 투표 기능 로드맵",
     fr: "Feuille de route du vote sur tableau blanc en ligne", es: "Hoja de ruta de votación en pizarra digital", ru: "Дорожная карта голосования на онлайн-доске",
   },
+  "film-lab-business-plan": {
+    "zh-CN": "胶卷冲扫店商业计划", "zh-TW": "底片沖掃店商業計畫", ja: "フィルム現像店の事業計画", ko: "필름 현상소 사업 계획",
+    fr: "Plan d’affaires d’un laboratoire photo argentique", es: "Plan de negocio de un laboratorio de revelado", ru: "Бизнес-план фотолаборатории",
+  },
+  "language-exchange-timer-pitch-deck": {
+    "zh-CN": "语言交换计时应用融资路演", "zh-TW": "語言交換計時應用募資簡報", ja: "言語交換タイマーアプリの資金調達ピッチ", ko: "언어 교환 타이머 앱 투자 제안",
+    fr: "Présentation d’une appli de tandem linguistique chronométré", es: "Presentación de una app de intercambio de idiomas por turnos", ru: "Питч приложения с таймером для языкового обмена",
+  },
+  "picture-framing-company-profile": {
+    "zh-CN": "定制装裱工作室介绍", "zh-TW": "訂製裱框工作室介紹", ja: "オーダー額装工房の会社紹介", ko: "맞춤 액자 공방 소개",
+    fr: "Présentation d’un atelier d’encadrement sur mesure", es: "Perfil de un taller de enmarcación a medida", ru: "Презентация багетной мастерской",
+  },
+  "twilight-gondola-marketing-plan": {
+    "zh-CN": "黄昏观光缆车营销计划", "zh-TW": "黃昏觀光纜車行銷計畫", ja: "夕暮れのゴンドラ観光の販促計画", ko: "노을 관광 곤돌라 마케팅 계획",
+    fr: "Plan marketing pour une télécabine au crépuscule", es: "Plan de marketing para paseos en teleférico al atardecer", ru: "План продвижения вечерних поездок по канатной дороге",
+  },
+  "skatepark-board-rack-project-proposal": {
+    "zh-CN": "滑板公园存板架项目提案", "zh-TW": "滑板公園置板架專案提案", ja: "スケートパークのボードラック設置提案", ko: "스케이트파크 보드 거치대 설치 제안",
+    fr: "Projet de rangement des planches au skatepark", es: "Propuesta de aparcamiento de tablas en un parque de patinaje", ru: "Проект стойки для досок в скейт-парке",
+  },
+  "average-order-value-sales-report": {
+    "zh-CN": "平均订单金额销售报告", "zh-TW": "平均訂單金額銷售報告", ja: "平均注文単価の売上レポート", ko: "평균 주문 금액 매출 보고서",
+    fr: "Rapport de ventes sur le panier moyen", es: "Informe de ventas sobre el valor medio del pedido", ru: "Отчёт о продажах и средней сумме заказа",
+  },
+  "gecko-camouflage-science-lesson": {
+    "zh-CN": "壁虎与动物伪装科学课", "zh-TW": "壁虎與動物偽裝自然課", ja: "ヤモリと動物の擬態を学ぶ理科授業", ko: "도마뱀붙이와 동물의 위장 과학 수업",
+    fr: "Leçon de sciences sur le camouflage du gecko", es: "Clase de ciencias sobre el camuflaje del geco", ru: "Урок естествознания о маскировке геккона",
+  },
+  "still-life-cropping-thesis-defense": {
+    "zh-CN": "静物画构图裁切论文答辩", "zh-TW": "靜物畫構圖裁切論文口試", ja: "静物画のトリミングに関する論文審査", ko: "정물화의 화면 잘림에 관한 논문 심사",
+    fr: "Soutenance sur le cadrage des natures mortes", es: "Defensa de tesis sobre el encuadre en bodegones", ru: "Защита диссертации о кадрировании натюрмортов",
+  },
+  "dry-mouth-interview-clinical-case": {
+    "zh-CN": "口干病史采集病例讨论", "zh-TW": "口乾病史詢問病例討論", ja: "口の渇きに関する問診の症例検討", ko: "구강 건조 문진 증례 토의",
+    fr: "Cas clinique sur l’entretien autour de la bouche sèche", es: "Caso clínico de entrevista sobre sequedad bucal", ru: "Клинический разбор опроса при жалобе на сухость во рту",
+  },
+  "word-sense-disambiguation-ai-evaluation": {
+    "zh-CN": "AI 词义消歧评估", "zh-TW": "AI 詞義消歧評估", ja: "AIによる語義曖昧性解消の評価", ko: "AI 단어 의미 중의성 해소 평가",
+    fr: "Évaluation de la désambiguïsation lexicale par IA", es: "Evaluación de la desambiguación léxica con IA", ru: "Оценка снятия лексической неоднозначности с помощью ИИ",
+  },
+  "space-postage-stamp-illustration-portfolio": {
+    "zh-CN": "太空邮票插画作品集", "zh-TW": "太空郵票插畫作品集", ja: "宇宙切手のイラスト作品集", ko: "우주 우표 일러스트 포트폴리오",
+    fr: "Portfolio de timbres illustrés sur l’espace", es: "Portafolio de ilustración de sellos espaciales", ru: "Портфолио иллюстраций для почтовых марок о космосе",
+  },
+  "play-next-queue-product-roadmap": {
+    "zh-CN": "下一首播放功能产品路线图", "zh-TW": "下一首播放功能產品藍圖", ja: "「次に再生」機能の製品ロードマップ", ko: "다음 곡 재생 기능 제품 로드맵",
+    fr: "Feuille de route de la fonction « Écouter ensuite »", es: "Hoja de ruta de la función «Reproducir a continuación»", ru: "Дорожная карта функции «Воспроизвести следующим»",
+  },
 };
 
 const formatFreeTemplateTitle: Record<Exclude<Locale, "en">, (subject: string) => string> = {
